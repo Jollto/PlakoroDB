@@ -2,9 +2,9 @@
 
 ### Cartas de Bulbasaur
 
-#### Hook
+#### Gancho
 
-| Nome            | Hook                                        |
+| Nome            | Gancho                                      |
 | --------------- | ------------------------------------------- |
 | Japonês         | ひっかける                                       |
 | Tipo            |                                             |

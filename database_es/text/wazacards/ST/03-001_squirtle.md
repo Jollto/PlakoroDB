@@ -137,9 +137,9 @@
 
 ### Promoción
 
-#### Coraza Dura ?
+#### Caparazón Duro ?
 
-| Nombre      | Coraza Dura ?                                                                                   |
+| Nombre      | Caparazón Duro ?                                                                                |
 | ----------- | ----------------------------------------------------------------------------------------------- |
 | Japonés     | カチカチこうら                                                                                  |
 | Tipo        | Agua                                                                                            |
@@ -154,4 +154,4 @@
 | Boca abajo  | Durante el próximo turno de tu rival, los ataques hacen 50 puntos de daño menos a este Pokémon. |
 | De lado     |                                                                                                 |
 
-[Coraza Dura](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260717_01/img03.webp)
+[Caparazón Duro](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260717_01/img03.webp)

@@ -154,9 +154,9 @@
 
 [Carga Indomável](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/03/img_wazacard08.webp)
 
-#### Deadly Pincers ?
+#### Pinça Fatal ?
 
-| Nome            | Deadly Pincers ?                            |
+| Nome            | Pinça Fatal ?                               |
 | --------------- | ------------------------------------------- |
 | Japonês         | ひっさつばさみ                              |
 | Tipo            | Planta                                      |
@@ -171,7 +171,7 @@
 | De bruços       |                                             |
 | De lado         |                                             |
 
-[Deadly Pincers](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/03/img_wazacard09.webp)
+[Pinça Fatal](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/03/img_wazacard09.webp)
 
 #### Submissão
 

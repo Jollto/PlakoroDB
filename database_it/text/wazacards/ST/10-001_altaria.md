@@ -153,3 +153,5 @@
 | Supino         | Nel prossimo turno dell'avversario, se il PokéDice mostra {do}{s1}{s2}, l'attacco fallisce. |
 | Prono          |                                                                                             |
 | Sui fianchi    |                                                                                             |
+
+[Cantinela](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)

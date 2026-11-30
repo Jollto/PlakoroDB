@@ -153,3 +153,5 @@
 | Boca arriba | En el próximo turno de tu rival, si el Charakoro cae en {do}{s1}{s2}, ese ataque falla. |
 | Boca abajo  |                                                                                         |
 | De lado     |                                                                                         |
+
+[Canción Adormecedora](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)

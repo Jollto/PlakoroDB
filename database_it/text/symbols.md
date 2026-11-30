@@ -2,19 +2,20 @@
 
 ## Tipi
 
-|   Tipo  | Giapponese | Lettera |                                              Simbolo                                              |
-| :-----: | :--------: | :-----: | :-----------------------------------------------------------------------------------------------: |
-|   Erba  |    草（くさ）   |   {G}   |    ![Erba](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/grass.webp)    |
-|  Fuoco  |   炎（ほのお）   |   {R}   |    ![Fuoco](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/fire.webp)    |
-|  Acqua  |    水（みず）   |   {W}   |    ![Acqua](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/water.webp)   |
-| Elettro |   雷（かみなり）  |   {L}   | ![Elettro](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/electric.webp) |
-|  Psico  |   超（ちょう）   |   {P}   |   ![Psico](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/psychic.webp)  |
-|  Lotta  |    闘（とう）   |   {F}   |  ![Lotta](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/fighting.webp)  |
-|   Buio  |    悪（あく）   |   {D}   |     ![Buio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/dark.webp)    |
-| Acciaio |   鋼（はがね）   |   {M}   |   ![Acciaio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/steel.webp)  |
-|  Drago  |   竜（ドラゴン）  |   {N}   |   ![Drago](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/dragon.webp)   |
-| Volante |    空（そら）   |   {Y}   |  ![Volante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/flying.webp)  |
-| Normale |   無（むしょく）  |   {C}   |  ![Normale](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/normal.webp)  |
+|    Tipo   | Giapponese | Lettera |                                                Simbolo                                               |
+| :-------: | :--------: | :-----: | :--------------------------------------------------------------------------------------------------: |
+|    Erba   |    草（くさ）   |   {G}   |      ![Erba](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/grass.webp)     |
+|   Fuoco   |   炎（ほのお）   |   {R}   |      ![Fuoco](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/fire.webp)     |
+|   Acqua   |    水（みず）   |   {W}   |     ![Acqua](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/water.webp)     |
+|  Elettro  |   雷（かみなり）  |   {L}   |   ![Elettro](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/electric.webp)  |
+|   Psico   |   超（ちょう）   |   {P}   |    ![Psico](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/psychic.webp)    |
+|   Lotta   |    闘（とう）   |   {F}   |    ![Lotta](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/fighting.webp)   |
+|    Buio   |    悪（あく）   |   {D}   |      ![Buio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/dark.webp)      |
+|  Acciaio  |   鋼（はがね）   |   {M}   |    ![Acciaio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/steel.webp)    |
+|   Drago   |   竜（ドラゴン）  |   {N}   |     ![Drago](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/dragon.webp)    |
+|  Volante  |    空（そら）   |   {Y}   |    ![Volante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/flying.webp)   |
+|  Normale  |   無（むしょく）  |   {C}   |    ![Normale](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/normal.webp)   |
+| Evolution |            |   {E}   | ![Evolution](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/evolution.webp) |
 
 Il testo giapponese (delle FAQ) utilizza la terminologia del TCG, mentre le icone presenti sulla pagina web adottano i tipi del VGC; utilizzerò anch'io i tipi del VGC.
 

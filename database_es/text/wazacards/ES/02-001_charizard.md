@@ -2,9 +2,9 @@
 
 ### Cartas de Charmander
 
-#### Burn
+#### Quemar
 
-| Nombre      | Burn                                    |
+| Nombre      | Quemar                                  |
 | ----------- | --------------------------------------- |
 | Japonés     | もやす                                     |
 | Tipo        | Fuego                                   |
@@ -99,9 +99,9 @@
 
 [Lanzallamas Continuo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
 
-#### Cinder Cloud ?
+#### Nube Ceniza ?
 
-| Nombre      | Cinder Cloud ?                                                                      |
+| Nombre      | Nube Ceniza ?                                                                       |
 | ----------- | ----------------------------------------------------------------------------------- |
 | Japonés     | あついえんまく                                                                             |
 | Tipo        | Fuego                                                                               |
@@ -116,7 +116,7 @@
 | Boca abajo  |                                                                                     |
 | De lado     | En el próximo turno de tu rival, si el Charakoro cae en {hs}{do}, ese ataque falla. |
 
-[Cinder Cloud](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
+[Nube Ceniza](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
 #### Cola Destellante
 

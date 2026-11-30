@@ -4,18 +4,18 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | もやす           |
-| Type      | Fire             |
-| Code      | ESW02-001        |
-| Pokémon   | Charmander       |
-| Energy    | {R}              |
-| Damage    | 10               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | もやす                           |
+| Type      | Fire                             |
+| Code      | ESW02-001                        |
+| Pokémon   | Charmander                       |
+| Energy    | {R}                              |
+| Damage    | 10                               |
 | Effect    |
-| Standing  | 20ダメージ追加。 |
+| Standing  | This attack does 20 more damage. |
 | Handstand |
-| Back      | 20ダメージ追加。 |
+| Back      | This attack does 20 more damage. |
 | Down      |
 | Sideways  |
 
@@ -23,38 +23,38 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | ほのおのツメ     |
-| Type      | Fire             |
-| Code      | ESW02-002        |
-| Pokémon   | Charmander       |
-| Energy    | {R}{R}           |
-| Damage    | 20               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | ほのおのツメ                     |
+| Type      | Fire                             |
+| Code      | ESW02-002                        |
+| Pokémon   | Charmander                       |
+| Energy    | {R}{R}                           |
+| Damage    | 20                               |
 | Effect    |
-| Standing  | 20ダメージ追加。 |
+| Standing  | This attack does 20 more damage. |
 | Handstand |
-| Back      | 20ダメージ追加。 |
-| Down      | 20ダメージ追加。 |
+| Back      | This attack does 20 more damage. |
+| Down      | This attack does 20 more damage. |
 | Sideways  |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
 
 #### 
 
-| Name      |                              |
-| --------- | ---------------------------- |
-| Japanese  | ヒートタックル               |
-| Type      | Fire                         |
-| Code      | ESW02-003                    |
-| Pokémon   | Charmander                   |
-| Energy    | {R}{R}{R}                    |
-| Damage    | 30                           |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | ヒートタックル                   |
+| Type      | Fire                             |
+| Code      | ESW02-003                        |
+| Pokémon   | Charmander                       |
+| Energy    | {R}{R}{R}                        |
+| Damage    | 30                               |
 | Effect    |
-| Standing  | 40ダメージ追加。             |
-| Handstand | このポケモンにも20ダメージ。 |
-| Back      | 40ダメージ追加。             |
-| Down      | このポケモンにも20ダメージ。 |
+| Standing  | This attack does 40 more damage. |
+| Handstand | このポケモンにも20ダメージ。     |
+| Back      | This attack does 40 more damage. |
+| Down      | このポケモンにも20ダメージ。     |
 | Sideways  |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
@@ -82,18 +82,18 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | ひをはく         |
-| Type      | Fire             |
-| Code      | ESW02-005        |
-| Pokémon   | Charmeleon       |
-| Energy    | {R}{R}{R}        |
-| Damage    | 20               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | ひをはく                         |
+| Type      | Fire                             |
+| Code      | ESW02-005                        |
+| Pokémon   | Charmeleon                       |
+| Energy    | {R}{R}{R}                        |
+| Damage    | 20                               |
 | Effect    |
-| Standing  | 40ダメージ追加。 |
+| Standing  | This attack does 40 more damage. |
 | Handstand |
-| Back      | 40ダメージ追加。 |
+| Back      | This attack does 40 more damage. |
 | Down      |
 | Sideways  |
 
@@ -179,20 +179,20 @@
 
 #### 
 
-| Name      |                              |
-| --------- | ---------------------------- |
-| Japanese  | ほのおのつばさ               |
-| Type      | Fire                         |
-| Code      | ESW02-010                    |
-| Pokémon   | Charizard                    |
-| Energy    | {R}{R}{R}{R}{R}              |
-| Damage    | 40                           |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | ほのおのつばさ                   |
+| Type      | Fire                             |
+| Code      | ESW02-010                        |
+| Pokémon   | Charizard                        |
+| Energy    | {R}{R}{R}{R}{R}                  |
+| Damage    | 40                               |
 | Effect    |
-| Standing  | 40ダメージ追加。             |
-| Handstand | このポケモンにも30ダメージ。 |
+| Standing  | This attack does 40 more damage. |
+| Handstand | このポケモンにも30ダメージ。     |
 | Back      |
 | Down      |
-| Sideways  | 40ダメージ追加。             |
+| Sideways  | This attack does 40 more damage. |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
 
@@ -236,19 +236,19 @@
 
 #### 
 
-| Name      |                    |
-| --------- | ------------------ |
-| Japanese  | かみなりパンチ     |
-| Type      | Electric           |
-| Code      | ESW02-013          |
-| Pokémon   | Charizard          |
-| Energy    | {L}{C}{C}{C}{C}{C} |
-| Damage    | 40                 |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | かみなりパンチ                   |
+| Type      | Electric                         |
+| Code      | ESW02-013                        |
+| Pokémon   | Charizard                        |
+| Energy    | {L}{C}{C}{C}{C}{C}               |
+| Damage    | 40                               |
 | Effect    |
-| Standing  | 30ダメージ追加。   |
+| Standing  | This attack does 30 more damage. |
 | Handstand |
-| Back      | 30ダメージ追加。   |
+| Back      | This attack does 30 more damage. |
 | Down      |
-| Sideways  | 30ダメージ追加。   |
+| Sideways  | This attack does 30 more damage. |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)

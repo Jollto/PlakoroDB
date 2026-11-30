@@ -4,20 +4,20 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | みずかけ         |
-| Type      | Water            |
-| Code      | ESW03-001        |
-| Pokémon   | Squirtle         |
-| Energy    | {W}              |
-| Damage    | 10               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | みずかけ                         |
+| Type      | Water                            |
+| Code      | ESW03-001                        |
+| Pokémon   | Squirtle                         |
+| Energy    | {W}                              |
+| Damage    | 10                               |
 | Effect    |
-| Standing  | 10ダメージ追加。 |
+| Standing  | This attack does 10 more damage. |
 | Handstand |
 | Back      |
-| Down      | 10ダメージ追加。 |
-| Sideways  | 10ダメージ追加。 |
+| Down      | This attack does 10 more damage. |
+| Sideways  | This attack does 10 more damage. |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
 
@@ -42,20 +42,20 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | かいてんアタック |
-| Type      | Water            |
-| Code      | ESW03-003        |
-| Pokémon   | Squirtle         |
-| Energy    | {W}{W}{W}        |
-| Damage    | 20               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | かいてんアタック                 |
+| Type      | Water                            |
+| Code      | ESW03-003                        |
+| Pokémon   | Squirtle                         |
+| Energy    | {W}{W}{W}                        |
+| Damage    | 20                               |
 | Effect    |
-| Standing  | 20ダメージ追加。 |
+| Standing  | This attack does 20 more damage. |
 | Handstand |
 | Back      |
-| Down      | 20ダメージ追加。 |
-| Sideways  | 20ダメージ追加。 |
+| Down      | This attack does 20 more damage. |
+| Sideways  | This attack does 20 more damage. |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
 
@@ -82,20 +82,20 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | スプラッシュ     |
-| Type      | Water            |
-| Code      | ESW03-005        |
-| Pokémon   | Wartortle        |
-| Energy    | {W}{W}{W}        |
-| Damage    | 20               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | スプラッシュ                     |
+| Type      | Water                            |
+| Code      | ESW03-005                        |
+| Pokémon   | Wartortle                        |
+| Energy    | {W}{W}{W}                        |
+| Damage    | 20                               |
 | Effect    |
-| Standing  | 30ダメージ追加。 |
+| Standing  | This attack does 30 more damage. |
 | Handstand |
 | Back      |
 | Down      |
-| Sideways  | 30ダメージ追加。 |
+| Sideways  | This attack does 30 more damage. |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
 
@@ -120,19 +120,19 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | アクアテール     |
-| Type      | Water            |
-| Code      | ESW03-007        |
-| Pokémon   | Wartortle        |
-| Energy    | {W}{W}{W}{W}{W}  |
-| Damage    | 40               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | アクアテール                     |
+| Type      | Water                            |
+| Code      | ESW03-007                        |
+| Pokémon   | Wartortle                        |
+| Energy    | {W}{W}{W}{W}{W}                  |
+| Damage    | 40                               |
 | Effect    |
-| Standing  | 30ダメージ追加。 |
+| Standing  | This attack does 30 more damage. |
 | Handstand |
 | Back      |
-| Down      | 30ダメージ追加。 |
+| Down      | This attack does 30 more damage. |
 | Sideways  |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
@@ -234,22 +234,21 @@
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
 
-#### 
+#### Focus Blast
 
-| Name      |                      |
-| --------- | -------------------- |
-| Japanese  | きあいだま           |
-| Type      | Fighting             |
-| Code      | ESW03-013            |
-| Pokémon   | Blastoise            |
-| Energy    | {F}{C}{C}{C}{C}{C}   |
-| Damage    | 80                   |
+| Name      | Focus Blast                      |
+| --------- | -------------------------------- |
+| Japanese  | きあいだま                       |
+| Type      | Fighting                         |
+| Code      | ESW03-013                        |
+| Pokémon   | Blastoise                        |
+| Energy    | {F}{C}{C}{C}{C}{C}               |
+| Damage    | 80                               |
 | Effect    |
-| Standing  | 20ダメージ追加。     |
-| Handstand | このワザは失敗する。 |
-| Back      | 20ダメージ追加。     |
-| Down      | このワザは失敗する。 |
-| Sideways  | このワザは失敗する。 |
+| Standing  | This attack does 20 more damage. |
+| Handstand | This attack does nothing.        |
+| Back      | This attack does 20 more damage. |
+| Down      | This attack does nothing.        |
+| Sideways  | This attack does nothing.        |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard05.webp)
-
+[Focus Blast](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard05.webp)

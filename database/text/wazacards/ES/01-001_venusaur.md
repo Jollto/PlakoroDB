@@ -4,20 +4,20 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | ひっかける       |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | ひっかける                       |
 | Type      |
-| Code      | ESW01-001        |
-| Pokémon   | Bulbasaur        |
-| Energy    | {G}              |
-| Damage    | 10               |
+| Code      | ESW01-001                        |
+| Pokémon   | Bulbasaur                        |
+| Energy    | {G}                              |
+| Damage    | 10                               |
 | Effect    |
-| Standing  | 10ダメージ追加。 |
+| Standing  | This attack does 10 more damage. |
 | Handstand |
-| Back      | 10ダメージ追加。 |
+| Back      | This attack does 10 more damage. |
 | Down      |
-| Sideways  | 10ダメージ追加。 |
+| Sideways  | This attack does 10 more damage. |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
 
@@ -42,20 +42,20 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | タネばくだん     |
-| Type      | Grass            |
-| Code      | ESW01-003        |
-| Pokémon   | Bulbasaur        |
-| Energy    | {G}{G}{G}        |
-| Damage    | 20               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | タネばくだん                     |
+| Type      | Grass                            |
+| Code      | ESW01-003                        |
+| Pokémon   | Bulbasaur                        |
+| Energy    | {G}{G}{G}                        |
+| Damage    | 20                               |
 | Effect    |
-| Standing  | 30ダメージ追加。 |
+| Standing  | This attack does 30 more damage. |
 | Handstand |
 | Back      |
 | Down      |
-| Sideways  | 30ダメージ追加。 |
+| Sideways  | This attack does 30 more damage. |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
 
@@ -82,20 +82,20 @@
 
 #### 
 
-| Name      |                  |
-| --------- | ---------------- |
-| Japanese  | リーフタックル   |
-| Type      | Grass            |
-| Code      | ESW01-005        |
-| Pokémon   | Ivysaur          |
-| Energy    | {G}{G}{G}        |
-| Damage    | 20               |
+| Name      |                                  |
+| --------- | -------------------------------- |
+| Japanese  | リーフタックル                   |
+| Type      | Grass                            |
+| Code      | ESW01-005                        |
+| Pokémon   | Ivysaur                          |
+| Energy    | {G}{G}{G}                        |
+| Damage    | 20                               |
 | Effect    |
-| Standing  | 20ダメージ追加。 |
+| Standing  | This attack does 20 more damage. |
 | Handstand |
-| Back      | 20ダメージ追加。 |
+| Back      | This attack does 20 more damage. |
 | Down      |
-| Sideways  | 20ダメージ追加。 |
+| Sideways  | This attack does 20 more damage. |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
 

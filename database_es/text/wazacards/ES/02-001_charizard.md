@@ -59,30 +59,30 @@
 
 [Heat Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### ¡Evolución!
 
-| Nombre      | Evolution Chance!                                                                                                |
-| ----------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                                          |
-| Tipo        | Evolution                                                                                                        |
-| Código      | ESW02-004                                                                                                        |
-| Pokémon     | Charmander→Charmeleon                                                                                            |
-| Energía     |                                                                                                                  |
-| Daño        |                                                                                                                  |
-| Efecto      | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| De pie      | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De cabeza   |                                                                                                                  |
-| Boca arriba |                                                                                                                  |
-| Boca abajo  |                                                                                                                  |
-| De lado     |                                                                                                                  |
+| Nombre      | ¡Evolución!                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------ |
+| Japonés     | 進化チャンス！                                                                                          |
+| Tipo        | Evolución                                                                                        |
+| Código      | ESW02-004                                                                                        |
+| Pokémon     | Charmander→Charmeleon                                                                            |
+| Energía     |                                                                                                  |
+| Daño        |                                                                                                  |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu HP incrementa en 30! |
+| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
+| De cabeza   |                                                                                                  |
+| Boca arriba |                                                                                                  |
+| Boca abajo  |                                                                                                  |
+| De lado     |                                                                                                  |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
+[!Evolución!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
 
-### Charmeleon Cards
+### Cartas de Charmeleon
 
-#### Steady Firebreathing
+#### Lanzallamas Continuo
 
-| Nombre      | Steady Firebreathing                    |
+| Nombre      | Lanzallamas Continuo                    |
 | ----------- | --------------------------------------- |
 | Japonés     | ひをはく                                    |
 | Tipo        | Fuego                                   |
@@ -97,30 +97,30 @@
 | Boca abajo  |                                         |
 | De lado     |                                         |
 
-[Steady Firebreathing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
+[Lanzallamas Continuo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
 
-#### Hot Smokescreen ?
+#### Humo Caliente ?
 
-| Nombre      | Hot Smokescreen ?                                                                |
-| ----------- | -------------------------------------------------------------------------------- |
-| Japonés     | あついえんまく                                                                          |
-| Tipo        | Fuego                                                                            |
-| Código      | ESW02-006                                                                        |
-| Pokémon     | Charmeleon                                                                       |
-| Energía     | {R}{R}{R}{R}                                                                     |
-| Daño        | 30                                                                               |
-| Efecto      |                                                                                  |
-| De pie      | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
-| De cabeza   |                                                                                  |
-| Boca arriba |                                                                                  |
-| Boca abajo  |                                                                                  |
-| De lado     | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
+| Nombre      | Humo Caliente ?                                                                     |
+| ----------- | ----------------------------------------------------------------------------------- |
+| Japonés     | あついえんまく                                                                             |
+| Tipo        | Fuego                                                                               |
+| Código      | ESW02-006                                                                           |
+| Pokémon     | Charmeleon                                                                          |
+| Energía     | {R}{R}{R}{R}                                                                        |
+| Daño        | 30                                                                                  |
+| Efecto      |                                                                                     |
+| De pie      | En el próximo turno de tu rival, si el Charakoro cae en {hs}{do}, ese ataque falla. |
+| De cabeza   |                                                                                     |
+| Boca arriba |                                                                                     |
+| Boca abajo  |                                                                                     |
+| De lado     | En el próximo turno de tu rival, si el Charakoro cae en {hs}{do}, ese ataque falla. |
 
-[Hot Smokescreen](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
+[Humo Caliente](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
-#### Flare Tail
+#### Cola Destellante
 
-| Nombre      | Flare Tail                              |
+| Nombre      | Cola Destellante                        |
 | ----------- | --------------------------------------- |
 | Japonés     | フレアテール                                  |
 | Tipo        | Fuego                                   |
@@ -135,32 +135,32 @@
 | Boca abajo  | Este ataque no hace nada.               |
 | De lado     |                                         |
 
-[Flare Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard03.webp)
+[Cola Destellante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### ¡Evolución!
 
-| Nombre      | Evolution Chance!                                                                                                |
-| ----------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                                          |
-| Tipo        | Evolution                                                                                                        |
-| Código      | ESW02-008                                                                                                        |
-| Pokémon     | Charmeleon→Charizard                                                                                             |
-| Energía     |                                                                                                                  |
-| Daño        |                                                                                                                  |
-| Efecto      | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| De pie      | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De cabeza   |                                                                                                                  |
-| Boca arriba |                                                                                                                  |
-| Boca abajo  |                                                                                                                  |
-| De lado     |                                                                                                                  |
+| Nombre      | ¡Evolución!                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------ |
+| Japonés     | 進化チャンス！                                                                                          |
+| Tipo        | Evolución                                                                                        |
+| Código      | ESW02-008                                                                                        |
+| Pokémon     | Charmeleon→Charizard                                                                             |
+| Energía     |                                                                                                  |
+| Daño        |                                                                                                  |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu HP incrementa en 30! |
+| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
+| De cabeza   |                                                                                                  |
+| Boca arriba |                                                                                                  |
+| Boca abajo  |                                                                                                  |
+| De lado     |                                                                                                  |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
+[!Evolución!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
 
-### Charizard Cards
+### Cartas de Charizard
 
-#### Flame Acceleration
+#### Aceleración Ígnea ?
 
-| Nombre      | Flame Acceleration                                                   |
+| Nombre      | Aceleración Ígnea ?                                                  |
 | ----------- | -------------------------------------------------------------------- |
 | Japonés     | フレイムアクセル                                                             |
 | Tipo        | Fuego                                                                |
@@ -175,7 +175,7 @@
 | Boca abajo  | En tu próximo turno, incrementa el número de Enekoro que tiras en 2. |
 | De lado     |                                                                      |
 
-[Flame Acceleration](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard01.webp)
+[Acceleración Ígnea](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard01.webp)
 
 #### Ala Ígnea
 

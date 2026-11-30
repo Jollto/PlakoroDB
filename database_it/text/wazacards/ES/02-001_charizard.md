@@ -1,6 +1,6 @@
-## Charizard's Evolution Set
+## Charizard Evolution Set
 
-### Charmander's Cards
+### Carte Charmender
 
 #### Burn ?
 
@@ -78,7 +78,7 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
 
-### Charmeleon's Cards
+### Charmeleon Cards
 
 #### Steady Firebreathing
 
@@ -156,7 +156,7 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
 
-### Charizard's Cards
+### Charizard Cards
 
 #### Flame Acceleration
 

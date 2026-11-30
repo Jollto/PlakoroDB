@@ -76,13 +76,13 @@
 | Boca abajo  |                                                                                                  |
 | De lado     |                                                                                                  |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
+[!Evolución!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
-### Ivysaur Cards
+### Cartas de Ivysaur
 
-#### Leaf Tackle ?
+#### Placaje Hoja ?
 
-| Nombre      | Leaf Tackle ?                           |
+| Nombre      | Placaje Hoja ?                          |
 | ----------- | --------------------------------------- |
 | Japonés     | リーフタックル                                 |
 | Tipo        | Planta                                  |
@@ -97,11 +97,11 @@
 | Boca abajo  |                                         |
 | De lado     | Este ataque hace 20 puntos de daño más. |
 
-[Leaf Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
+[Placaje Hoja](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
 
-#### Sleep Powder
+#### Somnífero
 
-| Nombre      | Sleep Powder                                                                            |
+| Nombre      | Somnífero                                                                               |
 | ----------- | --------------------------------------------------------------------------------------- |
 | Japonés     | ねむりごな                                                                                   |
 | Tipo        | Planta                                                                                  |
@@ -116,11 +116,11 @@
 | Boca abajo  |                                                                                         |
 | De lado     | En el próximo turno de tu rival, si el Charakoro cae en {do}{s1}{s2}, ese ataque falla. |
 
-[Sleep Powder](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
+[Somnífero](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
 
-#### Mega Drain
+#### Megaagotar
 
-| Nombre      | Mega Drain                              |
+| Nombre      | Megaagotar                              |
 | ----------- | --------------------------------------- |
 | Japonés     | メガドレイン                                  |
 | Tipo        | Planta                                  |
@@ -135,7 +135,7 @@
 | Boca abajo  |                                         |
 | De lado     |                                         |
 
-[Mega Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
+[Megaagotar](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
 
 #### ¡Evolución!
 
@@ -154,13 +154,13 @@
 | Boca abajo  |                                                                                                  |
 | De lado     |                                                                                                  |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
+[!Evolución!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 
-### Venusaur Cards
+### Cartas de Venusaur
 
-#### Vitality Drain
+#### Robaenergía
 
-| Nombre      | Vitality Drain                                                              |
+| Nombre      | Robaenergía                                                                 |
 | ----------- | --------------------------------------------------------------------------- |
 | Japonés     | パワードレイン                                                                     |
 | Tipo        | Planta                                                                      |
@@ -175,30 +175,30 @@
 | Boca abajo  |                                                                             |
 | De lado     | En el próximo turno de tu rival, reduce el número de Enekoro que tira en 2. |
 
-[Vitality Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
+[Robaenergía](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
 
-#### Synthesis
+#### Fotosíntesis
 
-| Nombre      | Synthesis                               |
-| ----------- | --------------------------------------- |
-| Japonés     | こうごうせい                                  |
-| Tipo        | Planta                                  |
-| Código      | ESW01-010                               |
-| Pokémon     | Venusaur                                |
-| Energía     | {G}{G}{G}{G}{G}                         |
-| Daño        |                                         |
-| Efecto      | Cura 20 puntos de daño de este Pokémon. |
-| De pie      | Heal 40 more damage from this Pokémon.  |
-| De cabeza   |                                         |
-| Boca arriba |                                         |
-| Boca abajo  | Heal 40 more damage from this Pokémon.  |
-| De lado     |                                         |
+| Nombre      | Fotosíntesis                                |
+| ----------- | ------------------------------------------- |
+| Japonés     | こうごうせい                                      |
+| Tipo        | Planta                                      |
+| Código      | ESW01-010                                   |
+| Pokémon     | Venusaur                                    |
+| Energía     | {G}{G}{G}{G}{G}                             |
+| Daño        |                                             |
+| Efecto      | Cura 20 puntos de daño de este Pokémon.     |
+| De pie      | Cura 40 puntos de daño más de este Pokémon. |
+| De cabeza   |                                             |
+| Boca arriba |                                             |
+| Boca abajo  | Cura 40 puntos de daño más de este Pokémon. |
+| De lado     |                                             |
 
-[Synthesis](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
+[Fotosíntesis](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
 
-#### Leaf Storm
+#### Lluevehojas
 
-| Nombre      | Leaf Storm                              |
+| Nombre      | Lluevehojas                             |
 | ----------- | --------------------------------------- |
 | Japonés     | リーフストーム                                 |
 | Tipo        | Planta                                  |
@@ -213,30 +213,30 @@
 | Boca abajo  |                                         |
 | De lado     |                                         |
 
-[Leaf Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard03.webp)
+[Lluevehojas](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard03.webp)
 
-#### Blossom Tornado ?
+#### Tornado de Flores ?
 
-| Nombre      | Blossom Tornado ?                                              |
-| ----------- | -------------------------------------------------------------- |
-| Japonés     | ブロッサムトルネード                                                     |
-| Tipo        | Planta                                                         |
-| Código      | ESW01-012                                                      |
-| Pokémon     | Venusaur                                                       |
-| Energía     | {C}{C}{C}{C}{C}{C}{C}                                          |
-| Daño        | 40                                                             |
-| Efecto      |                                                                |
-| De pie      | Heal 10 damage from this Pokémon for each {G} energy produced. |
-| De cabeza   |                                                                |
-| Boca arriba | Heal 10 damage from this Pokémon for each {G} energy produced. |
-| Boca abajo  |                                                                |
-| De lado     |                                                                |
+| Nombre      | Tornado de Flores ?                                                    |
+| ----------- | ---------------------------------------------------------------------- |
+| Japonés     | ブロッサムトルネード                                                             |
+| Tipo        | Planta                                                                 |
+| Código      | ESW01-012                                                              |
+| Pokémon     | Venusaur                                                               |
+| Energía     | {C}{C}{C}{C}{C}{C}{C}                                                  |
+| Daño        | 40                                                                     |
+| Efecto      |                                                                        |
+| De pie      | Cura 10 puntos de daño de este Pokémon por cada Energía {G} producida. |
+| De cabeza   |                                                                        |
+| Boca arriba | Cura 10 puntos de daño de este Pokémon por cada Energía {G} producida. |
+| Boca abajo  |                                                                        |
+| De lado     |                                                                        |
 
-[Blossom Tornado](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard04.webp)
+[Tornado de Flores](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard04.webp)
 
-#### Poison Whip ?
+#### Látigo Venenoso ?
 
-| Nombre      | Poison Whip ?                                                                            |
+| Nombre      | Látigo Venenoso ?                                                                        |
 | ----------- | ---------------------------------------------------------------------------------------- |
 | Japonés     | ポイズンウィップ                                                                                 |
 | Tipo        | Siniestro                                                                                |
@@ -251,4 +251,4 @@
 | Boca abajo  |                                                                                          |
 | De lado     | Elige 1 de los ataques de tu rival. Durante su próximo turno, no pueden usar ese ataque. |
 
-[Poison Whip](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)
+[Látigo Venenoso](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)

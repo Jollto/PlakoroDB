@@ -179,20 +179,20 @@
 
 #### Double Launcher
 
-| Nome            | Double Launcher                                                                          |
-| --------------- | ---------------------------------------------------------------------------------------- |
-| Japonês         | ダブルランチャー                                                                                 |
-| Tipo            | Água                                                                                     |
-| Código          | ESW03-010                                                                                |
-| Pokémon         | Blastoise                                                                                |
-| Energia         | {W}{W}{W}{W}{W}                                                                          |
-| Dano            |                                                                                          |
-| Efeito          | Role o seu Charakoro 2 vezes.                                                            |
-| Em pé           | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| De ponta-cabeça |                                                                                          |
-| De costas       | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| De bruços       | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| De lado         |                                                                                          |
+| Nome            | Double Launcher                                                         |
+| --------------- | ----------------------------------------------------------------------- |
+| Japonês         | ダブルランチャー                                                                |
+| Tipo            | Água                                                                    |
+| Código          | ESW03-010                                                               |
+| Pokémon         | Blastoise                                                               |
+| Energia         | {W}{W}{W}{W}{W}                                                         |
+| Dano            |                                                                         |
+| Efeito          | Role o seu Charakoro 2 vezes.                                           |
+| Em pé           | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| De ponta-cabeça |                                                                         |
+| De costas       | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| De bruços       | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| De lado         |                                                                         |
 
 [Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 
@@ -213,7 +213,7 @@
 | De bruços       | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
 | De lado         |                                                                               |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
+[Hydroanger](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
 
 #### Torrent Shelter ?
 
@@ -232,7 +232,7 @@
 | De bruços       | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
 | De lado         |                                                                                                                |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
+[Torrent Shelter](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
 
 #### Focus Blast
 

@@ -132,6 +132,86 @@
 
 [Dragonite](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_characard.webp)
 
+## Evolution Set
+
+### [Ivysaur](../cards/characards/ESC01-002_ivysaur.png)
+
+| Name      | Ivysaur   |
+| --------- | --------- |
+| Type      | Grass     |
+| Code      | ESC01-002 |
+| Weakness  | Fire      |
+| HP        | 150       |
+| Evolution | Yes       |
+| Enekoro   | 4         |
+
+[Ivysaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_characard.webp)
+
+### [Venusaur](../cards/characards/ESC01-002_venusaur.png)
+
+| Name      | Venusaur  |
+| --------- | --------- |
+| Type      | Grass     |
+| Code      | ESC01-003 |
+| Weakness  | Fire      |
+| HP        | 180       |
+| Evolution | Yes       |
+| Enekoro   | 5         |
+
+[Venusaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_characard.webp)
+
+### [Charmeleon](../cards/characards/ESC01-002_charmeleon.png)
+
+| Name      | Charmeleon |
+| --------- | ---------- |
+| Type      | Fire       |
+| Code      | ESC02-002  |
+| Weakness  | Water      |
+| HP        | 150        |
+| Evolution | Yes        |
+| Enekoro   | 4          |
+
+[Charmeleon](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_characard.webp)
+
+### [Charizard](../cards/characards/ESC01-002_charizard.png)
+
+| Name      | Charizard |
+| --------- | --------- |
+| Type      | Fire      |
+| Code      | ESC02-003 |
+| Weakness  | Water     |
+| HP        | 180       |
+| Evolution | Yes       |
+| Enekoro   | 5         |
+
+[Charizard](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_characard.webp)
+
+### [Wartortle](../cards/characards/ESC01-002_wartortle.png)
+
+| Name      | Wartortle |
+| --------- | --------- |
+| Type      | Water     |
+| Code      | ESC03-002 |
+| Weakness  | Electric  |
+| HP        | 150       |
+| Evolution | Yes       |
+| Enekoro   | 4         |
+
+[Wartortle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_characard.webp)
+
+### [Blastoise](../cards/characards/ESC01-002_blastoise.png)
+
+| Name      | Blastoise |
+| --------- | --------- |
+| Type      | Water     |
+| Code      | ESC03-003 |
+| Weakness  | Electric  |
+| HP        | 180       |
+| Evolution | Yes       |
+| Enekoro   | 5         |
+
+[Blastoise](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_characard.webp)
+
 ## Exploration Box 1
 
 ### [Pinsir](../cards/characards/EBC01-001_pinsir.png)

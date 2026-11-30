@@ -23,20 +23,20 @@
 
 #### Mini Drain
 
-| Name      | Mini Drain                     |
-| --------- | ------------------------------ |
-| Japanese  | プチドレイン                   |
-| Type      | Grass                          |
-| Code      | ESW01-002                      |
-| Pokémon   | Bulbasaur                      |
-| Energy    | {G}{G}                         |
-| Damage    | 20                             |
-| Effect    |                                |
-| Standing  | このポケモンのHPを20回復する。 |
-| Handstand |                                |
-| Back      | このポケモンのHPを20回復する。 |
-| Down      |                                |
-| Sideways  |                                |
+| Name      | Mini Drain                        |
+| --------- | --------------------------------- |
+| Japanese  | プチドレイン                      |
+| Type      | Grass                             |
+| Code      | ESW01-002                         |
+| Pokémon   | Bulbasaur                         |
+| Energy    | {G}{G}                            |
+| Damage    | 20                                |
+| Effect    |                                   |
+| Standing  | Heal 20 damage from this Pokémon. |
+| Handstand |                                   |
+| Back      | Heal 20 damage from this Pokémon. |
+| Down      |                                   |
+| Sideways  |                                   |
 
 [Mini Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard02.webp)
 
@@ -101,39 +101,39 @@
 
 #### Sleep Powder
 
-| Name      | Sleep Powder                                                                           |
-| --------- | -------------------------------------------------------------------------------------- |
-| Japanese  | ねむりごな                                                                             |
-| Type      | Grass                                                                                  |
-| Code      | ESW01-006                                                                              |
-| Pokémon   | Ivysaur                                                                                |
-| Energy    | {G}{G}{G}{G}                                                                           |
-| Damage    | 20                                                                                     |
-| Effect    |                                                                                        |
-| Standing  | 次の相手の番、相手が使うワザのキャラコロで{do}{s1}{s2}が出たなら、そのワザは失敗する。 |
-| Handstand |                                                                                        |
-| Back      |                                                                                        |
-| Down      |                                                                                        |
-| Sideways  | 次の相手の番、相手が使うワザのキャラコロで{do}{s1}{s2}が出たなら、そのワザは失敗する。 |
+| Name      | Sleep Powder                                                                         |
+| --------- | ------------------------------------------------------------------------------------ |
+| Japanese  | ねむりごな                                                                           |
+| Type      | Grass                                                                                |
+| Code      | ESW01-006                                                                            |
+| Pokémon   | Ivysaur                                                                              |
+| Energy    | {G}{G}{G}{G}                                                                         |
+| Damage    | 20                                                                                   |
+| Effect    |                                                                                      |
+| Standing  | On the opponent's next turn, if the Charakoro rolls {do}{s1}{s2}, that attack fails. |
+| Handstand |                                                                                      |
+| Back      |                                                                                      |
+| Down      |                                                                                      |
+| Sideways  | On the opponent's next turn, if the Charakoro rolls {do}{s1}{s2}, that attack fails. |
 
 [Sleep Powder](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
 
 #### Mega Drain
 
-| Name      | Mega Drain                     |
-| --------- | ------------------------------ |
-| Japanese  | メガドレイン                   |
-| Type      | Grass                          |
-| Code      | ESW01-007                      |
-| Pokémon   | Ivysaur                        |
-| Energy    | {G}{G}{G}{G}{G}                |
-| Damage    | 40                             |
-| Effect    |                                |
-| Standing  | このポケモンのHPを50回復する。 |
-| Handstand |                                |
-| Back      | このポケモンのHPを50回復する。 |
-| Down      |                                |
-| Sideways  |                                |
+| Name      | Mega Drain                        |
+| --------- | --------------------------------- |
+| Japanese  | メガドレイン                      |
+| Type      | Grass                             |
+| Code      | ESW01-007                         |
+| Pokémon   | Ivysaur                           |
+| Energy    | {G}{G}{G}{G}{G}                   |
+| Damage    | 40                                |
+| Effect    |                                   |
+| Standing  | Heal 50 damage from this Pokémon. |
+| Handstand |                                   |
+| Back      | Heal 50 damage from this Pokémon. |
+| Down      |                                   |
+| Sideways  |                                   |
 
 [Mega Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
 
@@ -179,20 +179,20 @@
 
 #### Synthesis
 
-| Name      | Synthesis                      |
-| --------- | ------------------------------ |
-| Japanese  | こうごうせい                   |
-| Type      | Grass                          |
-| Code      | ESW01-010                      |
-| Pokémon   | Venusaur                       |
-| Energy    | {G}{G}{G}{G}{G}                |
-| Damage    |                                |
-| Effect    | このポケモンのHPを20回復する。 |
-| Standing  | さらに40回復する。             |
-| Handstand |                                |
-| Back      |                                |
-| Down      | さらに40回復する。             |
-| Sideways  |                                |
+| Name      | Synthesis                         |
+| --------- | --------------------------------- |
+| Japanese  | こうごうせい                      |
+| Type      | Grass                             |
+| Code      | ESW01-010                         |
+| Pokémon   | Venusaur                          |
+| Energy    | {G}{G}{G}{G}{G}                   |
+| Damage    |                                   |
+| Effect    | Heal 20 damage from this Pokémon. |
+| Standing  | さらに40回復する。                |
+| Handstand |                                   |
+| Back      |                                   |
+| Down      | さらに40回復する。                |
+| Sideways  |                                   |
 
 [Synthesis](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
 

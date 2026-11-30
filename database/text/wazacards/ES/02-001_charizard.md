@@ -101,20 +101,20 @@
 
 #### Hot Smokescreen ?
 
-| Name      | Hot Smokescreen ?                                                                  |
-| --------- | ---------------------------------------------------------------------------------- |
-| Japanese  | あついえんまく                                                                     |
-| Type      | Fire                                                                               |
-| Code      | ESW02-006                                                                          |
-| Pokémon   | Charmeleon                                                                         |
-| Energy    | {R}{R}{R}{R}                                                                       |
-| Damage    | 30                                                                                 |
-| Effect    |                                                                                    |
-| Standing  | 次の相手の番、相手が使うワザのキャラコロで{hs}{do}が出たなら、そのワザは失敗する。 |
-| Handstand |                                                                                    |
-| Back      |                                                                                    |
-| Down      |                                                                                    |
-| Sideways  | 次の相手の番、相手が使うワザのキャラコロで{hs}{do}が出たなら、そのワザは失敗する。 |
+| Name      | Hot Smokescreen ?                                                                |
+| --------- | -------------------------------------------------------------------------------- |
+| Japanese  | あついえんまく                                                                   |
+| Type      | Fire                                                                             |
+| Code      | ESW02-006                                                                        |
+| Pokémon   | Charmeleon                                                                       |
+| Energy    | {R}{R}{R}{R}                                                                     |
+| Damage    | 30                                                                               |
+| Effect    |                                                                                  |
+| Standing  | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
+| Handstand |                                                                                  |
+| Back      |                                                                                  |
+| Down      |                                                                                  |
+| Sideways  | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
 
 [Hot Smokescreen](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 

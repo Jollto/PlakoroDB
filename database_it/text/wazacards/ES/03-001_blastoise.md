@@ -6,7 +6,7 @@
 
 | Nome           | Rain Splash |
 | -------------- | ----------- |
-| Giapponese     | みずかけ        |
+| Giapponese     | みずかけ    |
 | Tipo           | Acqua       |
 | Codice         | ESW03-001   |
 | Pokémon        | Squirtle    |
@@ -25,7 +25,7 @@
 
 | Nome           | Shell Tackle ?                                                                      |
 | -------------- | ----------------------------------------------------------------------------------- |
-| Giapponese     | こうらタックル                                                                             |
+| Giapponese     | こうらタックル                                                                      |
 | Tipo           | Acqua                                                                               |
 | Codice         | ESW03-002                                                                           |
 | Pokémon        | Squirtle                                                                            |
@@ -42,20 +42,20 @@
 
 #### Spinning Attack
 
-| Nome           | Spinning Attack |
-| -------------- | --------------- |
-| Giapponese     | かいてんアタック        |
-| Tipo           | Acqua           |
-| Codice         | ESW03-003       |
-| Pokémon        | Squirtle        |
-| Energia        | {W}{W}{W}       |
-| Danni          | 20              |
-| Effetto        |                 |
-| In Piedi       | +20 danni.      |
-| A testa in giù |                 |
-| Supino         |                 |
-| Prono          | +20 danni.      |
-| Sui fianchi    | +20 danni.      |
+| Nome           | Spinning Attack  |
+| -------------- | ---------------- |
+| Giapponese     | かいてんアタック |
+| Tipo           | Acqua            |
+| Codice         | ESW03-003        |
+| Pokémon        | Squirtle         |
+| Energia        | {W}{W}{W}        |
+| Danni          | 20               |
+| Effetto        |                  |
+| In Piedi       | +20 danni.       |
+| A testa in giù |                  |
+| Supino         |                  |
+| Prono          | +20 danni.       |
+| Sui fianchi    | +20 danni.       |
 
 [Spinning Attack](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
 
@@ -63,7 +63,7 @@
 
 | Nome           | Evolution Chance!                                                                                                |
 | -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                          |
+| Giapponese     | 進化チャンス！                                                                                                   |
 | Tipo           | Evolution                                                                                                        |
 | Codice         | ESW03-004                                                                                                        |
 | Pokémon        | Squirtle→Wartortle                                                                                               |
@@ -82,20 +82,20 @@
 
 #### Wave Splash
 
-| Nome           | Wave Splash |
-| -------------- | ----------- |
-| Giapponese     | スプラッシュ      |
-| Tipo           | Acqua       |
-| Codice         | ESW03-005   |
-| Pokémon        | Wartortle   |
-| Energia        | {W}{W}{W}   |
-| Danni          | 20          |
-| Effetto        |             |
-| In Piedi       | +30 danni.  |
-| A testa in giù |             |
-| Supino         |             |
-| Prono          |             |
-| Sui fianchi    | +30 danni.  |
+| Nome           | Wave Splash  |
+| -------------- | ------------ |
+| Giapponese     | スプラッシュ |
+| Tipo           | Acqua        |
+| Codice         | ESW03-005    |
+| Pokémon        | Wartortle    |
+| Energia        | {W}{W}{W}    |
+| Danni          | 20           |
+| Effetto        |              |
+| In Piedi       | +30 danni.   |
+| A testa in giù |              |
+| Supino         |              |
+| Prono          |              |
+| Sui fianchi    | +30 danni.   |
 
 [Wave Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
 
@@ -103,7 +103,7 @@
 
 | Nome           | Shell Press                                                                         |
 | -------------- | ----------------------------------------------------------------------------------- |
-| Giapponese     | こうらプレス                                                                              |
+| Giapponese     | こうらプレス                                                                        |
 | Tipo           | Acqua                                                                               |
 | Codice         | ESW03-006                                                                           |
 | Pokémon        | Wartortle                                                                           |
@@ -122,7 +122,7 @@
 
 | Nome           | Aqua Tail       |
 | -------------- | --------------- |
-| Giapponese     | アクアテール          |
+| Giapponese     | アクアテール    |
 | Tipo           | Acqua           |
 | Codice         | ESW03-007       |
 | Pokémon        | Wartortle       |
@@ -141,7 +141,7 @@
 
 | Nome           | Evolution Chance!                                                                                                |
 | -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                          |
+| Giapponese     | 進化チャンス！                                                                                                   |
 | Tipo           | Evolution                                                                                                        |
 | Codice         | ESW03-004                                                                                                        |
 | Pokémon        | Wartortle→Blastoise                                                                                              |
@@ -162,7 +162,7 @@
 
 | Nome           | Shell Strike ?                                                                      |
 | -------------- | ----------------------------------------------------------------------------------- |
-| Giapponese     | こうらストライク                                                                            |
+| Giapponese     | こうらストライク                                                                    |
 | Tipo           | Acqua                                                                               |
 | Codice         | ESW03-009                                                                           |
 | Pokémon        | Blastoise                                                                           |
@@ -181,7 +181,7 @@
 
 | Nome           | Double Launcher                                                         |
 | -------------- | ----------------------------------------------------------------------- |
-| Giapponese     | ダブルランチャー                                                                |
+| Giapponese     | ダブルランチャー                                                        |
 | Tipo           | Acqua                                                                   |
 | Codice         | ESW03-010                                                               |
 | Pokémon        | Blastoise                                                               |
@@ -200,7 +200,7 @@
 
 | Nome           | Hydroanger ?                                                                  |
 | -------------- | ----------------------------------------------------------------------------- |
-| Giapponese     | ハイドロアンガー                                                                      |
+| Giapponese     | ハイドロアンガー                                                              |
 | Tipo           | Acqua                                                                         |
 | Codice         | ESW03-011                                                                     |
 | Pokémon        | Blastoise                                                                     |
@@ -219,7 +219,7 @@
 
 | Nome           | Torrent Shelter ?                                                                                              |
 | -------------- | -------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | げきりゅうシェルター                                                                                                     |
+| Giapponese     | げきりゅうシェルター                                                                                           |
 | Tipo           | Acqua                                                                                                          |
 | Codice         | ESW03-012                                                                                                      |
 | Pokémon        | Blastoise                                                                                                      |
@@ -238,7 +238,7 @@
 
 | Nome           | Focus Blast            |
 | -------------- | ---------------------- |
-| Giapponese     | きあいだま                  |
+| Giapponese     | きあいだま             |
 | Tipo           | Lotta                  |
 | Codice         | ESW03-013              |
 | Pokémon        | Blastoise              |

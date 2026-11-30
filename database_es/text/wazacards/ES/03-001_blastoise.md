@@ -69,7 +69,7 @@
 | Pokémon     | Squirtle→Wartortle                                                                               |
 | Energía     |                                                                                                  |
 | Daño        |                                                                                                  |
-| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu HP incrementa en 30! |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu PS incrementa en 30! |
 | De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
 | De cabeza   |                                                                                                  |
 | Boca arriba |                                                                                                  |
@@ -147,7 +147,7 @@
 | Pokémon     | Wartortle→Blastoise                                                                              |
 | Energía     |                                                                                                  |
 | Daño        |                                                                                                  |
-| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu HP incrementa en 30! |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu PS incrementa en 30! |
 | De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
 | De cabeza   |                                                                                                  |
 | Boca arriba |                                                                                                  |

@@ -1,6 +1,6 @@
-## Venusaur's Evolution Set
+## Venusaur Evolution Set
 
-### Bulbasaur's Cards
+### Bulbasaur Cards
 
 #### Hook
 
@@ -78,7 +78,7 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
-### Ivysaur's Cards
+### Ivysaur Cards
 
 #### Leaf Tackle ?
 
@@ -156,7 +156,7 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 
-### Venusaur's Cards
+### Venusaur Cards
 
 #### Vitality Drain
 

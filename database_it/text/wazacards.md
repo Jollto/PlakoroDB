@@ -63,6 +63,20 @@
 
 [Carte Dragonite](wazacards/ST/11-001_dragonite.md)
 
+## Evolution Set
+
+### Venusaur
+
+[Venusaur Evolution Set](wazacards/ES/01-001_venusaur.md)
+
+### Charizard
+
+[Charizard Evolution Set](wazacards/ES/02-001_charizard.md)
+
+### Blastoise
+
+[Blastoise Evolution Set](wazacards/ES/03-001_blastoise.md)
+
 ## Box Esplorazione 1
 
 ### Pinsir

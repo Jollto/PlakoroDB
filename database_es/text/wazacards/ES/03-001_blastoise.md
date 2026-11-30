@@ -6,7 +6,7 @@
 
 | Nombre      | Golpe de Lluvia                         |
 | ----------- | --------------------------------------- |
-| Japonés     | みずかけ                                |
+| Japonés     | みずかけ                                    |
 | Tipo        | Agua                                    |
 | Código      | ESW03-001                               |
 | Pokémon     | Squirtle                                |
@@ -25,7 +25,7 @@
 
 | Nombre      | Placaje Caparazón ?                                                                             |
 | ----------- | ----------------------------------------------------------------------------------------------- |
-| Japonés     | こうらタックル                                                                                  |
+| Japonés     | こうらタックル                                                                                         |
 | Tipo        | Agua                                                                                            |
 | Código      | ESW03-002                                                                                       |
 | Pokémon     | Squirtle                                                                                        |
@@ -44,7 +44,7 @@
 
 | Nombre      | Ataque Giratorio                        |
 | ----------- | --------------------------------------- |
-| Japonés     | かいてんアタック                        |
+| Japonés     | かいてんアタック                                |
 | Tipo        | Agua                                    |
 | Código      | ESW03-003                               |
 | Pokémon     | Squirtle                                |
@@ -63,7 +63,7 @@
 
 | Nombre      | ¡Evolución!                                                                                      |
 | ----------- | ------------------------------------------------------------------------------------------------ |
-| Japonés     | 進化チャンス！                                                                                   |
+| Japonés     | 進化チャンス！                                                                                          |
 | Tipo        | Evolución                                                                                        |
 | Código      | ESW03-004                                                                                        |
 | Pokémon     | Squirtle→Wartortle                                                                               |
@@ -84,7 +84,7 @@
 
 | Nombre      | Chapoteo Ondulante                      |
 | ----------- | --------------------------------------- |
-| Japonés     | スプラッシュ                            |
+| Japonés     | スプラッシュ                                  |
 | Tipo        | Agua                                    |
 | Código      | ESW03-005                               |
 | Pokémon     | Wartortle                               |
@@ -103,7 +103,7 @@
 
 | Nombre      | Plancha Caparazón ?                                                                             |
 | ----------- | ----------------------------------------------------------------------------------------------- |
-| Japonés     | こうらプレス                                                                                    |
+| Japonés     | こうらプレス                                                                                          |
 | Tipo        | Agua                                                                                            |
 | Código      | ESW03-006                                                                                       |
 | Pokémon     | Wartortle                                                                                       |
@@ -122,7 +122,7 @@
 
 | Nombre      | Acua Cola                               |
 | ----------- | --------------------------------------- |
-| Japonés     | アクアテール                            |
+| Japonés     | アクアテール                                  |
 | Tipo        | Agua                                    |
 | Código      | ESW03-007                               |
 | Pokémon     | Wartortle                               |
@@ -141,7 +141,7 @@
 
 | Nombre      | ¡Evolución!                                                                                      |
 | ----------- | ------------------------------------------------------------------------------------------------ |
-| Japonés     | 進化チャンス！                                                                                   |
+| Japonés     | 進化チャンス！                                                                                          |
 | Tipo        | Evolución                                                                                        |
 | Código      | ESW03-004                                                                                        |
 | Pokémon     | Wartortle→Blastoise                                                                              |
@@ -162,7 +162,7 @@
 
 | Nombre      | Impacto Caparazón ?                                                                             |
 | ----------- | ----------------------------------------------------------------------------------------------- |
-| Japonés     | こうらストライク                                                                                |
+| Japonés     | こうらストライク                                                                                        |
 | Tipo        | Agua                                                                                            |
 | Código      | ESW03-009                                                                                       |
 | Pokémon     | Blastoise                                                                                       |
@@ -181,7 +181,7 @@
 
 | Nombre      | Lanzador Doble                                                             |
 | ----------- | -------------------------------------------------------------------------- |
-| Japonés     | ダブルランチャー                                                           |
+| Japonés     | ダブルランチャー                                                                   |
 | Tipo        | Agua                                                                       |
 | Código      | ESW03-010                                                                  |
 | Pokémon     | Blastoise                                                                  |
@@ -200,7 +200,7 @@
 
 | Nombre      | Hidrofuria ?                                                                 |
 | ----------- | ---------------------------------------------------------------------------- |
-| Japonés     | ハイドロアンガー                                                             |
+| Japonés     | ハイドロアンガー                                                                     |
 | Tipo        | Agua                                                                         |
 | Código      | ESW03-011                                                                    |
 | Pokémon     | Blastoise                                                                    |
@@ -219,7 +219,7 @@
 
 | Nombre      | Refugio Torrencial ?                                                                                                           |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| Japonés     | げきりゅうシェルター                                                                                                           |
+| Japonés     | げきりゅうシェルター                                                                                                                     |
 | Tipo        | Agua                                                                                                                           |
 | Código      | ESW03-012                                                                                                                      |
 | Pokémon     | Blastoise                                                                                                                      |
@@ -238,7 +238,7 @@
 
 | Nombre      | Onda Certera                            |
 | ----------- | --------------------------------------- |
-| Japonés     | きあいだま                              |
+| Japonés     | きあいだま                                   |
 | Tipo        | Lucha                                   |
 | Código      | ESW03-013                               |
 | Pokémon     | Blastoise                               |

@@ -99,20 +99,20 @@
 
 #### Cola Vendaval ?
 
-| Nombre      | Cola Vendaval ?                                                                                                |
-| ----------- | -------------------------------------------------------------------------------------------------------------- |
-| Japonés     | ハリケーンテール                                                                                                       |
-| Tipo        | Eléctrico                                                                                                      |
-| Código      | STW11-006                                                                                                      |
-| Pokémon     | Dragonite                                                                                                      |
-| Energía     | {L}{L}{C}{C}                                                                                                   |
-| Daño        | 20                                                                                                             |
-| Efecto      | Tira tu Charakoro 3 veces.                                                                     |
-| De pie      | Por cada tirada correcta de Charakoro con este ataque, este ataque hace 20 puntos de daño más. |
-| De cabeza   |                                                                                                                |
-| Boca arriba |                                                                                                                |
-| Boca abajo  |                                                                                                                |
-| De lado     | Por cada tirada correcta de Charakoro con este ataque, este ataque hace 20 puntos de daño más. |
+| Nombre      | Cola Vendaval ?                                                                         |
+| ----------- | --------------------------------------------------------------------------------------- |
+| Japonés     | ハリケーンテール                                                                                |
+| Tipo        | Eléctrico                                                                               |
+| Código      | STW11-006                                                                               |
+| Pokémon     | Dragonite                                                                               |
+| Energía     | {L}{L}{C}{C}                                                                            |
+| Daño        | 20                                                                                      |
+| Efecto      | Tira tu Charakoro 3 veces.                                              |
+| De pie      | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| De cabeza   |                                                                                         |
+| Boca arriba |                                                                                         |
+| Boca abajo  |                                                                                         |
+| De lado     | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
 
 [Cola Vendaval](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 

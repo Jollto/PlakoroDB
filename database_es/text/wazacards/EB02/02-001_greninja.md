@@ -42,20 +42,20 @@
 
 #### Shuriken de Agua
 
-| Nombre      | Shuriken de Agua                                                                               |
-| ----------- | ---------------------------------------------------------------------------------------------- |
-| Japonés     | みずしゅりけん                                                                                        |
-| Tipo        | Agua                                                                                           |
-| Código      | EBW02-003                                                                                      |
-| Pokémon     | Greninja                                                                                       |
-| Energía     | {W}{W}{W}                                                                                      |
-| Daño        |                                                                                                |
-| Efecto      | Tira tu Charakoro 3 veces.                                                                     |
-| De pie      | Por cada tirada correcta de Charakoro con este ataque, este ataque hace 20 puntos de daño más. |
-| De cabeza   |                                                                                                |
-| Boca arriba |                                                                                                |
-| Boca abajo  |                                                                                                |
-| De lado     | Por cada tirada correcta de Charakoro con este ataque, este ataque hace 20 puntos de daño más. |
+| Nombre      | Shuriken de Agua                                                        |
+| ----------- | ----------------------------------------------------------------------- |
+| Japonés     | みずしゅりけん                                                                 |
+| Tipo        | Agua                                                                    |
+| Código      | EBW02-003                                                               |
+| Pokémon     | Greninja                                                                |
+| Energía     | {W}{W}{W}                                                               |
+| Daño        |                                                                         |
+| Efecto      | Tira tu Charakoro 3 veces.                                              |
+| De pie      | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| De cabeza   |                                                                         |
+| Boca arriba |                                                                         |
+| Boca abajo  |                                                                         |
+| De lado     | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
 
 [Shuriken de Agua](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard03.webp)
 
@@ -137,20 +137,20 @@
 
 #### Clon Jutsu ?
 
-| Nombre      | Clon Jutsu ?                                                                                 |
-| ----------- | -------------------------------------------------------------------------------------------- |
-| Japonés     | ぶんしんのじゅつ                                                                                     |
-| Tipo        | Agua                                                                                         |
-| Código      | EBW02-008                                                                                    |
-| Pokémon     | Greninja                                                                                     |
-| Energía     | {W}{W}{W}{W}                                                                                 |
-| Daño        |                                                                                              |
-| Efecto      | Tira tu Charakoro 2 veces.                                                                   |
-| De pie      | Cada vez que el Charakoro caiga bien en este ataque, este ataque hace 40 puntos de daño más. |
-| De cabeza   |                                                                                              |
-| Boca arriba |                                                                                              |
-| Boca abajo  |                                                                                              |
-| De lado     | Cada vez que el Charakoro caiga bien en este ataque, este ataque hace 40 puntos de daño más. |
+| Nombre      | Clon Jutsu ?                                                            |
+| ----------- | ----------------------------------------------------------------------- |
+| Japonés     | ぶんしんのじゅつ                                                                |
+| Tipo        | Agua                                                                    |
+| Código      | EBW02-008                                                               |
+| Pokémon     | Greninja                                                                |
+| Energía     | {W}{W}{W}{W}                                                            |
+| Daño        |                                                                         |
+| Efecto      | Tira tu Charakoro 2 veces.                                              |
+| De pie      | Each time the Charakoro roll succeeds, this attack does 40 more damage. |
+| De cabeza   |                                                                         |
+| Boca arriba |                                                                         |
+| Boca abajo  |                                                                         |
+| De lado     | Each time the Charakoro roll succeeds, this attack does 40 more damage. |
 
 [Clon Jutsu](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard08.webp)
 

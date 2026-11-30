@@ -179,20 +179,20 @@
 
 #### Double Launcher
 
-| Nome           | Double Launcher                                                                          |
-| -------------- | ---------------------------------------------------------------------------------------- |
-| Giapponese     | ダブルランチャー                                                                                 |
-| Tipo           | Acqua                                                                                    |
-| Codice         | ESW03-010                                                                                |
-| Pokémon        | Blastoise                                                                                |
-| Energia        | {W}{W}{W}{W}{W}                                                                          |
-| Danni          |                                                                                          |
-| Effetto        | Lancia il PokéDice 2 volte in totale per questa mossa.                                   |
-| In Piedi       | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| A testa in giù |                                                                                          |
-| Supino         | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| Prono          | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| Sui fianchi    |                                                                                          |
+| Nome           | Double Launcher                                                         |
+| -------------- | ----------------------------------------------------------------------- |
+| Giapponese     | ダブルランチャー                                                                |
+| Tipo           | Acqua                                                                   |
+| Codice         | ESW03-010                                                               |
+| Pokémon        | Blastoise                                                               |
+| Energia        | {W}{W}{W}{W}{W}                                                         |
+| Danni          |                                                                         |
+| Effetto        | Lancia il PokéDice 2 volte in totale per questa mossa.                  |
+| In Piedi       | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| A testa in giù |                                                                         |
+| Supino         | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| Prono          | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| Sui fianchi    |                                                                         |
 
 [Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 
@@ -213,7 +213,7 @@
 | Prono          | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
 | Sui fianchi    |                                                                               |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
+[Hydroanger](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
 
 #### Torrent Shelter ?
 
@@ -232,7 +232,7 @@
 | Prono          | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
 | Sui fianchi    |                                                                                                                |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
+[Torrent Shelter](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
 
 #### Focus Blast
 

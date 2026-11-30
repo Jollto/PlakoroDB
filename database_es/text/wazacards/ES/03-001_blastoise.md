@@ -1,10 +1,10 @@
-## Blastoise Evolution Set
+## Set de Evolución de Blastoise
 
 ### Cartas de Squirtle
 
-#### Rain Splash
+#### Golpe de Lluvia
 
-| Nombre      | Rain Splash                             |
+| Nombre      | Golpe de Lluvia                         |
 | ----------- | --------------------------------------- |
 | Japonés     | みずかけ                                    |
 | Tipo        | Agua                                    |
@@ -19,11 +19,11 @@
 | Boca abajo  | Este ataque hace 10 puntos de daño más. |
 | De lado     | Este ataque hace 10 puntos de daño más. |
 
-[Rain Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
+[Golpe de Lluvia](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
 
-#### Shell Tackle ?
+#### Placaje Caparazón ?
 
-| Nombre      | Shell Tackle ?                                                                                  |
+| Nombre      | Placaje Caparazón ?                                                                             |
 | ----------- | ----------------------------------------------------------------------------------------------- |
 | Japonés     | こうらタックル                                                                                         |
 | Tipo        | Agua                                                                                            |
@@ -38,11 +38,11 @@
 | Boca abajo  | Durante el próximo turno de tu rival, los ataques hacen 10 puntos de daño menos a este Pokémon. |
 | De lado     |                                                                                                 |
 
-[Shell Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
+[Placaje Caparazón](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
 
-#### Spinning Attack
+#### Ataque Giratorio
 
-| Nombre      | Spinning Attack                         |
+| Nombre      | Ataque Giratorio                        |
 | ----------- | --------------------------------------- |
 | Japonés     | かいてんアタック                                |
 | Tipo        | Agua                                    |
@@ -57,7 +57,7 @@
 | Boca abajo  | Este ataque hace 20 puntos de daño más. |
 | De lado     | Este ataque hace 20 puntos de daño más. |
 
-[Spinning Attack](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
+[Ataque Giratorio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
 
 #### ¡Evolución!
 
@@ -76,13 +76,13 @@
 | Boca abajo  |                                                                                                  |
 | De lado     |                                                                                                  |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
+[!Evolución!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
-### Wartortle Cards
+### Cartas de Wartortle
 
-#### Wave Splash
+#### Chapoteo Ondulante
 
-| Nombre      | Wave Splash                             |
+| Nombre      | Chapoteo Ondulante                      |
 | ----------- | --------------------------------------- |
 | Japonés     | スプラッシュ                                  |
 | Tipo        | Agua                                    |
@@ -97,11 +97,11 @@
 | Boca abajo  |                                         |
 | De lado     | Este ataque hace 30 puntos de daño más. |
 
-[Wave Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
+[Chapoteo Ondulante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
 
-#### Shell Press
+#### Plancha Caparazón ?
 
-| Nombre      | Shell Press                                                                                     |
+| Nombre      | Plancha Caparazón ?                                                                             |
 | ----------- | ----------------------------------------------------------------------------------------------- |
 | Japonés     | こうらプレス                                                                                          |
 | Tipo        | Agua                                                                                            |
@@ -116,11 +116,11 @@
 | Boca abajo  | Durante el próximo turno de tu rival, los ataques hacen 30 puntos de daño menos a este Pokémon. |
 | De lado     |                                                                                                 |
 
-[Shell Press](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
+[Plancha Caparazón](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
 
-#### Aqua Tail
+#### Acua Cola
 
-| Nombre      | Aqua Tail                               |
+| Nombre      | Acua Cola                               |
 | ----------- | --------------------------------------- |
 | Japonés     | アクアテール                                  |
 | Tipo        | Agua                                    |
@@ -135,7 +135,7 @@
 | Boca abajo  | Este ataque hace 30 puntos de daño más. |
 | De lado     |                                         |
 
-[Aqua Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
+[Acua Cola](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
 
 #### ¡Evolución!
 
@@ -156,11 +156,11 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 
-### Blastoise Cards
+### Cartas de Blastoise
 
-#### Shell Strike ?
+#### Impacto Caparazón ?
 
-| Nombre      | Shell Strike ?                                                                                  |
+| Nombre      | Impacto Caparazón ?                                                                             |
 | ----------- | ----------------------------------------------------------------------------------------------- |
 | Japonés     | こうらストライク                                                                                        |
 | Tipo        | Agua                                                                                            |
@@ -175,11 +175,11 @@
 | Boca abajo  |                                                                                                 |
 | De lado     | Durante el próximo turno de tu rival, los ataques hacen 30 puntos de daño menos a este Pokémon. |
 
-[Shell Strike](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
+[Impacto Caparazón](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
 
-#### Double Launcher
+#### Lanzador Doble
 
-| Nombre      | Double Launcher                                                                          |
+| Nombre      | Lanzador Doble                                                                           |
 | ----------- | ---------------------------------------------------------------------------------------- |
 | Japonés     | ダブルランチャー                                                                                 |
 | Tipo        | Agua                                                                                     |
@@ -194,49 +194,49 @@
 | Boca abajo  | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
 | De lado     |                                                                                          |
 
-[Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
+[Lanzador Doble](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 
-#### Hydroanger ?
+#### Hidrofuria ?
 
-| Nombre      | Hydroanger ?                                                                  |
-| ----------- | ----------------------------------------------------------------------------- |
-| Japonés     | ハイドロアンガー                                                                      |
-| Tipo        | Agua                                                                          |
-| Código      | ESW03-011                                                                     |
-| Pokémon     | Blastoise                                                                     |
-| Energía     | {W}{W}{W}{W}{W}{W}                                                            |
-| Daño        | 40                                                                            |
-| Efecto      |                                                                               |
-| De pie      | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| De cabeza   |                                                                               |
-| Boca arriba | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| Boca abajo  | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| De lado     |                                                                               |
+| Nombre      | Hidrofuria ?                                                                 |
+| ----------- | ---------------------------------------------------------------------------- |
+| Japonés     | ハイドロアンガー                                                                     |
+| Tipo        | Agua                                                                         |
+| Código      | ESW03-011                                                                    |
+| Pokémon     | Blastoise                                                                    |
+| Energía     | {W}{W}{W}{W}{W}{W}                                                           |
+| Daño        | 40                                                                           |
+| Efecto      |                                                                              |
+| De pie      | Si este Pokémon tiene 50 o menos PS, este ataque hace 80 puntos de daño más. |
+| De cabeza   |                                                                              |
+| Boca arriba | Si este Pokémon tiene 50 o menos PS, este ataque hace 80 puntos de daño más. |
+| Boca abajo  | Si este Pokémon tiene 50 o menos PS, este ataque hace 80 puntos de daño más. |
+| De lado     |                                                                              |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
 
-#### Torrent Shelter ?
+#### Refugio Torrencial ?
 
-| Nombre      | Torrent Shelter ?                                                                                              |
-| ----------- | -------------------------------------------------------------------------------------------------------------- |
-| Japonés     | げきりゅうシェルター                                                                                                     |
-| Tipo        | Agua                                                                                                           |
-| Código      | ESW03-012                                                                                                      |
-| Pokémon     | Blastoise                                                                                                      |
-| Energía     | {C}{C}{C}{C}{C}{C}{C}                                                                                          |
-| Daño        | 40                                                                                                             |
-| Efecto      |                                                                                                                |
-| De pie      | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| De cabeza   |                                                                                                                |
-| Boca arriba | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| Boca abajo  | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| De lado     |                                                                                                                |
+| Nombre      | Refugio Torrencial ?                                                                                                           |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Japonés     | げきりゅうシェルター                                                                                                                     |
+| Tipo        | Agua                                                                                                                           |
+| Código      | ESW03-012                                                                                                                      |
+| Pokémon     | Blastoise                                                                                                                      |
+| Energía     | {C}{C}{C}{C}{C}{C}{C}                                                                                                          |
+| Daño        | 40                                                                                                                             |
+| Efecto      |                                                                                                                                |
+| De pie      | Durante el próximo turno de tu rival, los ataques hacen 10 puntos de daño menos a este Pokémon por cada Energía {W} producida. |
+| De cabeza   |                                                                                                                                |
+| Boca arriba | Durante el próximo turno de tu rival, los ataques hacen 10 puntos de daño menos a este Pokémon por cada Energía {W} producida. |
+| Boca abajo  | Durante el próximo turno de tu rival, los ataques hacen 10 puntos de daño menos a este Pokémon por cada Energía {W} producida. |
+| De lado     |                                                                                                                                |
 
 [](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
 
-#### Focus Blast
+#### Onda Certera
 
-| Nombre      | Focus Blast                             |
+| Nombre      | Onda Certera                            |
 | ----------- | --------------------------------------- |
 | Japonés     | きあいだま                                   |
 | Tipo        | Lucha                                   |
@@ -251,4 +251,4 @@
 | Boca abajo  | Este ataque no hace nada.               |
 | De lado     | Este ataque no hace nada.               |
 
-[Focus Blast](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard05.webp)
+[Onda Certera](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard05.webp)

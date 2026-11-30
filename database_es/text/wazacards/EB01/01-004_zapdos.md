@@ -42,20 +42,20 @@
 
 #### Electrofuria ?
 
-| Nombre      | Electrofuria ?                                                                          |
-| ----------- | --------------------------------------------------------------------------------------- |
-| Japonés     | ボルトラッシュ                                                                                 |
-| Tipo        | Eléctrico                                                                               |
-| Código      | EBW01-033                                                                               |
-| Pokémon     | Zapdos                                                                                  |
-| Energía     | {L}{L}{L}{L}                                                                            |
-| Daño        | 10                                                                                      |
-| Efecto      | Tira tu Charakoro 3 veces.                                              |
-| De pie      | Each time the Charakoro roll succeeds, this attack does 30 more damage. |
-| De cabeza   |                                                                                         |
-| Boca arriba |                                                                                         |
-| Boca abajo  |                                                                                         |
-| De lado     | Each time the Charakoro roll succeeds, this attack does 30 more damage. |
+| Nombre      | Electrofuria ?                                                                             |
+| ----------- | ------------------------------------------------------------------------------------------ |
+| Japonés     | ボルトラッシュ                                                                                    |
+| Tipo        | Eléctrico                                                                                  |
+| Código      | EBW01-033                                                                                  |
+| Pokémon     | Zapdos                                                                                     |
+| Energía     | {L}{L}{L}{L}                                                                               |
+| Daño        | 10                                                                                         |
+| Efecto      | Tira tu Charakoro 3 veces.                                                 |
+| De pie      | Por cada acierto con el Charakoro, este ataque hace 30 puntos de daño más. |
+| De cabeza   |                                                                                            |
+| Boca arriba |                                                                                            |
+| Boca abajo  |                                                                                            |
+| De lado     | Por cada acierto con el Charakoro, este ataque hace 30 puntos de daño más. |
 
 [Electrofuria](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/05/img_wazacard03.webp)
 
@@ -99,20 +99,20 @@
 
 #### Doble Trueno ?
 
-| Nombre      | Doble Trueno ?                                                                          |
-| ----------- | --------------------------------------------------------------------------------------- |
-| Japonés     | ダブルサンダー                                                                                 |
-| Tipo        | Eléctrico                                                                               |
-| Código      | EBW01-036                                                                               |
-| Pokémon     | Zapdos                                                                                  |
-| Energía     | {L}                                                                                     |
-| Daño        |                                                                                         |
-| Efecto      | Tira tu Charakoro 2 veces.                                              |
-| De pie      | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
-| De cabeza   |                                                                                         |
-| Boca arriba | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
-| Boca abajo  | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
-| De lado     |                                                                                         |
+| Nombre      | Doble Trueno ?                                                                             |
+| ----------- | ------------------------------------------------------------------------------------------ |
+| Japonés     | ダブルサンダー                                                                                    |
+| Tipo        | Eléctrico                                                                                  |
+| Código      | EBW01-036                                                                                  |
+| Pokémon     | Zapdos                                                                                     |
+| Energía     | {L}                                                                                        |
+| Daño        |                                                                                            |
+| Efecto      | Tira tu Charakoro 2 veces.                                                 |
+| De pie      | Por cada acierto con el Charakoro, este ataque hace 20 puntos de daño más. |
+| De cabeza   |                                                                                            |
+| Boca arriba | Por cada acierto con el Charakoro, este ataque hace 20 puntos de daño más. |
+| Boca abajo  | Por cada acierto con el Charakoro, este ataque hace 20 puntos de daño más. |
+| De lado     |                                                                                            |
 
 [Doble Trueno](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/05/img_wazacard06.webp)
 

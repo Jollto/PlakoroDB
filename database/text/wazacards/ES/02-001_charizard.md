@@ -2,9 +2,9 @@
 
 ### Charmander Cards
 
-#### Burn ?
+#### Burn
 
-| Name      | Burn ?                           |
+| Name      | Burn                             |
 | --------- | -------------------------------- |
 | Japanese  | もやす                           |
 | Type      | Fire                             |
@@ -99,9 +99,9 @@
 
 [Steady Firebreathing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
 
-#### Hot Smokescreen ?
+#### Cinder Cloud ?
 
-| Name      | Hot Smokescreen ?                                                                |
+| Name      | Cinder Cloud ?                                                                   |
 | --------- | -------------------------------------------------------------------------------- |
 | Japanese  | あついえんまく                                                                   |
 | Type      | Fire                                                                             |
@@ -116,7 +116,7 @@
 | Down      |                                                                                  |
 | Sideways  | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
 
-[Hot Smokescreen](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
+[Cinder Cloud](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
 #### Flare Tail
 

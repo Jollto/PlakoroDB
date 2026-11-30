@@ -1,10 +1,10 @@
-## Charizard Evolution Set
+## Set de Evolución de Charizard
 
 ### Cartas de Charmander
 
-#### Burn ?
+#### Burn
 
-| Nombre      | Burn ?                                  |
+| Nombre      | Burn                                    |
 | ----------- | --------------------------------------- |
 | Japonés     | もやす                                     |
 | Tipo        | Fuego                                   |
@@ -19,11 +19,11 @@
 | Boca abajo  |                                         |
 | De lado     |                                         |
 
-[Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard01.webp)
+[Quemar](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard01.webp)
 
-#### Fire Claws
+#### Garras de Fuego
 
-| Nombre      | Fire Claws                              |
+| Nombre      | Garras de Fuego                         |
 | ----------- | --------------------------------------- |
 | Japonés     | ほのおのツメ                                  |
 | Tipo        | Fuego                                   |
@@ -38,11 +38,11 @@
 | Boca abajo  | Este ataque hace 20 puntos de daño más. |
 | De lado     |                                         |
 
-[Fire Claws](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
+[Garras de Fuego](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
 
-#### Heat Tackle
+#### Placaje Ardiente
 
-| Nombre      | Heat Tackle                             |
+| Nombre      | Placaje Ardiente                        |
 | ----------- | --------------------------------------- |
 | Japonés     | ヒートタックル                                 |
 | Tipo        | Fuego                                   |
@@ -57,7 +57,7 @@
 | Boca abajo  | Este Pokémon se hace 20 puntos de daño. |
 | De lado     |                                         |
 
-[Heat Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
+[Placaje Ardiente](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
 
 #### ¡Evolución!
 
@@ -99,9 +99,9 @@
 
 [Lanzallamas Continuo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
 
-#### Humo Caliente ?
+#### Cinder Cloud ?
 
-| Nombre      | Humo Caliente ?                                                                     |
+| Nombre      | Cinder Cloud ?                                                                      |
 | ----------- | ----------------------------------------------------------------------------------- |
 | Japonés     | あついえんまく                                                                             |
 | Tipo        | Fuego                                                                               |
@@ -116,7 +116,7 @@
 | Boca abajo  |                                                                                     |
 | De lado     | En el próximo turno de tu rival, si el Charakoro cae en {hs}{do}, ese ataque falla. |
 
-[Humo Caliente](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
+[Cinder Cloud](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
 #### Cola Destellante
 
@@ -194,7 +194,7 @@
 | Boca abajo  |                                         |
 | De lado     | Este ataque hace 40 puntos de daño más. |
 
-[Fire Wing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
+[Ala Ígnea](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
 
 #### Tormenta de Llamas
 
@@ -213,26 +213,26 @@
 | Boca abajo  |                                                                    |
 | De lado     | Este ataque hace 10 puntos de daño por cada Energía {R} producida. |
 
-[Flare Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
+[Tormenta de Llamas](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 
-#### Blast Burn
+#### Anillo Ígneo
 
-| Nombre      | Blast Burn                        |
-| ----------- | --------------------------------- |
-| Japonés     | ブラストバーン                           |
-| Tipo        | Fuego                             |
-| Código      | ESW02-012                         |
-| Pokémon     | Charizard                         |
-| Energía     | {R}{R}{R}{R}{R}{R}{R}{R}          |
-| Daño        | 100                               |
-| Efecto      |                                   |
-| De pie      | This attack does 100 more damage. |
-| De cabeza   |                                   |
-| Boca arriba | This attack does 100 more damage. |
-| Boca abajo  |                                   |
-| De lado     |                                   |
+| Nombre      | Anillo Ígneo                             |
+| ----------- | ---------------------------------------- |
+| Japonés     | ブラストバーン                                  |
+| Tipo        | Fuego                                    |
+| Código      | ESW02-012                                |
+| Pokémon     | Charizard                                |
+| Energía     | {R}{R}{R}{R}{R}{R}{R}{R}                 |
+| Daño        | 100                                      |
+| Efecto      |                                          |
+| De pie      | Este ataque hace 100 puntos de daño más. |
+| De cabeza   |                                          |
+| Boca arriba | Este ataque hace 100 puntos de daño más. |
+| Boca abajo  |                                          |
+| De lado     |                                          |
 
-[Blast Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
+[Anillo Ígneo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
 
 #### Puño Trueno
 
@@ -251,4 +251,4 @@
 | Boca abajo  |                                         |
 | De lado     | Este ataque hace 30 puntos de daño más. |
 
-[Thunder Punch](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)
+[Puño Trueno](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)

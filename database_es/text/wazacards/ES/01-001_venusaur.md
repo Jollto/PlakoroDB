@@ -2,9 +2,9 @@
 
 ### Cartas de Bulbasaur
 
-#### Hook
+#### Garfio
 
-| Nombre      | Hook                                    |
+| Nombre      | Garfio                                  |
 | ----------- | --------------------------------------- |
 | Japonés     | ひっかける                                   |
 | Tipo        |                                         |
@@ -19,11 +19,11 @@
 | Boca abajo  |                                         |
 | De lado     | Este ataque hace 10 puntos de daño más. |
 
-[Hook](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
+[Garfio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
 
-#### Mini Drain
+#### Minidrenaje
 
-| Nombre      | Mini Drain                              |
+| Nombre      | Minidrenaje                             |
 | ----------- | --------------------------------------- |
 | Japonés     | プチドレイン                                  |
 | Tipo        | Planta                                  |
@@ -38,11 +38,11 @@
 | Boca abajo  |                                         |
 | De lado     |                                         |
 
-[Mini Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard02.webp)
+[Minidrenaje](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard02.webp)
 
-#### Seed Bomb
+#### Bomba Germen
 
-| Nombre      | Seed Bomb                               |
+| Nombre      | Bomba Germen                            |
 | ----------- | --------------------------------------- |
 | Japonés     | タネばくだん                                  |
 | Tipo        | Planta                                  |
@@ -57,24 +57,24 @@
 | Boca abajo  |                                         |
 | De lado     | Este ataque hace 30 puntos de daño más. |
 
-[Seed Bomb](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
+[Bomba Germen](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### ¡Evolución!
 
-| Nombre      | Evolution Chance!                                                                                                |
-| ----------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                                          |
-| Tipo        | Evolution                                                                                                        |
-| Código      | ESW01-004                                                                                                        |
-| Pokémon     | Bulbasaur→Ivysaur                                                                                                |
-| Energía     |                                                                                                                  |
-| Daño        |                                                                                                                  |
-| Efecto      | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| De pie      | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De cabeza   |                                                                                                                  |
-| Boca arriba |                                                                                                                  |
-| Boca abajo  |                                                                                                                  |
-| De lado     |                                                                                                                  |
+| Nombre      | ¡Evolución!                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------ |
+| Japonés     | 進化チャンス！                                                                                          |
+| Tipo        | Evolución                                                                                        |
+| Código      | ESW01-004                                                                                        |
+| Pokémon     | Bulbasaur→Ivysaur                                                                                |
+| Energía     |                                                                                                  |
+| Daño        |                                                                                                  |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu HP incrementa en 30! |
+| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
+| De cabeza   |                                                                                                  |
+| Boca arriba |                                                                                                  |
+| Boca abajo  |                                                                                                  |
+| De lado     |                                                                                                  |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
@@ -137,22 +137,22 @@
 
 [Mega Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### ¡Evolución!
 
-| Nombre      | Evolution Chance!                                                                                                |
-| ----------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                                          |
-| Tipo        | Evolution                                                                                                        |
-| Código      | ESW01-008                                                                                                        |
-| Pokémon     | Ivysaur→Venusaur                                                                                                 |
-| Energía     |                                                                                                                  |
-| Daño        |                                                                                                                  |
-| Efecto      | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| De pie      | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De cabeza   |                                                                                                                  |
-| Boca arriba |                                                                                                                  |
-| Boca abajo  |                                                                                                                  |
-| De lado     |                                                                                                                  |
+| Nombre      | ¡Evolución!                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------ |
+| Japonés     | 進化チャンス！                                                                                          |
+| Tipo        | Evolución                                                                                        |
+| Código      | ESW01-008                                                                                        |
+| Pokémon     | Ivysaur→Venusaur                                                                                 |
+| Energía     |                                                                                                  |
+| Daño        |                                                                                                  |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu HP incrementa en 30! |
+| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
+| De cabeza   |                                                                                                  |
+| Boca arriba |                                                                                                  |
+| Boca abajo  |                                                                                                  |
+| De lado     |                                                                                                  |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 

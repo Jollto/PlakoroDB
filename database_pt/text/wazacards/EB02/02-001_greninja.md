@@ -42,20 +42,20 @@
 
 #### Estrela Ninja de Água
 
-| Nome            | Estrela Ninja de Água                                                                                   |
-| --------------- | ------------------------------------------------------------------------------------------------------- |
-| Japonês         | みずしゅりけん                                                                                          |
-| Tipo            | Água                                                                                                    |
-| Código          | EBW02-003                                                                                               |
-| Pokémon         | Greninja                                                                                                |
-| Energia         | {W}{W}{W}                                                                                               |
-| Dano            |                                                                                                         |
-| Efeito          | Role o seu Charakoro 3 vezes.                                                                           |
-| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais |
-| De ponta-cabeça |                                                                                                         |
-| De costas       |                                                                                                         |
-| De bruços       |                                                                                                         |
-| De lado         | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais |
+| Nome            | Estrela Ninja de Água                                                                                    |
+| --------------- | -------------------------------------------------------------------------------------------------------- |
+| Japonês         | みずしゅりけん                                                                                           |
+| Tipo            | Água                                                                                                     |
+| Código          | EBW02-003                                                                                                |
+| Pokémon         | Greninja                                                                                                 |
+| Energia         | {W}{W}{W}                                                                                                |
+| Dano            |                                                                                                          |
+| Efeito          | Role o seu Charakoro 3 vezes.                                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                                          |
+| De costas       |                                                                                                          |
+| De bruços       |                                                                                                          |
+| De lado         | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
 
 [Estrela Ninja de Água](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard03.webp)
 
@@ -137,20 +137,20 @@
 
 #### Jutsu Clone ?
 
-| Nome            | Jutsu Clone ?                                                                                           |
-| --------------- | ------------------------------------------------------------------------------------------------------- |
-| Japonês         | ぶんしんのじゅつ                                                                                        |
-| Tipo            | Água                                                                                                    |
-| Código          | EBW02-008                                                                                               |
-| Pokémon         | Greninja                                                                                                |
-| Energia         | {W}{W}{W}{W}                                                                                            |
-| Dano            |                                                                                                         |
-| Efeito          | Role o seu Charakoro 2 vezes.                                                                           |
-| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 40 pontos de dano a mais |
-| De ponta-cabeça |                                                                                                         |
-| De costas       |                                                                                                         |
-| De bruços       |                                                                                                         |
-| De lado         | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 40 pontos de dano a mais |
+| Nome            | Jutsu Clone ?                                                                                            |
+| --------------- | -------------------------------------------------------------------------------------------------------- |
+| Japonês         | ぶんしんのじゅつ                                                                                         |
+| Tipo            | Água                                                                                                     |
+| Código          | EBW02-008                                                                                                |
+| Pokémon         | Greninja                                                                                                 |
+| Energia         | {W}{W}{W}{W}                                                                                             |
+| Dano            |                                                                                                          |
+| Efeito          | Role o seu Charakoro 2 vezes.                                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 40 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                                          |
+| De costas       |                                                                                                          |
+| De bruços       |                                                                                                          |
+| De lado         | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 40 pontos de dano a mais. |
 
 [Jutsu Clone](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard08.webp)
 

@@ -61,20 +61,20 @@
 
 #### Evolution Chance!
 
-| Name      | Evolution Chance!                                                                 |
-| --------- | --------------------------------------------------------------------------------- |
-| Japanese  | 進化チャンス！                                                                    |
-| Type      | Evolution                                                                         |
-| Code      | ESW03-004                                                                         |
-| Pokémon   | Squirtle -> Wartortle                                                             |
-| Energy    |                                                                                   |
-| Damage    |                                                                                   |
-| Effect    | このワザは進化サイコロとキャラコロを同時に振り、{E}が出たら進化！さらにHPを＋30！ |
-| Standing  | もう1回自分の番を行う。（進化サイコロが失敗でも行う。）                           |
-| Handstand |                                                                                   |
-| Back      |                                                                                   |
-| Down      |                                                                                   |
-| Sideways  |                                                                                   |
+| Name      | Evolution Chance!                                                                                                |
+| --------- | ---------------------------------------------------------------------------------------------------------------- |
+| Japanese  | 進化チャンス！                                                                                                   |
+| Type      | Evolution                                                                                                        |
+| Code      | ESW03-004                                                                                                        |
+| Pokémon   | Squirtle→Wartortle                                                                                               |
+| Energy    |                                                                                                                  |
+| Damage    |                                                                                                                  |
+| Effect    | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
+| Standing  | Take 1 more turn. (Even if the evolution fails.)                                                                 |
+| Handstand |                                                                                                                  |
+| Back      |                                                                                                                  |
+| Down      |                                                                                                                  |
+| Sideways  |                                                                                                                  |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
@@ -139,20 +139,20 @@
 
 #### Evolution Chance!
 
-| Name      | Evolution Chance!                                                                 |
-| --------- | --------------------------------------------------------------------------------- |
-| Japanese  | 進化チャンス！                                                                    |
-| Type      | Evolution                                                                         |
-| Code      | ESW03-004                                                                         |
-| Pokémon   | Wartortle -> Blastoise                                                            |
-| Energy    |                                                                                   |
-| Damage    |                                                                                   |
-| Effect    | このワザは進化サイコロとキャラコロを同時に振り、{E}が出たら進化！さらにHPを＋30！ |
-| Standing  | もう1回自分の番を行う。（進化サイコロが失敗でも行う。）                           |
-| Handstand |                                                                                   |
-| Back      |                                                                                   |
-| Down      |                                                                                   |
-| Sideways  |                                                                                   |
+| Name      | Evolution Chance!                                                                                                |
+| --------- | ---------------------------------------------------------------------------------------------------------------- |
+| Japanese  | 進化チャンス！                                                                                                   |
+| Type      | Evolution                                                                                                        |
+| Code      | ESW03-004                                                                                                        |
+| Pokémon   | Wartortle→Blastoise                                                                                              |
+| Energy    |                                                                                                                  |
+| Damage    |                                                                                                                  |
+| Effect    | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
+| Standing  | Take 1 more turn. (Even if the evolution fails.)                                                                 |
+| Handstand |                                                                                                                  |
+| Back      |                                                                                                                  |
+| Down      |                                                                                                                  |
+| Sideways  |                                                                                                                  |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 

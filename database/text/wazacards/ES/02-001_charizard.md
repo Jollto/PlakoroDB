@@ -124,7 +124,7 @@
 | --------- | -------------------------------- |
 | Japanese  | フレアテール                     |
 | Type      | Fire                             |
-| Code      | ESW02-0                          |
+| Code      | ESW02-007                        |
 | Pokémon   | Charmeleon                       |
 | Energy    | {R}{R}{R}{R}{R}                  |
 | Damage    | 50                               |

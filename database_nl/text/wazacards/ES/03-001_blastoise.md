@@ -1,6 +1,6 @@
-## Blastoise's Evolution Set
+## Blastoise Evolution Set
 
-### Squirtle's Cards
+### Squirtle Cards
 
 #### Rain Splash
 
@@ -78,7 +78,7 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
-### Wartortle's Cards
+### Wartortle Cards
 
 #### Wave Splash
 
@@ -156,7 +156,7 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 
-### Blastoise's Cards
+### Blastoise Cards
 
 #### Shell Strike ?
 

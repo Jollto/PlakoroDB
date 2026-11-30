@@ -179,20 +179,20 @@
 
 #### Double Launcher
 
-| Name      | Double Launcher                                                                          |
-| --------- | ---------------------------------------------------------------------------------------- |
-| Japanese  | ダブルランチャー                                                                         |
-| Type      | Water                                                                                    |
-| Code      | ESW03-010                                                                                |
-| Pokémon   | Blastoise                                                                                |
-| Energy    | {W}{W}{W}{W}{W}                                                                          |
-| Damage    |                                                                                          |
-| Effect    | Roll your Charakoro 2 times.                                                             |
-| Standing  | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| Handstand |                                                                                          |
-| Back      | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| Down      | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
-| Sideways  |                                                                                          |
+| Name      | Double Launcher                                                         |
+| --------- | ----------------------------------------------------------------------- |
+| Japanese  | ダブルランチャー                                                        |
+| Type      | Water                                                                   |
+| Code      | ESW03-010                                                               |
+| Pokémon   | Blastoise                                                               |
+| Energy    | {W}{W}{W}{W}{W}                                                         |
+| Damage    |                                                                         |
+| Effect    | Roll your Charakoro 2 times.                                            |
+| Standing  | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| Handstand |                                                                         |
+| Back      | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| Down      | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
+| Sideways  |                                                                         |
 
 [Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 

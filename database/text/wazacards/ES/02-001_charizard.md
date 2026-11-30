@@ -42,20 +42,20 @@
 
 #### Heat Tackle
 
-| Name      | Heat Tackle                      |
-| --------- | -------------------------------- |
-| Japanese  | ヒートタックル                   |
-| Type      | Fire                             |
-| Code      | ESW02-003                        |
-| Pokémon   | Charmander                       |
-| Energy    | {R}{R}{R}                        |
-| Damage    | 30                               |
-| Effect    |                                  |
-| Standing  | This attack does 40 more damage. |
-| Handstand | このポケモンにも20ダメージ。     |
-| Back      | This attack does 40 more damage. |
-| Down      | このポケモンにも20ダメージ。     |
-| Sideways  |                                  |
+| Name      | Heat Tackle                            |
+| --------- | -------------------------------------- |
+| Japanese  | ヒートタックル                         |
+| Type      | Fire                                   |
+| Code      | ESW02-003                              |
+| Pokémon   | Charmander                             |
+| Energy    | {R}{R}{R}                              |
+| Damage    | 30                                     |
+| Effect    |                                        |
+| Standing  | This attack does 40 more damage.       |
+| Handstand | This Pokémon does 20 damage to itself. |
+| Back      | This attack does 40 more damage.       |
+| Down      | This Pokémon does 20 damage to itself. |
+| Sideways  |                                        |
 
 [Heat Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
 
@@ -179,20 +179,20 @@
 
 #### Fire Wing
 
-| Name      | Fire Wing                        |
-| --------- | -------------------------------- |
-| Japanese  | ほのおのつばさ                   |
-| Type      | Fire                             |
-| Code      | ESW02-010                        |
-| Pokémon   | Charizard                        |
-| Energy    | {R}{R}{R}{R}{R}                  |
-| Damage    | 40                               |
-| Effect    |                                  |
-| Standing  | This attack does 40 more damage. |
-| Handstand | このポケモンにも30ダメージ。     |
-| Back      |                                  |
-| Down      |                                  |
-| Sideways  | This attack does 40 more damage. |
+| Name      | Fire Wing                              |
+| --------- | -------------------------------------- |
+| Japanese  | ほのおのつばさ                         |
+| Type      | Fire                                   |
+| Code      | ESW02-010                              |
+| Pokémon   | Charizard                              |
+| Energy    | {R}{R}{R}{R}{R}                        |
+| Damage    | 40                                     |
+| Effect    |                                        |
+| Standing  | This attack does 40 more damage.       |
+| Handstand | This Pokémon does 30 damage to itself. |
+| Back      |                                        |
+| Down      |                                        |
+| Sideways  | This attack does 40 more damage.       |
 
 [Fire Wing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
 

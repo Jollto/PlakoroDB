@@ -179,20 +179,20 @@
 
 #### Synthesis
 
-| Name      | Synthesis                         |
-| --------- | --------------------------------- |
-| Japanese  | こうごうせい                      |
-| Type      | Grass                             |
-| Code      | ESW01-010                         |
-| Pokémon   | Venusaur                          |
-| Energy    | {G}{G}{G}{G}{G}                   |
-| Damage    |                                   |
-| Effect    | Heal 20 damage from this Pokémon. |
-| Standing  | さらに40回復する。                |
-| Handstand |                                   |
-| Back      |                                   |
-| Down      | さらに40回復する。                |
-| Sideways  |                                   |
+| Name      | Synthesis                              |
+| --------- | -------------------------------------- |
+| Japanese  | こうごうせい                           |
+| Type      | Grass                                  |
+| Code      | ESW01-010                              |
+| Pokémon   | Venusaur                               |
+| Energy    | {G}{G}{G}{G}{G}                        |
+| Damage    |                                        |
+| Effect    | Heal 20 damage from this Pokémon.      |
+| Standing  | Heal 40 more damage from this Pokémon. |
+| Handstand |                                        |
+| Back      |                                        |
+| Down      | Heal 40 more damage from this Pokémon. |
+| Sideways  |                                        |
 
 [Synthesis](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
 
@@ -236,19 +236,19 @@
 
 #### Poison Whip ?
 
-| Name      | Poison Whip ?                                           |
-| --------- | ------------------------------------------------------- |
-| Japanese  | ポイズンウィップ                                        |
-| Type      | Dark                                                    |
-| Code      | ESW01-013                                               |
-| Pokémon   | Venusaur                                                |
-| Energy    | {D}{C}{C}{C}{C}{C}                                      |
-| Damage    | 40                                                      |
-| Effect    |                                                         |
-| Standing  | 相手のワザを1つ選ぶ。次の相手の番、そのワザは使えない。 |
-| Handstand |                                                         |
-| Back      | 相手のワザを1つ選ぶ。次の相手の番、そのワザは使えない。 |
-| Down      |                                                         |
-| Sideways  | 相手のワザを1つ選ぶ。次の相手の番、そのワザは使えない。 |
+| Name      | Poison Whip ?                                                                            |
+| --------- | ---------------------------------------------------------------------------------------- |
+| Japanese  | ポイズンウィップ                                                                         |
+| Type      | Dark                                                                                     |
+| Code      | ESW01-013                                                                                |
+| Pokémon   | Venusaur                                                                                 |
+| Energy    | {D}{C}{C}{C}{C}{C}                                                                       |
+| Damage    | 40                                                                                       |
+| Effect    |                                                                                          |
+| Standing  | Choose 1 of your opponent's attacks. During their next turn, they can't use that attack. |
+| Handstand |                                                                                          |
+| Back      | Choose 1 of your opponent's attacks. During their next turn, they can't use that attack. |
+| Down      |                                                                                          |
+| Sideways  | Choose 1 of your opponent's attacks. During their next turn, they can't use that attack. |
 
 [Poison Whip](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)

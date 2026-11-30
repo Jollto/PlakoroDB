@@ -23,20 +23,20 @@
 
 #### Shell Tackle ?
 
-| Name      | Shell Tackle ?                                        |
-| --------- | ----------------------------------------------------- |
-| Japanese  | こうらタックル                                        |
-| Type      | Water                                                 |
-| Code      | ESW03-002                                             |
-| Pokémon   | Squirtle                                              |
-| Energy    | {W}{W}                                                |
-| Damage    | 20                                                    |
-| Effect    |                                                       |
-| Standing  | 次の相手の番、このポケモンが受けるダメージを-10する。 |
-| Handstand | 次の相手の番、このポケモンが受けるダメージを-10する。 |
-| Back      |                                                       |
-| Down      | 次の相手の番、このポケモンが受けるダメージを-10する。 |
-| Sideways  |                                                       |
+| Name      | Shell Tackle ?                                                                    |
+| --------- | --------------------------------------------------------------------------------- |
+| Japanese  | こうらタックル                                                                    |
+| Type      | Water                                                                             |
+| Code      | ESW03-002                                                                         |
+| Pokémon   | Squirtle                                                                          |
+| Energy    | {W}{W}                                                                            |
+| Damage    | 20                                                                                |
+| Effect    |                                                                                   |
+| Standing  | During your opponent's next turn, this Pokémon takes 10 less damage from attacks. |
+| Handstand | During your opponent's next turn, this Pokémon takes 10 less damage from attacks. |
+| Back      |                                                                                   |
+| Down      | During your opponent's next turn, this Pokémon takes 10 less damage from attacks. |
+| Sideways  |                                                                                   |
 
 [Shell Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
 
@@ -101,20 +101,20 @@
 
 #### Shell Press
 
-| Name      | Shell Press                                           |
-| --------- | ----------------------------------------------------- |
-| Japanese  | こうらプレス                                          |
-| Type      | Water                                                 |
-| Code      | ESW03-006                                             |
-| Pokémon   | Wartortle                                             |
-| Energy    | {W}{W}{W}{W}                                          |
-| Damage    | 30                                                    |
-| Effect    |                                                       |
-| Standing  | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Handstand |                                                       |
-| Back      | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Down      | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Sideways  |                                                       |
+| Name      | Shell Press                                                                       |
+| --------- | --------------------------------------------------------------------------------- |
+| Japanese  | こうらプレス                                                                      |
+| Type      | Water                                                                             |
+| Code      | ESW03-006                                                                         |
+| Pokémon   | Wartortle                                                                         |
+| Energy    | {W}{W}{W}{W}                                                                      |
+| Damage    | 30                                                                                |
+| Effect    |                                                                                   |
+| Standing  | During your opponent's next turn, this Pokémon takes 30 less damage from attacks. |
+| Handstand |                                                                                   |
+| Back      | During your opponent's next turn, this Pokémon takes 30 less damage from attacks. |
+| Down      | During your opponent's next turn, this Pokémon takes 30 less damage from attacks. |
+| Sideways  |                                                                                   |
 
 [Shell Press](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
 
@@ -160,39 +160,39 @@
 
 #### Shell Strike ?
 
-| Name      | Shell Strike ?                                        |
-| --------- | ----------------------------------------------------- |
-| Japanese  | こうらストライク                                      |
-| Type      | Water                                                 |
-| Code      | ESW03-009                                             |
-| Pokémon   | Blastoise                                             |
-| Energy    | {W}{W}{W}{W}                                          |
-| Damage    | 30                                                    |
-| Effect    |                                                       |
-| Standing  | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Handstand |                                                       |
-| Back      | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Down      |                                                       |
-| Sideways  | 次の相手の番、このポケモンが受けるダメージを-30する。 |
+| Name      | Shell Strike ?                                                                    |
+| --------- | --------------------------------------------------------------------------------- |
+| Japanese  | こうらストライク                                                                  |
+| Type      | Water                                                                             |
+| Code      | ESW03-009                                                                         |
+| Pokémon   | Blastoise                                                                         |
+| Energy    | {W}{W}{W}{W}                                                                      |
+| Damage    | 30                                                                                |
+| Effect    |                                                                                   |
+| Standing  | During your opponent's next turn, this Pokémon takes 30 less damage from attacks. |
+| Handstand |                                                                                   |
+| Back      | During your opponent's next turn, this Pokémon takes 30 less damage from attacks. |
+| Down      |                                                                                   |
+| Sideways  | During your opponent's next turn, this Pokémon takes 30 less damage from attacks. |
 
 [Shell Strike](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
 
 #### Double Launcher
 
-| Name      | Double Launcher                                      |
-| --------- | ---------------------------------------------------- |
-| Japanese  | ダブルランチャー                                     |
-| Type      | Water                                                |
-| Code      | ESW03-010                                            |
-| Pokémon   | Blastoise                                            |
-| Energy    | {W}{W}{W}{W}{W}                                      |
-| Damage    |                                                      |
-| Effect    | このワザはキャラコロを合計2回振る。                  |
-| Standing  | このワザでキャラコロが成功するたび、50ダメージ追加。 |
-| Handstand |                                                      |
-| Back      | このワザでキャラコロが成功するたび、50ダメージ追加。 |
-| Down      | このワザでキャラコロが成功するたび、50ダメージ追加。 |
-| Sideways  |                                                      |
+| Name      | Double Launcher                                                                          |
+| --------- | ---------------------------------------------------------------------------------------- |
+| Japanese  | ダブルランチャー                                                                         |
+| Type      | Water                                                                                    |
+| Code      | ESW03-010                                                                                |
+| Pokémon   | Blastoise                                                                                |
+| Energy    | {W}{W}{W}{W}{W}                                                                          |
+| Damage    |                                                                                          |
+| Effect    | Roll your Charakoro 2 times.                                                             |
+| Standing  | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
+| Handstand |                                                                                          |
+| Back      | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
+| Down      | Each time the Charakoro roll succeeds with this attack, this attack does 50 more damage. |
+| Sideways  |                                                                                          |
 
 [Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 

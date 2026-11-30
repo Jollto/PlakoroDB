@@ -179,20 +179,20 @@
 
 #### Lanzador Doble
 
-| Nombre      | Lanzador Doble                                                          |
-| ----------- | ----------------------------------------------------------------------- |
-| Japonés     | ダブルランチャー                                                                |
-| Tipo        | Agua                                                                    |
-| Código      | ESW03-010                                                               |
-| Pokémon     | Blastoise                                                               |
-| Energía     | {W}{W}{W}{W}{W}                                                         |
-| Daño        |                                                                         |
-| Efecto      | Tira tu Charakoro 2 veces.                                              |
-| De pie      | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| De cabeza   |                                                                         |
-| Boca arriba | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| Boca abajo  | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| De lado     |                                                                         |
+| Nombre      | Lanzador Doble                                                             |
+| ----------- | -------------------------------------------------------------------------- |
+| Japonés     | ダブルランチャー                                                                   |
+| Tipo        | Agua                                                                       |
+| Código      | ESW03-010                                                                  |
+| Pokémon     | Blastoise                                                                  |
+| Energía     | {W}{W}{W}{W}{W}                                                            |
+| Daño        |                                                                            |
+| Efecto      | Tira tu Charakoro 2 veces.                                                 |
+| De pie      | Por cada acierto con el Charakoro, este ataque hace 50 puntos de daño más. |
+| De cabeza   |                                                                            |
+| Boca arriba | Por cada acierto con el Charakoro, este ataque hace 50 puntos de daño más. |
+| Boca abajo  | Por cada acierto con el Charakoro, este ataque hace 50 puntos de daño más. |
+| De lado     |                                                                            |
 
 [Lanzador Doble](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 
@@ -213,7 +213,7 @@
 | Boca abajo  | Si este Pokémon tiene 50 o menos PS, este ataque hace 80 puntos de daño más. |
 | De lado     |                                                                              |
 
-[Hydroanger](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
+[Hidrofuria](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
 
 #### Refugio Torrencial ?
 
@@ -232,7 +232,7 @@
 | Boca abajo  | Durante el próximo turno de tu rival, los ataques hacen 10 puntos de daño menos a este Pokémon por cada Energía {W} producida. |
 | De lado     |                                                                                                                                |
 
-[Torrent Shelter](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
+[Refugio Torrencial](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
 
 #### Onda Certera
 

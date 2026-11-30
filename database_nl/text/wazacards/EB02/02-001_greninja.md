@@ -42,20 +42,20 @@
 
 #### Water Shuriken
 
-| Name      | Water Shuriken                                                                           |
-| --------- | ---------------------------------------------------------------------------------------- |
-| Japanese  | みずしゅりけん                                                                                  |
-| Type      | Water                                                                                    |
-| Code      | EBW02-003                                                                                |
-| Pokémon   | Greninja                                                                                 |
-| Energy    | {W}{W}{W}                                                                                |
-| Damage    |                                                                                          |
-| Effect    | Roll your Charakoro 3 times.                                                             |
-| Standing  | Each time the Charakoro roll succeeds with this attack, this attack does 20 more damage. |
-| Handstand |                                                                                          |
-| Back      |                                                                                          |
-| Down      |                                                                                          |
-| Sideways  | Each time the Charakoro roll succeeds with this attack, this attack does 20 more damage. |
+| Name      | Water Shuriken                                                          |
+| --------- | ----------------------------------------------------------------------- |
+| Japanese  | みずしゅりけん                                                                 |
+| Type      | Water                                                                   |
+| Code      | EBW02-003                                                               |
+| Pokémon   | Greninja                                                                |
+| Energy    | {W}{W}{W}                                                               |
+| Damage    |                                                                         |
+| Effect    | Roll your Charakoro 3 times.                                            |
+| Standing  | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| Handstand |                                                                         |
+| Back      |                                                                         |
+| Down      |                                                                         |
+| Sideways  | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
 
 [Water Shuriken](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard03.webp)
 
@@ -137,20 +137,20 @@
 
 #### Clone Jutsu ?
 
-| Name      | Clone Jutsu ?                                                                            |
-| --------- | ---------------------------------------------------------------------------------------- |
-| Japanese  | ぶんしんのじゅつ                                                                                 |
-| Type      | Water                                                                                    |
-| Code      | EBW02-008                                                                                |
-| Pokémon   | Greninja                                                                                 |
-| Energy    | {W}{W}{W}{W}                                                                             |
-| Damage    |                                                                                          |
-| Effect    | Roll your Charakoro 2 times.                                                             |
-| Standing  | Each time the Charakoro roll succeeds with this attack, this attack does 40 more damage. |
-| Handstand |                                                                                          |
-| Back      |                                                                                          |
-| Down      |                                                                                          |
-| Sideways  | Each time the Charakoro roll succeeds with this attack, this attack does 40 more damage. |
+| Name      | Clone Jutsu ?                                                           |
+| --------- | ----------------------------------------------------------------------- |
+| Japanese  | ぶんしんのじゅつ                                                                |
+| Type      | Water                                                                   |
+| Code      | EBW02-008                                                               |
+| Pokémon   | Greninja                                                                |
+| Energy    | {W}{W}{W}{W}                                                            |
+| Damage    |                                                                         |
+| Effect    | Roll your Charakoro 2 times.                                            |
+| Standing  | Each time the Charakoro roll succeeds, this attack does 40 more damage. |
+| Handstand |                                                                         |
+| Back      |                                                                         |
+| Down      |                                                                         |
+| Sideways  | Each time the Charakoro roll succeeds, this attack does 40 more damage. |
 
 [Clone Jutsu](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard08.webp)
 

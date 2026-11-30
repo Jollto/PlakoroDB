@@ -2,9 +2,9 @@
 
 ### Squirtle's Cards
 
-#### 
+#### Rain Splash
 
-| Name      |                                  |
+| Name      | Rain Splash                      |
 | --------- | -------------------------------- |
 | Japanese  | みずかけ                         |
 | Type      | Water                            |
@@ -12,18 +12,18 @@
 | Pokémon   | Squirtle                         |
 | Energy    | {W}                              |
 | Damage    | 10                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 10 more damage. |
-| Handstand |
-| Back      |
+| Handstand |                                  |
+| Back      |                                  |
 | Down      | This attack does 10 more damage. |
 | Sideways  | This attack does 10 more damage. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
+[Rain Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
 
-#### 
+#### Shell Tackle ?
 
-| Name      |                                                       |
+| Name      | Shell Tackle ?                                        |
 | --------- | ----------------------------------------------------- |
 | Japanese  | こうらタックル                                        |
 | Type      | Water                                                 |
@@ -31,18 +31,18 @@
 | Pokémon   | Squirtle                                              |
 | Energy    | {W}{W}                                                |
 | Damage    | 20                                                    |
-| Effect    |
+| Effect    |                                                       |
 | Standing  | 次の相手の番、このポケモンが受けるダメージを-10する。 |
 | Handstand | 次の相手の番、このポケモンが受けるダメージを-10する。 |
-| Back      |
+| Back      |                                                       |
 | Down      | 次の相手の番、このポケモンが受けるダメージを-10する。 |
-| Sideways  |
+| Sideways  |                                                       |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
+[Shell Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
 
-#### 
+#### Spinning Attack
 
-| Name      |                                  |
+| Name      | Spinning Attack                  |
 | --------- | -------------------------------- |
 | Japanese  | かいてんアタック                 |
 | Type      | Water                            |
@@ -50,39 +50,39 @@
 | Pokémon   | Squirtle                         |
 | Energy    | {W}{W}{W}                        |
 | Damage    | 20                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 20 more damage. |
-| Handstand |
-| Back      |
+| Handstand |                                  |
+| Back      |                                  |
 | Down      | This attack does 20 more damage. |
 | Sideways  | This attack does 20 more damage. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
+[Spinning Attack](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
 
-#### 
+#### Evolution Chance!
 
-| Name      |                                                                                   |
+| Name      | Evolution Chance!                                                                 |
 | --------- | --------------------------------------------------------------------------------- |
 | Japanese  | 進化チャンス！                                                                    |
 | Type      | Evolution                                                                         |
 | Code      | ESW03-004                                                                         |
 | Pokémon   | Squirtle -> Wartortle                                                             |
-| Energy    |
-| Damage    |
+| Energy    |                                                                                   |
+| Damage    |                                                                                   |
 | Effect    | このワザは進化サイコロとキャラコロを同時に振り、{E}が出たら進化！さらにHPを＋30！ |
 | Standing  | もう1回自分の番を行う。（進化サイコロが失敗でも行う。）                           |
-| Handstand |
-| Back      |
-| Down      |
-| Sideways  |
+| Handstand |                                                                                   |
+| Back      |                                                                                   |
+| Down      |                                                                                   |
+| Sideways  |                                                                                   |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
+[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
 ### Wartortle's Cards
 
-#### 
+#### Wave Splash
 
-| Name      |                                  |
+| Name      | Wave Splash                      |
 | --------- | -------------------------------- |
 | Japanese  | スプラッシュ                     |
 | Type      | Water                            |
@@ -90,18 +90,18 @@
 | Pokémon   | Wartortle                        |
 | Energy    | {W}{W}{W}                        |
 | Damage    | 20                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 30 more damage. |
-| Handstand |
-| Back      |
-| Down      |
+| Handstand |                                  |
+| Back      |                                  |
+| Down      |                                  |
 | Sideways  | This attack does 30 more damage. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
+[Wave Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
 
-#### 
+#### Shell Press
 
-| Name      |                                                       |
+| Name      | Shell Press                                           |
 | --------- | ----------------------------------------------------- |
 | Japanese  | こうらプレス                                          |
 | Type      | Water                                                 |
@@ -109,18 +109,18 @@
 | Pokémon   | Wartortle                                             |
 | Energy    | {W}{W}{W}{W}                                          |
 | Damage    | 30                                                    |
-| Effect    |
+| Effect    |                                                       |
 | Standing  | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Handstand |
+| Handstand |                                                       |
 | Back      | 次の相手の番、このポケモンが受けるダメージを-30する。 |
 | Down      | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Sideways  |
+| Sideways  |                                                       |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
+[Shell Press](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
 
-#### 
+#### Aqua Tail
 
-| Name      |                                  |
+| Name      | Aqua Tail                        |
 | --------- | -------------------------------- |
 | Japanese  | アクアテール                     |
 | Type      | Water                            |
@@ -128,39 +128,39 @@
 | Pokémon   | Wartortle                        |
 | Energy    | {W}{W}{W}{W}{W}                  |
 | Damage    | 40                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 30 more damage. |
-| Handstand |
-| Back      |
+| Handstand |                                  |
+| Back      |                                  |
 | Down      | This attack does 30 more damage. |
-| Sideways  |
+| Sideways  |                                  |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
+[Aqua Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
 
-#### 
+#### Evolution Chance!
 
-| Name      |                                                                                   |
+| Name      | Evolution Chance!                                                                 |
 | --------- | --------------------------------------------------------------------------------- |
 | Japanese  | 進化チャンス！                                                                    |
 | Type      | Evolution                                                                         |
 | Code      | ESW03-004                                                                         |
 | Pokémon   | Wartortle -> Blastoise                                                            |
-| Energy    |
-| Damage    |
+| Energy    |                                                                                   |
+| Damage    |                                                                                   |
 | Effect    | このワザは進化サイコロとキャラコロを同時に振り、{E}が出たら進化！さらにHPを＋30！ |
 | Standing  | もう1回自分の番を行う。（進化サイコロが失敗でも行う。）                           |
-| Handstand |
-| Back      |
-| Down      |
-| Sideways  |
+| Handstand |                                                                                   |
+| Back      |                                                                                   |
+| Down      |                                                                                   |
+| Sideways  |                                                                                   |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
+[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 
 ### Blastoise's Cards
 
-#### 
+#### Shell Strike ?
 
-| Name      |                                                       |
+| Name      | Shell Strike ?                                        |
 | --------- | ----------------------------------------------------- |
 | Japanese  | こうらストライク                                      |
 | Type      | Water                                                 |
@@ -168,33 +168,33 @@
 | Pokémon   | Blastoise                                             |
 | Energy    | {W}{W}{W}{W}                                          |
 | Damage    | 30                                                    |
-| Effect    |
+| Effect    |                                                       |
 | Standing  | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Handstand |
+| Handstand |                                                       |
 | Back      | 次の相手の番、このポケモンが受けるダメージを-30する。 |
-| Down      |
+| Down      |                                                       |
 | Sideways  | 次の相手の番、このポケモンが受けるダメージを-30する。 |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
+[Shell Strike](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
 
-#### 
+#### Double Launcher
 
-| Name      |                                                      |
+| Name      | Double Launcher                                      |
 | --------- | ---------------------------------------------------- |
 | Japanese  | ダブルランチャー                                     |
 | Type      | Water                                                |
 | Code      | ESW03-010                                            |
 | Pokémon   | Blastoise                                            |
 | Energy    | {W}{W}{W}{W}{W}                                      |
-| Damage    |
+| Damage    |                                                      |
 | Effect    | このワザはキャラコロを合計2回振る。                  |
 | Standing  | このワザでキャラコロが成功するたび、50ダメージ追加。 |
-| Handstand |
+| Handstand |                                                      |
 | Back      | このワザでキャラコロが成功するたび、50ダメージ追加。 |
 | Down      | このワザでキャラコロが成功するたび、50ダメージ追加。 |
-| Sideways  |
+| Sideways  |                                                      |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
+[Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 
 #### Hydroanger ?
 
@@ -244,7 +244,7 @@
 | Pokémon   | Blastoise                        |
 | Energy    | {F}{C}{C}{C}{C}{C}               |
 | Damage    | 80                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 20 more damage. |
 | Handstand | This attack does nothing.        |
 | Back      | This attack does 20 more damage. |

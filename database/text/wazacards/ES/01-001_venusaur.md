@@ -2,28 +2,28 @@
 
 ### Bulbasaur's Cards
 
-#### 
+#### Hook
 
-| Name      |                                  |
+| Name      | Hook                             |
 | --------- | -------------------------------- |
 | Japanese  | ひっかける                       |
-| Type      |
+| Type      |                                  |
 | Code      | ESW01-001                        |
 | Pokémon   | Bulbasaur                        |
 | Energy    | {G}                              |
 | Damage    | 10                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 10 more damage. |
-| Handstand |
+| Handstand |                                  |
 | Back      | This attack does 10 more damage. |
-| Down      |
+| Down      |                                  |
 | Sideways  | This attack does 10 more damage. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
+[Hook](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
 
-#### 
+#### Mini Drain
 
-| Name      |                                |
+| Name      | Mini Drain                     |
 | --------- | ------------------------------ |
 | Japanese  | プチドレイン                   |
 | Type      | Grass                          |
@@ -31,18 +31,18 @@
 | Pokémon   | Bulbasaur                      |
 | Energy    | {G}{G}                         |
 | Damage    | 20                             |
-| Effect    |
+| Effect    |                                |
 | Standing  | このポケモンのHPを20回復する。 |
-| Handstand |
+| Handstand |                                |
 | Back      | このポケモンのHPを20回復する。 |
-| Down      |
-| Sideways  |
+| Down      |                                |
+| Sideways  |                                |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard02.webp)
+[Mini Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard02.webp)
 
-#### 
+#### Seed Bomb
 
-| Name      |                                  |
+| Name      | Seed Bomb                        |
 | --------- | -------------------------------- |
 | Japanese  | タネばくだん                     |
 | Type      | Grass                            |
@@ -50,39 +50,39 @@
 | Pokémon   | Bulbasaur                        |
 | Energy    | {G}{G}{G}                        |
 | Damage    | 20                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 30 more damage. |
-| Handstand |
-| Back      |
-| Down      |
+| Handstand |                                  |
+| Back      |                                  |
+| Down      |                                  |
 | Sideways  | This attack does 30 more damage. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
+[Seed Bomb](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
 
-#### 
+#### Evolution Chance!
 
-| Name      |                                                                                   |
+| Name      | Evolution Chance!                                                                 |
 | --------- | --------------------------------------------------------------------------------- |
 | Japanese  | 進化チャンス！                                                                    |
 | Type      | Evolution                                                                         |
 | Code      | ESW01-004                                                                         |
 | Pokémon   | Bulbasaur -> Ivysaur                                                              |
-| Energy    |
-| Damage    |
+| Energy    |                                                                                   |
+| Damage    |                                                                                   |
 | Effect    | このワザは進化サイコロとキャラコロを同時に振り、{E}が出たら進化！さらにHPを＋30！ |
 | Standing  | もう1回自分の番を行う。（進化サイコロが失敗でも行う。）                           |
-| Handstand |
-| Back      |
-| Down      |
-| Sideways  |
+| Handstand |                                                                                   |
+| Back      |                                                                                   |
+| Down      |                                                                                   |
+| Sideways  |                                                                                   |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
+[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
 ### Ivysaur's Cards
 
-#### 
+#### Leaf Tackle ?
 
-| Name      |                                  |
+| Name      | Leaf Tackle ?                    |
 | --------- | -------------------------------- |
 | Japanese  | リーフタックル                   |
 | Type      | Grass                            |
@@ -90,18 +90,18 @@
 | Pokémon   | Ivysaur                          |
 | Energy    | {G}{G}{G}                        |
 | Damage    | 20                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 20 more damage. |
-| Handstand |
+| Handstand |                                  |
 | Back      | This attack does 20 more damage. |
-| Down      |
+| Down      |                                  |
 | Sideways  | This attack does 20 more damage. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
+[Leaf Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
 
-#### 
+#### Sleep Powder
 
-| Name      |                                                                                        |
+| Name      | Sleep Powder                                                                           |
 | --------- | -------------------------------------------------------------------------------------- |
 | Japanese  | ねむりごな                                                                             |
 | Type      | Grass                                                                                  |
@@ -109,18 +109,18 @@
 | Pokémon   | Ivysaur                                                                                |
 | Energy    | {G}{G}{G}{G}                                                                           |
 | Damage    | 20                                                                                     |
-| Effect    |
+| Effect    |                                                                                        |
 | Standing  | 次の相手の番、相手が使うワザのキャラコロで{do}{s1}{s2}が出たなら、そのワザは失敗する。 |
-| Handstand |
-| Back      |
-| Down      |
+| Handstand |                                                                                        |
+| Back      |                                                                                        |
+| Down      |                                                                                        |
 | Sideways  | 次の相手の番、相手が使うワザのキャラコロで{do}{s1}{s2}が出たなら、そのワザは失敗する。 |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
+[Sleep Powder](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
 
-#### 
+#### Mega Drain
 
-| Name      |                                |
+| Name      | Mega Drain                     |
 | --------- | ------------------------------ |
 | Japanese  | メガドレイン                   |
 | Type      | Grass                          |
@@ -128,33 +128,33 @@
 | Pokémon   | Ivysaur                        |
 | Energy    | {G}{G}{G}{G}{G}                |
 | Damage    | 40                             |
-| Effect    |
+| Effect    |                                |
 | Standing  | このポケモンのHPを50回復する。 |
-| Handstand |
+| Handstand |                                |
 | Back      | このポケモンのHPを50回復する。 |
-| Down      |
-| Sideways  |
+| Down      |                                |
+| Sideways  |                                |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
+[Mega Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
 
-#### 
+#### Evolution Chance!
 
-| Name      |                                                                                   |
+| Name      | Evolution Chance!                                                                 |
 | --------- | --------------------------------------------------------------------------------- |
 | Japanese  | 進化チャンス！                                                                    |
 | Type      | Evolution                                                                         |
 | Code      | ESW01-008                                                                         |
 | Pokémon   | Ivysaur -> Venusaur                                                               |
-| Energy    |
-| Damage    |
+| Energy    |                                                                                   |
+| Damage    |                                                                                   |
 | Effect    | このワザは進化サイコロとキャラコロを同時に振り、{E}が出たら進化！さらにHPを＋30！ |
 | Standing  | もう1回自分の番を行う。（進化サイコロが失敗でも行う。）                           |
-| Handstand |
-| Back      |
-| Down      |
-| Sideways  |
+| Handstand |                                                                                   |
+| Back      |                                                                                   |
+| Down      |                                                                                   |
+| Sideways  |                                                                                   |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
+[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 
 ### Venusaur's Cards
 
@@ -175,26 +175,26 @@
 | Down      |                                                                           |
 | Sideways  | On the opponent's next turn, reduce the number of Enekoro they roll by 2. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
+[Vitality Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
 
-#### 
+#### Synthesis
 
-| Name      |                                |
+| Name      | Synthesis                      |
 | --------- | ------------------------------ |
 | Japanese  | こうごうせい                   |
 | Type      | Grass                          |
 | Code      | ESW01-010                      |
 | Pokémon   | Venusaur                       |
 | Energy    | {G}{G}{G}{G}{G}                |
-| Damage    |
+| Damage    |                                |
 | Effect    | このポケモンのHPを20回復する。 |
 | Standing  | さらに40回復する。             |
-| Handstand |
-| Back      |
+| Handstand |                                |
+| Back      |                                |
 | Down      | さらに40回復する。             |
-| Sideways  |
+| Sideways  |                                |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
+[Synthesis](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
 
 #### Leaf Storm
 
@@ -213,7 +213,7 @@
 | Down      |                                  |
 | Sideways  |                                  |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard03.webp)
+[Leaf Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard03.webp)
 
 #### Blossom Tornado ?
 
@@ -232,11 +232,11 @@
 | Down      |                                                                |
 | Sideways  |                                                                |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard04.webp)
+[Blossom Tornado](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard04.webp)
 
-#### 
+#### Poison Whip ?
 
-| Name      |                                                         |
+| Name      | Poison Whip ?                                           |
 | --------- | ------------------------------------------------------- |
 | Japanese  | ポイズンウィップ                                        |
 | Type      | Dark                                                    |
@@ -244,11 +244,11 @@
 | Pokémon   | Venusaur                                                |
 | Energy    | {D}{C}{C}{C}{C}{C}                                      |
 | Damage    | 40                                                      |
-| Effect    |
+| Effect    |                                                         |
 | Standing  | 相手のワザを1つ選ぶ。次の相手の番、そのワザは使えない。 |
-| Handstand |
+| Handstand |                                                         |
 | Back      | 相手のワザを1つ選ぶ。次の相手の番、そのワザは使えない。 |
-| Down      |
+| Down      |                                                         |
 | Sideways  | 相手のワザを1つ選ぶ。次の相手の番、そのワザは使えない。 |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)
+[Poison Whip](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)

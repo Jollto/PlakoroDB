@@ -2,9 +2,9 @@
 
 ### Charmander's Cards
 
-#### 
+#### Burn ?
 
-| Name      |                                  |
+| Name      | Burn ?                           |
 | --------- | -------------------------------- |
 | Japanese  | もやす                           |
 | Type      | Fire                             |
@@ -12,18 +12,18 @@
 | Pokémon   | Charmander                       |
 | Energy    | {R}                              |
 | Damage    | 10                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 20 more damage. |
-| Handstand |
+| Handstand |                                  |
 | Back      | This attack does 20 more damage. |
-| Down      |
-| Sideways  |
+| Down      |                                  |
+| Sideways  |                                  |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard01.webp)
+[Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard01.webp)
 
-#### 
+#### Fire Claws
 
-| Name      |                                  |
+| Name      | Fire Claws                       |
 | --------- | -------------------------------- |
 | Japanese  | ほのおのツメ                     |
 | Type      | Fire                             |
@@ -31,18 +31,18 @@
 | Pokémon   | Charmander                       |
 | Energy    | {R}{R}                           |
 | Damage    | 20                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 20 more damage. |
-| Handstand |
+| Handstand |                                  |
 | Back      | This attack does 20 more damage. |
 | Down      | This attack does 20 more damage. |
-| Sideways  |
+| Sideways  |                                  |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
+[Fire Claws](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
 
-#### 
+#### Heat Tackle
 
-| Name      |                                  |
+| Name      | Heat Tackle                      |
 | --------- | -------------------------------- |
 | Japanese  | ヒートタックル                   |
 | Type      | Fire                             |
@@ -50,39 +50,39 @@
 | Pokémon   | Charmander                       |
 | Energy    | {R}{R}{R}                        |
 | Damage    | 30                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 40 more damage. |
 | Handstand | このポケモンにも20ダメージ。     |
 | Back      | This attack does 40 more damage. |
 | Down      | このポケモンにも20ダメージ。     |
-| Sideways  |
+| Sideways  |                                  |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
+[Heat Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
 
-#### 
+#### Evolution Chance!
 
-| Name      |                                                                                   |
+| Name      | Evolution Chance!                                                                 |
 | --------- | --------------------------------------------------------------------------------- |
 | Japanese  | 進化チャンス！                                                                    |
 | Type      | Evolution                                                                         |
 | Code      | ESW02-004                                                                         |
 | Pokémon   | Charmander -> Charmeleon                                                          |
-| Energy    |
-| Damage    |
+| Energy    |                                                                                   |
+| Damage    |                                                                                   |
 | Effect    | このワザは進化サイコロとキャラコロを同時に振り、{E}が出たら進化！さらにHPを＋30！ |
 | Standing  | もう1回自分の番を行う。（進化サイコロが失敗でも行う。）                           |
-| Handstand |
-| Back      |
-| Down      |
-| Sideways  |
+| Handstand |                                                                                   |
+| Back      |                                                                                   |
+| Down      |                                                                                   |
+| Sideways  |                                                                                   |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
+[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
 
 ### Charmeleon's Cards
 
-#### 
+#### Steady Firebreathing
 
-| Name      |                                  |
+| Name      | Steady Firebreathing             |
 | --------- | -------------------------------- |
 | Japanese  | ひをはく                         |
 | Type      | Fire                             |
@@ -90,18 +90,18 @@
 | Pokémon   | Charmeleon                       |
 | Energy    | {R}{R}{R}                        |
 | Damage    | 20                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 40 more damage. |
-| Handstand |
+| Handstand |                                  |
 | Back      | This attack does 40 more damage. |
-| Down      |
-| Sideways  |
+| Down      |                                  |
+| Sideways  |                                  |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
+[Steady Firebreathing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
 
-#### 
+#### Hot Smokescreen ?
 
-| Name      |                                                                                    |
+| Name      | Hot Smokescreen ?                                                                  |
 | --------- | ---------------------------------------------------------------------------------- |
 | Japanese  | あついえんまく                                                                     |
 | Type      | Fire                                                                               |
@@ -109,14 +109,14 @@
 | Pokémon   | Charmeleon                                                                         |
 | Energy    | {R}{R}{R}{R}                                                                       |
 | Damage    | 30                                                                                 |
-| Effect    |
+| Effect    |                                                                                    |
 | Standing  | 次の相手の番、相手が使うワザのキャラコロで{hs}{do}が出たなら、そのワザは失敗する。 |
-| Handstand |
-| Back      |
-| Down      |
+| Handstand |                                                                                    |
+| Back      |                                                                                    |
+| Down      |                                                                                    |
 | Sideways  | 次の相手の番、相手が使うワザのキャラコロで{hs}{do}が出たなら、そのワザは失敗する。 |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
+[Hot Smokescreen](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
 #### Flare Tail
 
@@ -135,26 +135,26 @@
 | Down      | This attack does nothing.        |
 | Sideways  |                                  |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard03.webp)
+[Flare Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard03.webp)
 
-#### 
+#### Evolution Chance!
 
-| Name      |                                                                                   |
+| Name      | Evolution Chance!                                                                 |
 | --------- | --------------------------------------------------------------------------------- |
 | Japanese  | 進化チャンス！                                                                    |
 | Type      | Evolution                                                                         |
 | Code      | ESW02-008                                                                         |
 | Pokémon   | Charmeleon -> Charizard                                                           |
-| Energy    |
-| Damage    |
+| Energy    |                                                                                   |
+| Damage    |                                                                                   |
 | Effect    | このワザは進化サイコロとキャラコロを同時に振り、{E}が出たら進化！さらにHPを＋30！ |
 | Standing  | もう1回自分の番を行う。（進化サイコロが失敗でも行う。）                           |
-| Handstand |
-| Back      |
-| Down      |
-| Sideways  |
+| Handstand |                                                                                   |
+| Back      |                                                                                   |
+| Down      |                                                                                   |
+| Sideways  |                                                                                   |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
+[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
 
 ### Charizard's Cards
 
@@ -175,11 +175,11 @@
 | Down      | On your next turn, increase the number of Enekoro you roll by 2. |
 | Sideways  |                                                                  |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard01.webp)
+[Flame Acceleration](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard01.webp)
 
-#### 
+#### Fire Wing
 
-| Name      |                                  |
+| Name      | Fire Wing                        |
 | --------- | -------------------------------- |
 | Japanese  | ほのおのつばさ                   |
 | Type      | Fire                             |
@@ -187,33 +187,33 @@
 | Pokémon   | Charizard                        |
 | Energy    | {R}{R}{R}{R}{R}                  |
 | Damage    | 40                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 40 more damage. |
 | Handstand | このポケモンにも30ダメージ。     |
-| Back      |
-| Down      |
+| Back      |                                  |
+| Down      |                                  |
 | Sideways  | This attack does 40 more damage. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
+[Fire Wing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
 
-#### 
+#### Flare Storm
 
-| Name      |                                                  |
-| --------- | ------------------------------------------------ |
-| Japanese  | フレアストーム                                   |
-| Type      | Fire                                             |
-| Code      | ESW02-011                                        |
-| Pokémon   | Charizard                                        |
-| Energy    | {C}{C}{C}{C}{C}{C}{C}                            |
-| Damage    | 30                                               |
-| Effect    |
-| Standing  | エネコロで出た{R}エネルギーの数×10ダメージ追加。 |
-| Handstand |
-| Back      |
-| Down      |
-| Sideways  | エネコロで出た{R}エネルギーの数×10ダメージ追加。 |
+| Name      | Flare Storm                                              |
+| --------- | -------------------------------------------------------- |
+| Japanese  | フレアストーム                                           |
+| Type      | Fire                                                     |
+| Code      | ESW02-011                                                |
+| Pokémon   | Charizard                                                |
+| Energy    | {C}{C}{C}{C}{C}{C}{C}                                    |
+| Damage    | 30                                                       |
+| Effect    |                                                          |
+| Standing  | This attack does 10 damage for each {R} Energy produced. |
+| Handstand |                                                          |
+| Back      |                                                          |
+| Down      |                                                          |
+| Sideways  | This attack does 10 damage for each {R} Energy produced. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
+[Flare Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 
 #### Blast Burn
 
@@ -232,11 +232,11 @@
 | Down      |                                   |
 | Sideways  |                                   |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
+[Blast Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
 
-#### 
+#### Thunder Punch
 
-| Name      |                                  |
+| Name      | Thunder Punch                    |
 | --------- | -------------------------------- |
 | Japanese  | かみなりパンチ                   |
 | Type      | Electric                         |
@@ -244,11 +244,11 @@
 | Pokémon   | Charizard                        |
 | Energy    | {L}{C}{C}{C}{C}{C}               |
 | Damage    | 40                               |
-| Effect    |
+| Effect    |                                  |
 | Standing  | This attack does 30 more damage. |
-| Handstand |
+| Handstand |                                  |
 | Back      | This attack does 30 more damage. |
-| Down      |
+| Down      |                                  |
 | Sideways  | This attack does 30 more damage. |
 
-[](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)
+[Thunder Punch](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)

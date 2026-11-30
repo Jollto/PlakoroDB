@@ -1,10 +1,10 @@
-## Charizard's Evolution Set
+## Charizard Evolution Set
 
-### Charmander's Cards
+### Charmander Cards
 
-#### Burn ?
+#### Burn
 
-| Name      | Burn ?                           |
+| Name      | Burn                             |
 | --------- | -------------------------------- |
 | Japanese  | もやす                           |
 | Type      | Fire                             |
@@ -78,7 +78,7 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
 
-### Charmeleon's Cards
+### Charmeleon Cards
 
 #### Steady Firebreathing
 
@@ -99,9 +99,9 @@
 
 [Steady Firebreathing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
 
-#### Hot Smokescreen ?
+#### Cinder Cloud ?
 
-| Name      | Hot Smokescreen ?                                                                |
+| Name      | Cinder Cloud ?                                                                   |
 | --------- | -------------------------------------------------------------------------------- |
 | Japanese  | あついえんまく                                                                   |
 | Type      | Fire                                                                             |
@@ -116,7 +116,7 @@
 | Down      |                                                                                  |
 | Sideways  | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
 
-[Hot Smokescreen](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
+[Cinder Cloud](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
 #### Flare Tail
 
@@ -156,7 +156,7 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
 
-### Charizard's Cards
+### Charizard Cards
 
 #### Flame Acceleration
 

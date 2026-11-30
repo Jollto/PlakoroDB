@@ -15,7 +15,7 @@
 |   Dragón  | 竜（ドラゴン） |  {N}  |    ![Dragón](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/dragon.webp)    |
 |  Volador  |  空（そら）  |  {Y}  |    ![Volador](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/flying.webp)   |
 |   Normal  | 無（むしょく） |  {C}  |    ![Normal](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/normal.webp)    |
-| Evolución |         |  {E}  | ![Evolution](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/evolution.webp) |
+| Evolución |         |  {E}  | ![Evolución](https://bandai-hobby.net/site/pokemon/plakoro/images/products/type_icon/evolution.webp) |
 
 Los textos en japonés (de las FAQ) usan la terminología del TCG, pero los iconos de la página web usan los tipos del VGC, por lo que usaré los tipos de VGC también.
 

@@ -59,22 +59,22 @@
 
 [Spinning Attack](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### ¡Evolución!
 
-| Nombre      | Evolution Chance!                                                                                                |
-| ----------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                                          |
-| Tipo        | Evolution                                                                                                        |
-| Código      | ESW03-004                                                                                                        |
-| Pokémon     | Squirtle→Wartortle                                                                                               |
-| Energía     |                                                                                                                  |
-| Daño        |                                                                                                                  |
-| Efecto      | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| De pie      | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De cabeza   |                                                                                                                  |
-| Boca arriba |                                                                                                                  |
-| Boca abajo  |                                                                                                                  |
-| De lado     |                                                                                                                  |
+| Nombre      | ¡Evolución!                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------ |
+| Japonés     | 進化チャンス！                                                                                          |
+| Tipo        | Evolución                                                                                        |
+| Código      | ESW03-004                                                                                        |
+| Pokémon     | Squirtle→Wartortle                                                                               |
+| Energía     |                                                                                                  |
+| Daño        |                                                                                                  |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu HP incrementa en 30! |
+| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
+| De cabeza   |                                                                                                  |
+| Boca arriba |                                                                                                  |
+| Boca abajo  |                                                                                                  |
+| De lado     |                                                                                                  |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
@@ -137,22 +137,22 @@
 
 [Aqua Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### ¡Evolución!
 
-| Nombre      | Evolution Chance!                                                                                                |
-| ----------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                                          |
-| Tipo        | Evolution                                                                                                        |
-| Código      | ESW03-004                                                                                                        |
-| Pokémon     | Wartortle→Blastoise                                                                                              |
-| Energía     |                                                                                                                  |
-| Daño        |                                                                                                                  |
-| Efecto      | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| De pie      | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De cabeza   |                                                                                                                  |
-| Boca arriba |                                                                                                                  |
-| Boca abajo  |                                                                                                                  |
-| De lado     |                                                                                                                  |
+| Nombre      | ¡Evolución!                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------ |
+| Japonés     | 進化チャンス！                                                                                          |
+| Tipo        | Evolución                                                                                        |
+| Código      | ESW03-004                                                                                        |
+| Pokémon     | Wartortle→Blastoise                                                                              |
+| Energía     |                                                                                                  |
+| Daño        |                                                                                                  |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu HP incrementa en 30! |
+| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
+| De cabeza   |                                                                                                  |
+| Boca arriba |                                                                                                  |
+| Boca abajo  |                                                                                                  |
+| De lado     |                                                                                                  |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 

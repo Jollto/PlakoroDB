@@ -99,20 +99,20 @@
 
 #### Hurricane Tail
 
-| Name      | Hurricane Tail                                                                           |
-| --------- | ---------------------------------------------------------------------------------------- |
-| Japanese  | ハリケーンテール                                                                         |
-| Type      | Electric                                                                                 |
-| Code      | STW11-006                                                                                |
-| Pokémon   | Dragonite                                                                                |
-| Energy    | {L}{L}{C}{C}                                                                             |
-| Damage    | 20                                                                                       |
-| Effect    | Roll your Charakoro 3 times.                                                             |
-| Standing  | Each time the Charakoro roll succeeds with this attack, this attack does 20 more damage. |
-| Handstand |                                                                                          |
-| Back      |                                                                                          |
-| Down      |                                                                                          |
-| Sideways  | Each time the Charakoro roll succeeds with this attack, this attack does 20 more damage. |
+| Name      | Hurricane Tail                                                          |
+| --------- | ----------------------------------------------------------------------- |
+| Japanese  | ハリケーンテール                                                        |
+| Type      | Electric                                                                |
+| Code      | STW11-006                                                               |
+| Pokémon   | Dragonite                                                               |
+| Energy    | {L}{L}{C}{C}                                                            |
+| Damage    | 20                                                                      |
+| Effect    | Roll your Charakoro 3 times.                                            |
+| Standing  | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| Handstand |                                                                         |
+| Back      |                                                                         |
+| Down      |                                                                         |
+| Sideways  | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
 
 [Hurricane Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 

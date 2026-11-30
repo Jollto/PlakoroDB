@@ -42,20 +42,20 @@
 
 #### Acqualame
 
-| Nome           | Acqualame                                              |
-| -------------- | ------------------------------------------------------ |
-| Giapponese     | みずしゅりけん                                                |
-| Tipo           | Acqua                                                  |
-| Codice         | EBW02-003                                              |
-| Pokémon        | Greninja                                               |
-| Energia        | {W}{W}{W}                                              |
-| Danni          |                                                        |
-| Effetto        | Lancia il PokéDice 3 volte in totale per questa mossa. |
-| In Piedi       | +20 danni per ogni PokéDice riuscito con questa mossa. |
-| A testa in giù |                                                        |
-| Supino         |                                                        |
-| Prono          |                                                        |
-| Sui fianchi    | +20 danni per ogni PokéDice riuscito con questa mossa. |
+| Nome           | Acqualame                                                               |
+| -------------- | ----------------------------------------------------------------------- |
+| Giapponese     | みずしゅりけん                                                                 |
+| Tipo           | Acqua                                                                   |
+| Codice         | EBW02-003                                                               |
+| Pokémon        | Greninja                                                                |
+| Energia        | {W}{W}{W}                                                               |
+| Danni          |                                                                         |
+| Effetto        | Lancia il PokéDice 3 volte in totale per questa mossa.                  |
+| In Piedi       | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| A testa in giù |                                                                         |
+| Supino         |                                                                         |
+| Prono          |                                                                         |
+| Sui fianchi    | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
 
 [Acqualame](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard03.webp)
 
@@ -137,20 +137,20 @@
 
 #### Tecnica clone ?
 
-| Nome           | Tecnica clone ?                                         |
-| -------------- | ------------------------------------------------------- |
-| Giapponese     | ぶんしんのじゅつ                                                |
-| Tipo           | Acqua                                                   |
-| Codice         | EBW02-008                                               |
-| Pokémon        | Greninja                                                |
-| Energia        | {W}{W}{W}{W}                                            |
-| Danni          |                                                         |
-| Effetto        | Lancia il PokéDice 2 volte in totale per questa mossa.  |
-| In Piedi       | Per ogni PokéDice riuscito con questa mossa, +40 danni. |
-| A testa in giù |                                                         |
-| Supino         |                                                         |
-| Prono          |                                                         |
-| Sui fianchi    | Per ogni PokéDice riuscito con questa mossa, +40 danni. |
+| Nome           | Tecnica clone ?                                                         |
+| -------------- | ----------------------------------------------------------------------- |
+| Giapponese     | ぶんしんのじゅつ                                                                |
+| Tipo           | Acqua                                                                   |
+| Codice         | EBW02-008                                                               |
+| Pokémon        | Greninja                                                                |
+| Energia        | {W}{W}{W}{W}                                                            |
+| Danni          |                                                                         |
+| Effetto        | Lancia il PokéDice 2 volte in totale per questa mossa.                  |
+| In Piedi       | Each time the Charakoro roll succeeds, this attack does 40 more damage. |
+| A testa in giù |                                                                         |
+| Supino         |                                                                         |
+| Prono          |                                                                         |
+| Sui fianchi    | Each time the Charakoro roll succeeds, this attack does 40 more damage. |
 
 [Tecnica clone](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard08.webp)
 

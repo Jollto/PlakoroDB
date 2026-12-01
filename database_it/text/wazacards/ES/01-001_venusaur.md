@@ -1,4 +1,4 @@
-## Venusaur Evolution Set
+## Venusaur Set Evoluzione
 
 ### Carte Bulbasaur
 
@@ -6,7 +6,7 @@
 
 | Nome           | Hook       |
 | -------------- | ---------- |
-| Giapponese     | ひっかける |
+| Giapponese     | ひっかける      |
 | Tipo           |            |
 | Codice         | ESW01-001  |
 | Pokémon        | Bulbasaur  |
@@ -25,7 +25,7 @@
 
 | Nome           | Mini Drain                     |
 | -------------- | ------------------------------ |
-| Giapponese     | プチドレイン                   |
+| Giapponese     | プチドレイン                       |
 | Tipo           | Erba                           |
 | Codice         | ESW01-002                      |
 | Pokémon        | Bulbasaur                      |
@@ -42,20 +42,20 @@
 
 #### Seed Bomb
 
-| Nome           | Seed Bomb    |
-| -------------- | ------------ |
-| Giapponese     | タネばくだん |
-| Tipo           | Erba         |
-| Codice         | ESW01-003    |
-| Pokémon        | Bulbasaur    |
-| Energia        | {G}{G}{G}    |
-| Danni          | 20           |
-| Effetto        |              |
-| In Piedi       | +30 danni.   |
-| A testa in giù |              |
-| Supino         |              |
-| Prono          |              |
-| Sui fianchi    | +30 danni.   |
+| Nome           | Seed Bomb  |
+| -------------- | ---------- |
+| Giapponese     | タネばくだん   |
+| Tipo           | Erba       |
+| Codice         | ESW01-003  |
+| Pokémon        | Bulbasaur  |
+| Energia        | {G}{G}{G}  |
+| Danni          | 20         |
+| Effetto        |            |
+| In Piedi       | +30 danni. |
+| A testa in giù |            |
+| Supino         |            |
+| Prono          |            |
+| Sui fianchi    | +30 danni. |
 
 [Seed Bomb](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
 
@@ -63,7 +63,7 @@
 
 | Nome           | Evolution Chance!                                                                                                |
 | -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                   |
+| Giapponese     | 進化チャンス！                                                                                                          |
 | Tipo           | Evolution                                                                                                        |
 | Codice         | ESW01-004                                                                                                        |
 | Pokémon        | Bulbasaur→Ivysaur                                                                                                |
@@ -78,24 +78,24 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
-### Ivysaur Cards
+### Carte Ivysaur
 
 #### Leaf Tackle ?
 
-| Nome           | Leaf Tackle ?  |
-| -------------- | -------------- |
-| Giapponese     | リーフタックル |
-| Tipo           | Erba           |
-| Codice         | ESW01-005      |
-| Pokémon        | Ivysaur        |
-| Energia        | {G}{G}{G}      |
-| Danni          | 20             |
-| Effetto        |                |
-| In Piedi       | +20 danni.     |
-| A testa in giù |                |
-| Supino         | +20 danni.     |
-| Prono          |                |
-| Sui fianchi    | +20 danni.     |
+| Nome           | Leaf Tackle ? |
+| -------------- | ------------- |
+| Giapponese     | リーフタックル       |
+| Tipo           | Erba          |
+| Codice         | ESW01-005     |
+| Pokémon        | Ivysaur       |
+| Energia        | {G}{G}{G}     |
+| Danni          | 20            |
+| Effetto        |               |
+| In Piedi       | +20 danni.    |
+| A testa in giù |               |
+| Supino         | +20 danni.    |
+| Prono          |               |
+| Sui fianchi    | +20 danni.    |
 
 [Leaf Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
 
@@ -103,7 +103,7 @@
 
 | Nome           | Sleep Powder                                                                                |
 | -------------- | ------------------------------------------------------------------------------------------- |
-| Giapponese     | ねむりごな                                                                                  |
+| Giapponese     | ねむりごな                                                                                      |
 | Tipo           | Erba                                                                                        |
 | Codice         | ESW01-006                                                                                   |
 | Pokémon        | Ivysaur                                                                                     |
@@ -122,7 +122,7 @@
 
 | Nome           | Mega Drain                     |
 | -------------- | ------------------------------ |
-| Giapponese     | メガドレイン                   |
+| Giapponese     | メガドレイン                       |
 | Tipo           | Erba                           |
 | Codice         | ESW01-007                      |
 | Pokémon        | Ivysaur                        |
@@ -141,7 +141,7 @@
 
 | Nome           | Evolution Chance!                                                                                                |
 | -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                   |
+| Giapponese     | 進化チャンス！                                                                                                          |
 | Tipo           | Evolution                                                                                                        |
 | Codice         | ESW01-008                                                                                                        |
 | Pokémon        | Ivysaur→Venusaur                                                                                                 |
@@ -156,13 +156,13 @@
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 
-### Venusaur Cards
+### Carte Venusaur
 
 #### Vitality Drain
 
 | Nome           | Vitality Drain                                                     |
 | -------------- | ------------------------------------------------------------------ |
-| Giapponese     | パワードレイン                                                     |
+| Giapponese     | パワードレイン                                                          |
 | Tipo           | Erba                                                               |
 | Codice         | ESW01-009                                                          |
 | Pokémon        | Venusaur                                                           |
@@ -181,7 +181,7 @@
 
 | Nome           | Synthesis                              |
 | -------------- | -------------------------------------- |
-| Giapponese     | こうごうせい                           |
+| Giapponese     | こうごうせい                                |
 | Tipo           | Erba                                   |
 | Codice         | ESW01-010                              |
 | Pokémon        | Venusaur                               |
@@ -200,9 +200,9 @@
 
 | Nome           | Leaf Storm         |
 | -------------- | ------------------ |
-| Giapponese     | リーフストーム     |
+| Giapponese     | リーフストーム            |
 | Tipo           | Erba               |
-| Codice         | ESW01-011          |
+| Codice         | EW01-011           |
 | Pokémon        | Venusaur           |
 | Energia        | {G}{G}{G}{G}{G}{G} |
 | Danni          | 50                 |
@@ -219,7 +219,7 @@
 
 | Nome           | Blossom Tornado ?                                              |
 | -------------- | -------------------------------------------------------------- |
-| Giapponese     | ブロッサムトルネード                                           |
+| Giapponese     | ブロッサムトルネード                                                   |
 | Tipo           | Erba                                                           |
 | Codice         | ESW01-012                                                      |
 | Pokémon        | Venusaur                                                       |
@@ -238,7 +238,7 @@
 
 | Nome           | Poison Whip ?                                                                      |
 | -------------- | ---------------------------------------------------------------------------------- |
-| Giapponese     | ポイズンウィップ                                                                   |
+| Giapponese     | ポイズンウィップ                                                                        |
 | Tipo           | Buio                                                                               |
 | Codice         | ESW01-013                                                                          |
 | Pokémon        | Venusaur                                                                           |

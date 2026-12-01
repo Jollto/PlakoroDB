@@ -2,20 +2,20 @@
 
 ## Plantilla
 
-| Nombre      |     |
-| ----------- | --- |
-| Japonés     |     |
-| Tipo        |     |
-| Código      |     |
-| Pokémon     |     |
-| Energía     |     |
-| Daño        |     |
-| Efecto      |     |
-| De pie      |     |
-| De cabeza   |     |
-| Boca arriba |     |
-| Boca abajo  |     |
-| De lado     |     |
+| Nombre      |   |
+| ----------- | - |
+| Japonés     |   |
+| Tipo        |   |
+| Código      |   |
+| Pokémon     |   |
+| Energía     |   |
+| Daño        |   |
+| Efecto      |   |
+| De pie      |   |
+| De cabeza   |   |
+| Boca arriba |   |
+| Boca abajo  |   |
+| De lado     |   |
 
 ## Set de Inicio
 
@@ -63,7 +63,7 @@
 
 [Cartas de Dragonite](wazacards/ST/11-001_dragonite.md)
 
-## Evolution Set
+## Set de Evolución
 
 ### Venusaur
 

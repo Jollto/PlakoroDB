@@ -67,11 +67,11 @@
 
 ### Venusaur
 
-[Venusaur Evolution Set](wazacards/ES/01-001_venusaur.md)
+[Set de Evolución de Venusaur](wazacards/ES/01-001_venusaur.md)
 
 ### Charizard
 
-[Charizard Evolution Set](wazacards/ES/02-001_charizard.md)
+[Set de Evolución de Charizard](wazacards/ES/02-001_charizard.md)
 
 ### Blastoise
 

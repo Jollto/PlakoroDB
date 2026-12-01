@@ -61,20 +61,20 @@
 
 #### ¡Evolución!
 
-| Nombre      | ¡Evolución!                                                                                      |
-| ----------- | ------------------------------------------------------------------------------------------------ |
-| Japonés     | 進化チャンス！                                                                                   |
-| Tipo        | Evolución                                                                                        |
-| Código      | ESW03-004                                                                                        |
-| Pokémon     | Squirtle→Wartortle                                                                               |
-| Energía     |                                                                                                  |
-| Daño        |                                                                                                  |
-| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu PS incrementa en 30! |
-| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
-| De cabeza   |                                                                                                  |
-| Boca arriba |                                                                                                  |
-| Boca abajo  |                                                                                                  |
-| De lado     |                                                                                                  |
+| Nombre      | ¡Evolución!                                                                                        |
+| ----------- | -------------------------------------------------------------------------------------------------- |
+| Japonés     | 進化チャンス！                                                                                     |
+| Tipo        | Evolución                                                                                          |
+| Código      | ESW03-004                                                                                          |
+| Pokémon     | Squirtle→Wartortle                                                                                 |
+| Energía     |                                                                                                    |
+| Daño        |                                                                                                    |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tus PS incrementan en 30! |
+| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                                 |
+| De cabeza   |                                                                                                    |
+| Boca arriba |                                                                                                    |
+| Boca abajo  |                                                                                                    |
+| De lado     |                                                                                                    |
 
 [!Evolución!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
@@ -139,20 +139,20 @@
 
 #### ¡Evolución!
 
-| Nombre      | ¡Evolución!                                                                                      |
-| ----------- | ------------------------------------------------------------------------------------------------ |
-| Japonés     | 進化チャンス！                                                                                   |
-| Tipo        | Evolución                                                                                        |
-| Código      | ESW03-004                                                                                        |
-| Pokémon     | Wartortle→Blastoise                                                                              |
-| Energía     |                                                                                                  |
-| Daño        |                                                                                                  |
-| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tu PS incrementa en 30! |
-| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                               |
-| De cabeza   |                                                                                                  |
-| Boca arriba |                                                                                                  |
-| Boca abajo  |                                                                                                  |
-| De lado     |                                                                                                  |
+| Nombre      | ¡Evolución!                                                                                        |
+| ----------- | -------------------------------------------------------------------------------------------------- |
+| Japonés     | 進化チャンス！                                                                                     |
+| Tipo        | Evolución                                                                                          |
+| Código      | ESW03-004                                                                                          |
+| Pokémon     | Wartortle→Blastoise                                                                                |
+| Energía     |                                                                                                    |
+| Daño        |                                                                                                    |
+| Efecto      | Tira el Evokoro y Charakoro a la vez. Si cae {E}, ¡evolucionas! Además, ¡tus PS incrementan en 30! |
+| De pie      | Toma 1 turno más. (Incluso si la evolución falla.)                                                 |
+| De cabeza   |                                                                                                    |
+| Boca arriba |                                                                                                    |
+| Boca abajo  |                                                                                                    |
+| De lado     |                                                                                                    |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 

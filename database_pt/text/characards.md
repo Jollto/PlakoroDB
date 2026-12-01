@@ -134,7 +134,7 @@
 
 ## Evolution Set
 
-### [Ivysaur](../cards/characards/ESC01-002_ivysaur.png)
+### [Ivysaur](../cards/characards/ES/ESC01-002_ivysaur.png)
 
 | Nome      | Ivysaur   |
 | --------- | --------- |
@@ -147,7 +147,7 @@
 
 [Ivysaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_characard.webp)
 
-### [Venusaur](../cards/characards/ESC01-002_venusaur.png)
+### [Venusaur](../cards/characards/ES/ESC01-003_venusaur.png)
 
 | Nome      | Venusaur  |
 | --------- | --------- |
@@ -160,7 +160,7 @@
 
 [Venusaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_characard.webp)
 
-### [Charmeleon](../cards/characards/ESC01-002_charmeleon.png)
+### [Charmeleon](../cards/characards/ES/ESC02-002_charmeleon.png)
 
 | Nome      | Charmeleon |
 | --------- | ---------- |
@@ -173,7 +173,7 @@
 
 [Charmeleon](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_characard.webp)
 
-### [Charizard](../cards/characards/ESC01-002_charizard.png)
+### [Charizard](../cards/characards/ES/ESC02-003_charizard.png)
 
 | Nome      | Charizard |
 | --------- | --------- |
@@ -186,7 +186,7 @@
 
 [Charizard](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_characard.webp)
 
-### [Wartortle](../cards/characards/ESC01-002_wartortle.png)
+### [Wartortle](../cards/characards/ES/ESC03-002_wartortle.png)
 
 | Nome      | Wartortle |
 | --------- | --------- |
@@ -199,7 +199,7 @@
 
 [Wartortle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_characard.webp)
 
-### [Blastoise](../cards/characards/ESC01-002_blastoise.png)
+### [Blastoise](../cards/characards/ES/ESC03-003_blastoise.png)
 
 | Nome      | Blastoise |
 | --------- | --------- |

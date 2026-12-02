@@ -11,7 +11,7 @@
 
 ## Set de Inicio
 
-### [Bulbasaur](../cards/characards/STC01-001_bulbasaur.png)
+### [Bulbasaur](../cards/characards/ST/STC01-001_bulbasaur.png)
 
 | Nombre    | Bulbasaur |
 | --------- | --------- |
@@ -22,7 +22,7 @@
 
 [Bulbasaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st01/01/img_characard.webp)
 
-### [Charmander](../cards/characards/STC02-001_charmander.png)
+### [Charmander](../cards/characards/ST/STC02-001_charmander.png)
 
 | Nombre    | Charmander |
 | --------- | ---------- |
@@ -33,7 +33,7 @@
 
 [Charmander](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st02/01/img_characard.webp)
 
-### [Squirtle](../cards/characards/STC03-001_squirtle.png)
+### [Squirtle](../cards/characards/ST/STC03-001_squirtle.png)
 
 | Nombre    | Squirtle  |
 | --------- | --------- |
@@ -44,7 +44,7 @@
 
 [Squirtle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st03/01/img_characard.webp)
 
-### [Pikachu](../cards/characards/STC04-001_pikachu.png)
+### [Pikachu](../cards/characards/ST/STC04-001_pikachu.png)
 
 | Nombre    | Pikachu   |
 | --------- | --------- |
@@ -55,7 +55,7 @@
 
 [Pikachu](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st04/01/img_characard.webp)
 
-### [Eevee](../cards/characards/STC05-001_eevee.png)
+### [Eevee](../cards/characards/ST/STC05-001_eevee.png)
 
 | Nombre    | Eevee     |
 | --------- | --------- |
@@ -66,7 +66,7 @@
 
 [Eevee](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st05/01/img_characard.webp)
 
-### [Mew](../cards/characards/STC06-001_mew.png)
+### [Mew](../cards/characards/ST/STC06-001_mew.png)
 
 | Nombre    | Mew       |
 | --------- | --------- |
@@ -77,7 +77,7 @@
 
 [Mew](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st06/01/img_characard.webp)
 
-### [Gengar](../cards/characards/STC07-001_gengar.png)
+### [Gengar](../cards/characards/ST/STC07-001_gengar.png)
 
 | Nombre    | Gengar    |
 | --------- | --------- |
@@ -88,7 +88,7 @@
 
 [Gengar](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st07/01/img_characard.webp)
 
-### [Metagross](../cards/characards/STC08-001_metagross.png)
+### [Metagross](../cards/characards/ST/STC08-001_metagross.png)
 
 | Nombre    | Metagross |
 | --------- | --------- |
@@ -99,7 +99,7 @@
 
 [Metagross](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st08/01/img_characard.webp)
 
-### [Lucario](../cards/characards/STC09-001_lucario.png)
+### [Lucario](../cards/characards/ST/STC09-001_lucario.png)
 
 | Nombre    | Lucario   |
 | --------- | --------- |
@@ -110,7 +110,7 @@
 
 [Lucario](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st09/01/img_characard.webp)
 
-### [Altaria](../cards/characards/STC10-001_altaria.png)
+### [Altaria](../cards/characards/ST/STC10-001_altaria.png)
 
 | Nombre    | Altaria   |
 | --------- | --------- |
@@ -121,7 +121,7 @@
 
 [Altaria](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st10/01/img_characard.webp)
 
-### [Dragonite](../cards/characards/STC11-001_dragonite.png)
+### [Dragonite](../cards/characards/ST/STC11-001_dragonite.png)
 
 | Nombre    | Dragonite |
 | --------- | --------- |
@@ -132,9 +132,9 @@
 
 [Dragonite](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_characard.webp)
 
-## Evolution Set
+## Set de Evolución
 
-### [Ivysaur](../cards/characards/ESC01-002_ivysaur.png)
+### [Ivysaur](../cards/characards/ES/ESC01-002_ivysaur.png)
 
 | Nombre    | Ivysaur   |
 | --------- | --------- |
@@ -142,12 +142,12 @@
 | Código    | ESC01-002 |
 | Debilidad | Fuego     |
 | HP        | 150       |
-| Evolución | Yes       |
+| Evolución | Si        |
 | Enekoro   | 4         |
 
 [Ivysaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_characard.webp)
 
-### [Venusaur](../cards/characards/ESC01-002_venusaur.png)
+### [Venusaur](../cards/characards/ES/ESC01-003_venusaur.png)
 
 | Nombre    | Venusaur  |
 | --------- | --------- |
@@ -155,12 +155,12 @@
 | Código    | ESC01-003 |
 | Debilidad | Fuego     |
 | HP        | 180       |
-| Evolución | Yes       |
+| Evolución | Si        |
 | Enekoro   | 5         |
 
 [Venusaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_characard.webp)
 
-### [Charmeleon](../cards/characards/ESC01-002_charmeleon.png)
+### [Charmeleon](../cards/characards/ES/ESC02-002_charmeleon.png)
 
 | Nombre    | Charmeleon |
 | --------- | ---------- |
@@ -168,12 +168,12 @@
 | Código    | ESC02-002  |
 | Debilidad | Agua       |
 | HP        | 150        |
-| Evolución | Yes        |
+| Evolución | Si         |
 | Enekoro   | 4          |
 
 [Charmeleon](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_characard.webp)
 
-### [Charizard](../cards/characards/ESC01-002_charizard.png)
+### [Charizard](../cards/characards/ES/ESC02-003_charizard.png)
 
 | Nombre    | Charizard |
 | --------- | --------- |
@@ -181,12 +181,12 @@
 | Código    | ESC02-003 |
 | Debilidad | Agua      |
 | HP        | 180       |
-| Evolución | Yes       |
+| Evolución | Si        |
 | Enekoro   | 5         |
 
 [Charizard](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_characard.webp)
 
-### [Wartortle](../cards/characards/ESC01-002_wartortle.png)
+### [Wartortle](../cards/characards/ES/ESC03-002_wartortle.png)
 
 | Nombre    | Wartortle |
 | --------- | --------- |
@@ -194,12 +194,12 @@
 | Código    | ESC03-002 |
 | Debilidad | Eléctrico |
 | HP        | 150       |
-| Evolución | Yes       |
+| Evolución | Si        |
 | Enekoro   | 4         |
 
 [Wartortle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_characard.webp)
 
-### [Blastoise](../cards/characards/ESC01-002_blastoise.png)
+### [Blastoise](../cards/characards/ES/ESC03-003_blastoise.png)
 
 | Nombre    | Blastoise |
 | --------- | --------- |
@@ -207,7 +207,7 @@
 | Código    | ESC03-003 |
 | Debilidad | Eléctrico |
 | HP        | 180       |
-| Evolución | Yes       |
+| Evolución | Si        |
 | Enekoro   | 5         |
 
 [Blastoise](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_characard.webp)

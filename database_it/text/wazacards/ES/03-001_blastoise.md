@@ -1,29 +1,29 @@
-## Blastoise Evolution Set
+## Set Evoluzione Blastoise
 
 ### Carte Squirtle
 
-#### Rain Splash
+#### Spruzzapioggia
 
-| Nome           | Rain Splash |
-| -------------- | ----------- |
-| Giapponese     | みずかけ    |
-| Tipo           | Acqua       |
-| Codice         | ESW03-001   |
-| Pokémon        | Squirtle    |
-| Energia        | {W}         |
-| Danni          | 10          |
-| Effetto        |             |
-| In Piedi       | +10 danni.  |
-| A testa in giù |             |
-| Supino         |             |
-| Prono          | +10 danni.  |
-| Sui fianchi    | +10 danni.  |
+| Nome           | Spruzzapioggia |
+| -------------- | -------------- |
+| Giapponese     | みずかけ       |
+| Tipo           | Acqua          |
+| Codice         | ESW03-001      |
+| Pokémon        | Squirtle       |
+| Energia        | {W}            |
+| Danni          | 10             |
+| Effetto        |                |
+| In Piedi       | +10 danni.     |
+| A testa in giù |                |
+| Supino         |                |
+| Prono          | +10 danni.     |
+| Sui fianchi    | +10 danni.     |
 
-[Rain Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
+[Spruzzapioggia](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
 
-#### Shell Tackle ?
+#### Attaccoguscio
 
-| Nome           | Shell Tackle ?                                                                      |
+| Nome           | Attaccoguscio                                                                       |
 | -------------- | ----------------------------------------------------------------------------------- |
 | Giapponese     | こうらタックル                                                                      |
 | Tipo           | Acqua                                                                               |
@@ -38,11 +38,11 @@
 | Prono          | Durante il prossimo turno dell'avversario, questo Pokémon subisce 10 danni in meno. |
 | Sui fianchi    |                                                                                     |
 
-[Shell Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
+[Attaccoguscio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
 
-#### Spinning Attack
+#### Attacco Rotante
 
-| Nome           | Spinning Attack  |
+| Nome           | Attacco Rotante  |
 | -------------- | ---------------- |
 | Giapponese     | かいてんアタック |
 | Tipo           | Acqua            |
@@ -57,51 +57,51 @@
 | Prono          | +20 danni.       |
 | Sui fianchi    | +20 danni.       |
 
-[Spinning Attack](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
+[Attacco Rotante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Carta Evoluzione!
 
-| Nome           | Evolution Chance!                                                                                                |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                   |
-| Tipo           | Evolution                                                                                                        |
-| Codice         | ESW03-004                                                                                                        |
-| Pokémon        | Squirtle→Wartortle                                                                                               |
-| Energia        |                                                                                                                  |
-| Danni          |                                                                                                                  |
-| Effetto        | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| In Piedi       | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| A testa in giù |                                                                                                                  |
-| Supino         |                                                                                                                  |
-| Prono          |                                                                                                                  |
-| Sui fianchi    |                                                                                                                  |
+| Nome           | Carta Evoluzione!                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | 進化チャンス!                                                                                                                 |
+| Tipo           | Evoluzione                                                                                                                    |
+| Codice         | ESW03-004                                                                                                                     |
+| Pokémon        | Squirtle→Wartortle                                                                                                            |
+| Energia        |                                                                                                                               |
+| Danni          |                                                                                                                               |
+| Effetto        | Lancia insieme il dado evoluzione e il PokéDice. Se il dado evoluzione mostra {E}, questo Pokémon si evolve e ottiene +30 HP! |
+| In Piedi       | Gioca un altro turno. (Anche se l'evoluzione fallisce.)                                                                       |
+| A testa in giù |                                                                                                                               |
+| Supino         |                                                                                                                               |
+| Prono          |                                                                                                                               |
+| Sui fianchi    |                                                                                                                               |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
+[Carta Evoluzione!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
-### Wartortle Cards
+### Carte Wartortle
 
-#### Wave Splash
+#### Schizzi d'onda
 
-| Nome           | Wave Splash  |
-| -------------- | ------------ |
-| Giapponese     | スプラッシュ |
-| Tipo           | Acqua        |
-| Codice         | ESW03-005    |
-| Pokémon        | Wartortle    |
-| Energia        | {W}{W}{W}    |
-| Danni          | 20           |
-| Effetto        |              |
-| In Piedi       | +30 danni.   |
-| A testa in giù |              |
-| Supino         |              |
-| Prono          |              |
-| Sui fianchi    | +30 danni.   |
+| Nome           | Schizzi d'onda |
+| -------------- | -------------- |
+| Giapponese     | スプラッシュ   |
+| Tipo           | Acqua          |
+| Codice         | ESW03-005      |
+| Pokémon        | Wartortle      |
+| Energia        | {W}{W}{W}      |
+| Danni          | 20             |
+| Effetto        |                |
+| In Piedi       | +30 danni.     |
+| A testa in giù |                |
+| Supino         |                |
+| Prono          |                |
+| Sui fianchi    | +30 danni.     |
 
-[Wave Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
+[Schizzi d'onda](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
 
-#### Shell Press
+#### Schiacciaguscio
 
-| Nome           | Shell Press                                                                         |
+| Nome           | Schiacciaguscio                                                                     |
 | -------------- | ----------------------------------------------------------------------------------- |
 | Giapponese     | こうらプレス                                                                        |
 | Tipo           | Acqua                                                                               |
@@ -116,11 +116,11 @@
 | Prono          | Durante il prossimo turno dell'avversario, questo Pokémon subisce 30 danni in meno. |
 | Sui fianchi    |                                                                                     |
 
-[Shell Press](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
+[Schiacciaguscio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
 
-#### Aqua Tail
+#### Idrondata
 
-| Nome           | Aqua Tail       |
+| Nome           | Idrondata       |
 | -------------- | --------------- |
 | Giapponese     | アクアテール    |
 | Tipo           | Acqua           |
@@ -135,32 +135,32 @@
 | Prono          | +30 danni.      |
 | Sui fianchi    |                 |
 
-[Aqua Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
+[Idrondata ](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Carta Evoluzione!
 
-| Nome           | Evolution Chance!                                                                                                |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                   |
-| Tipo           | Evolution                                                                                                        |
-| Codice         | ESW03-004                                                                                                        |
-| Pokémon        | Wartortle→Blastoise                                                                                              |
-| Energia        |                                                                                                                  |
-| Danni          |                                                                                                                  |
-| Effetto        | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| In Piedi       | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| A testa in giù |                                                                                                                  |
-| Supino         |                                                                                                                  |
-| Prono          |                                                                                                                  |
-| Sui fianchi    |                                                                                                                  |
+| Nome           | Carta Evoluzione!                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | 進化チャンス!                                                                                                                 |
+| Tipo           | Evoluzione                                                                                                                    |
+| Codice         | ESW03-004                                                                                                                     |
+| Pokémon        | Wartortle→Blastoise                                                                                                           |
+| Energia        |                                                                                                                               |
+| Danni          |                                                                                                                               |
+| Effetto        | Lancia insieme il dado evoluzione e il PokéDice. Se il dado evoluzione mostra {E}, questo Pokémon si evolve e ottiene +30 HP! |
+| In Piedi       | Gioca un altro turno. (Anche se l'evoluzione fallisce.)                                                                       |
+| A testa in giù |                                                                                                                               |
+| Supino         |                                                                                                                               |
+| Prono          |                                                                                                                               |
+| Sui fianchi    |                                                                                                                               |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
+[Carta Evoluzione!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 
-### Blastoise Cards
+### Carte Blastoise
 
-#### Shell Strike ?
+#### Colpoguscio ?
 
-| Nome           | Shell Strike ?                                                                      |
+| Nome           | Colpoguscio ?                                                                       |
 | -------------- | ----------------------------------------------------------------------------------- |
 | Giapponese     | こうらストライク                                                                    |
 | Tipo           | Acqua                                                                               |
@@ -175,11 +175,11 @@
 | Prono          |                                                                                     |
 | Sui fianchi    | Durante il prossimo turno dell'avversario, questo Pokémon subisce 30 danni in meno. |
 
-[Shell Strike](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
+[Colpoguscio ](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
 
-#### Double Launcher
+#### Doppio Lanciamissili
 
-| Nome           | Double Launcher                                        |
+| Nome           | Doppio Lanciamissili                                   |
 | -------------- | ------------------------------------------------------ |
 | Giapponese     | ダブルランチャー                                       |
 | Tipo           | Acqua                                                  |
@@ -188,55 +188,55 @@
 | Energia        | {W}{W}{W}{W}{W}                                        |
 | Danni          |                                                        |
 | Effetto        | Lancia il PokéDice 2 volte in totale per questa mossa. |
-| In Piedi       | +50 danni per ogni PokéDice riuscito con questa mossa  |
+| In Piedi       | +50 danni per ogni PokéDice riuscito con questa mossa. |
 | A testa in giù |                                                        |
-| Supino         | +50 danni per ogni PokéDice riuscito con questa mossa  |
-| Prono          | +50 danni per ogni PokéDice riuscito con questa mossa  |
+| Supino         | +50 danni per ogni PokéDice riuscito con questa mossa. |
+| Prono          | +50 danni per ogni PokéDice riuscito con questa mossa. |
 | Sui fianchi    |                                                        |
 
-[Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
+[Doppio Lanciamissili](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 
-#### Hydroanger ?
+#### Idrofuria
 
-| Nome           | Hydroanger ?                                                                  |
-| -------------- | ----------------------------------------------------------------------------- |
-| Giapponese     | ハイドロアンガー                                                              |
-| Tipo           | Acqua                                                                         |
-| Codice         | ESW03-011                                                                     |
-| Pokémon        | Blastoise                                                                     |
-| Energia        | {W}{W}{W}{W}{W}{W}                                                            |
-| Danni          | 40                                                                            |
-| Effetto        |                                                                               |
-| In Piedi       | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| A testa in giù |                                                                               |
-| Supino         | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| Prono          | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| Sui fianchi    |                                                                               |
+| Nome           | Idrofuria                                    |
+| -------------- | -------------------------------------------- |
+| Giapponese     | ハイドロアンガー                             |
+| Tipo           | Acqua                                        |
+| Codice         | ESW03-011                                    |
+| Pokémon        | Blastoise                                    |
+| Energia        | {W}{W}{W}{W}{W}{W}                           |
+| Danni          | 40                                           |
+| Effetto        |                                              |
+| In Piedi       | Se questo Pokémon ha 50 HP o meno: +80 danni |
+| A testa in giù |                                              |
+| Supino         | Se questo Pokémon ha 50 HP o meno: +80 danni |
+| Prono          | Se questo Pokémon ha 50 HP o meno: +80 danni |
+| Sui fianchi    |                                              |
 
-[Hydroanger](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
+[Idrofuria](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
 
-#### Torrent Shelter ?
+#### Barricatacqua ?
 
-| Nome           | Torrent Shelter ?                                                                                              |
-| -------------- | -------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | げきりゅうシェルター                                                                                           |
-| Tipo           | Acqua                                                                                                          |
-| Codice         | ESW03-012                                                                                                      |
-| Pokémon        | Blastoise                                                                                                      |
-| Energia        | {C}{C}{C}{C}{C}{C}{C}                                                                                          |
-| Danni          | 40                                                                                                             |
-| Effetto        |                                                                                                                |
-| In Piedi       | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| A testa in giù |                                                                                                                |
-| Supino         | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| Prono          | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| Sui fianchi    |                                                                                                                |
+| Nome           | Barricatacqua ?                                                                                                                  |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | げきりゅうシェルター                                                                                                             |
+| Tipo           | Acqua                                                                                                                            |
+| Codice         | ESW03-012                                                                                                                        |
+| Pokémon        | Blastoise                                                                                                                        |
+| Energia        | {C}{C}{C}{C}{C}{C}{C}                                                                                                            |
+| Danni          | 40                                                                                                                               |
+| Effetto        |                                                                                                                                  |
+| In Piedi       | Durante il prossimo turno dell'avversario, questo Pokémon subisce 10 danni in meno per ogni energia {W} uscita per questa mossa. |
+| A testa in giù |                                                                                                                                  |
+| Supino         | Durante il prossimo turno dell'avversario, questo Pokémon subisce 10 danni in meno per ogni energia {W} uscita per questa mossa. |
+| Prono          | Durante il prossimo turno dell'avversario, questo Pokémon subisce 10 danni in meno per ogni energia {W} uscita per questa mossa. |
+| Sui fianchi    |                                                                                                                                  |
 
-[Torrent Shelter](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
+[Barricatacqua](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
 
-#### Focus Blast
+#### Focalcolpo
 
-| Nome           | Focus Blast            |
+| Nome           | Focalcolpo             |
 | -------------- | ---------------------- |
 | Giapponese     | きあいだま             |
 | Tipo           | Lotta                  |
@@ -251,4 +251,4 @@
 | Prono          | Questa mossa fallisce. |
 | Sui fianchi    | Questa mossa fallisce. |
 
-[Focus Blast](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard05.webp)
+[Focalcolpo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard05.webp)

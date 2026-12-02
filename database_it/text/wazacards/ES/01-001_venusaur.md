@@ -1,10 +1,10 @@
-## Venusaur Evolution Set
+## Venusaur Set Evoluzione
 
 ### Carte Bulbasaur
 
-#### Hook
+#### Gancio
 
-| Nome           | Hook       |
+| Nome           | Gancio     |
 | -------------- | ---------- |
 | Giapponese     | ひっかける |
 | Tipo           |            |
@@ -19,7 +19,7 @@
 | Prono          |            |
 | Sui fianchi    | +10 danni. |
 
-[Hook](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
+[Gancio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
 
 #### Mini Drain
 
@@ -40,9 +40,9 @@
 
 [Mini Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard02.webp)
 
-#### Seed Bomb
+#### Semebomba
 
-| Nome           | Seed Bomb    |
+| Nome           | Semebomba    |
 | -------------- | ------------ |
 | Giapponese     | タネばくだん |
 | Tipo           | Erba         |
@@ -57,51 +57,51 @@
 | Prono          |              |
 | Sui fianchi    | +30 danni.   |
 
-[Seed Bomb](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
+[Semebomba](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Carta Evoluzione!
 
-| Nome           | Evolution Chance!                                                                                                |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                   |
-| Tipo           | Evolution                                                                                                        |
-| Codice         | ESW01-004                                                                                                        |
-| Pokémon        | Bulbasaur→Ivysaur                                                                                                |
-| Energia        |                                                                                                                  |
-| Danni          |                                                                                                                  |
-| Effetto        | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| In Piedi       | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| A testa in giù |                                                                                                                  |
-| Supino         |                                                                                                                  |
-| Prono          |                                                                                                                  |
-| Sui fianchi    |                                                                                                                  |
+| Nome           | Carta Evoluzione!                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | 進化チャンス!                                                                                                                 |
+| Tipo           | Evoluzione                                                                                                                    |
+| Codice         | ESW01-004                                                                                                                     |
+| Pokémon        | Bulbasaur→Ivysaur                                                                                                             |
+| Energia        |                                                                                                                               |
+| Danni          |                                                                                                                               |
+| Effetto        | Lancia insieme il dado evoluzione e il PokéDice. Se il dado evoluzione mostra {E}, questo Pokémon si evolve e ottiene +30 HP! |
+| In Piedi       | Gioca un altro turno. (Anche se l'evoluzione fallisce.)                                                                       |
+| A testa in giù |                                                                                                                               |
+| Supino         |                                                                                                                               |
+| Prono          |                                                                                                                               |
+| Sui fianchi    |                                                                                                                               |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
+[Carta Evoluzione!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
-### Ivysaur Cards
+### Carte Ivysaur
 
-#### Leaf Tackle ?
+#### Defogliazione ?
 
-| Nome           | Leaf Tackle ?  |
-| -------------- | -------------- |
-| Giapponese     | リーフタックル |
-| Tipo           | Erba           |
-| Codice         | ESW01-005      |
-| Pokémon        | Ivysaur        |
-| Energia        | {G}{G}{G}      |
-| Danni          | 20             |
-| Effetto        |                |
-| In Piedi       | +20 danni.     |
-| A testa in giù |                |
-| Supino         | +20 danni.     |
-| Prono          |                |
-| Sui fianchi    | +20 danni.     |
+| Nome           | Defogliazione ? |
+| -------------- | --------------- |
+| Giapponese     | リーフタックル  |
+| Tipo           | Erba            |
+| Codice         | ESW01-005       |
+| Pokémon        | Ivysaur         |
+| Energia        | {G}{G}{G}       |
+| Danni          | 20              |
+| Effetto        |                 |
+| In Piedi       | +20 danni.      |
+| A testa in giù |                 |
+| Supino         | +20 danni.      |
+| Prono          |                 |
+| Sui fianchi    | +20 danni.      |
 
-[Leaf Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
+[Defogliazione](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
 
-#### Sleep Powder
+#### Sonnifero
 
-| Nome           | Sleep Powder                                                                                |
+| Nome           | Sonnifero                                                                                   |
 | -------------- | ------------------------------------------------------------------------------------------- |
 | Giapponese     | ねむりごな                                                                                  |
 | Tipo           | Erba                                                                                        |
@@ -116,11 +116,11 @@
 | Prono          |                                                                                             |
 | Sui fianchi    | Nel prossimo turno dell'avversario, se il PokéDice mostra {do}{s1}{s2}, l'attacco fallisce. |
 
-[Sleep Powder](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
+[Sonnifero](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
 
-#### Mega Drain
+#### Megassorbimento
 
-| Nome           | Mega Drain                     |
+| Nome           | Megassorbimento                |
 | -------------- | ------------------------------ |
 | Giapponese     | メガドレイン                   |
 | Tipo           | Erba                           |
@@ -135,32 +135,32 @@
 | Prono          |                                |
 | Sui fianchi    |                                |
 
-[Mega Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
+[Megassorbimento](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Carta Evoluzione!
 
-| Nome           | Evolution Chance!                                                                                                |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                   |
-| Tipo           | Evolution                                                                                                        |
-| Codice         | ESW01-008                                                                                                        |
-| Pokémon        | Ivysaur→Venusaur                                                                                                 |
-| Energia        |                                                                                                                  |
-| Danni          |                                                                                                                  |
-| Effetto        | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| In Piedi       | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| A testa in giù |                                                                                                                  |
-| Supino         |                                                                                                                  |
-| Prono          |                                                                                                                  |
-| Sui fianchi    |                                                                                                                  |
+| Nome           | Carta Evoluzione!                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | 進化チャンス!                                                                                                                 |
+| Tipo           | Evoluzione                                                                                                                    |
+| Codice         | ESW01-008                                                                                                                     |
+| Pokémon        | Ivysaur→Venusaur                                                                                                              |
+| Energia        |                                                                                                                               |
+| Danni          |                                                                                                                               |
+| Effetto        | Lancia insieme il dado evoluzione e il PokéDice. Se il dado evoluzione mostra {E}, questo Pokémon si evolve e ottiene +30 HP! |
+| In Piedi       | Gioca un altro turno. (Anche se l'evoluzione fallisce.)                                                                       |
+| A testa in giù |                                                                                                                               |
+| Supino         |                                                                                                                               |
+| Prono          |                                                                                                                               |
+| Sui fianchi    |                                                                                                                               |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
+[Carta Evoluzione!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 
-### Venusaur Cards
+### Carte Venusaur
 
-#### Vitality Drain
+#### AspiraVita
 
-| Nome           | Vitality Drain                                                     |
+| Nome           | AspiraVita                                                         |
 | -------------- | ------------------------------------------------------------------ |
 | Giapponese     | パワードレイン                                                     |
 | Tipo           | Erba                                                               |
@@ -175,34 +175,34 @@
 | Prono          |                                                                    |
 | Sui fianchi    | Nel prossimo turno dell'avversario, lancia 2 dadi energia in meno. |
 
-[Vitality Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
+[AspiraVita](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
 
-#### Synthesis
+#### Sintesi
 
-| Nome           | Synthesis                              |
-| -------------- | -------------------------------------- |
-| Giapponese     | こうごうせい                           |
-| Tipo           | Erba                                   |
-| Codice         | ESW01-010                              |
-| Pokémon        | Venusaur                               |
-| Energia        | {G}{G}{G}{G}{G}                        |
-| Danni          |                                        |
-| Effetto        | Questo Pokémon recupera 20 HP.         |
-| In Piedi       | Heal 40 more damage from this Pokémon. |
-| A testa in giù |                                        |
-| Supino         |                                        |
-| Prono          | Heal 40 more damage from this Pokémon. |
-| Sui fianchi    |                                        |
+| Nome           | Sintesi                        |
+| -------------- | ------------------------------ |
+| Giapponese     | こうごうせい                   |
+| Tipo           | Erba                           |
+| Codice         | ESW01-010                      |
+| Pokémon        | Venusaur                       |
+| Energia        | {G}{G}{G}{G}{G}                |
+| Danni          |                                |
+| Effetto        | Questo Pokémon recupera 20 HP. |
+| In Piedi       | Recupera altri 40.             |
+| A testa in giù |                                |
+| Supino         |                                |
+| Prono          | Recupera altri 40.             |
+| Sui fianchi    |                                |
 
-[Synthesis](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
+[Sintesi](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
 
-#### Leaf Storm
+#### Verdebufera
 
-| Nome           | Leaf Storm         |
+| Nome           | Verdebufera        |
 | -------------- | ------------------ |
 | Giapponese     | リーフストーム     |
 | Tipo           | Erba               |
-| Codice         | ESW01-011          |
+| Codice         | EW01-011           |
 | Pokémon        | Venusaur           |
 | Energia        | {G}{G}{G}{G}{G}{G} |
 | Danni          | 50                 |
@@ -213,30 +213,30 @@
 | Prono          |                    |
 | Sui fianchi    |                    |
 
-[Leaf Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard03.webp)
+[Verdebufera](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard03.webp)
 
 #### Blossom Tornado ?
 
-| Nome           | Blossom Tornado ?                                              |
-| -------------- | -------------------------------------------------------------- |
-| Giapponese     | ブロッサムトルネード                                           |
-| Tipo           | Erba                                                           |
-| Codice         | ESW01-012                                                      |
-| Pokémon        | Venusaur                                                       |
-| Energia        | {C}{C}{C}{C}{C}{C}{C}                                          |
-| Danni          | 40                                                             |
-| Effetto        |                                                                |
-| In Piedi       | Heal 10 damage from this Pokémon for each {G} energy produced. |
-| A testa in giù |                                                                |
-| Supino         | Heal 10 damage from this Pokémon for each {G} energy produced. |
-| Prono          |                                                                |
-| Sui fianchi    |                                                                |
+| Nome           | Blossom Tornado ?                                                        |
+| -------------- | ------------------------------------------------------------------------ |
+| Giapponese     | ブロッサムトルネード                                                     |
+| Tipo           | Erba                                                                     |
+| Codice         | ESW01-012                                                                |
+| Pokémon        | Venusaur                                                                 |
+| Energia        | {C}{C}{C}{C}{C}{C}{C}                                                    |
+| Danni          | 40                                                                       |
+| Effetto        |                                                                          |
+| In Piedi       | Questo Pokémon recupera 10 HP per ogni energia {G} uscita sui tuoi dadi. |
+| A testa in giù |                                                                          |
+| Supino         | Questo Pokémon recupera 10 HP per ogni energia {G} uscita sui tuoi dadi. |
+| Prono          |                                                                          |
+| Sui fianchi    |                                                                          |
 
 [Blossom Tornado](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard04.webp)
 
-#### Poison Whip ?
+#### Velenofrusta ?
 
-| Nome           | Poison Whip ?                                                                      |
+| Nome           | Velenofrusta ?                                                                     |
 | -------------- | ---------------------------------------------------------------------------------- |
 | Giapponese     | ポイズンウィップ                                                                   |
 | Tipo           | Buio                                                                               |
@@ -251,4 +251,4 @@
 | Prono          |                                                                                    |
 | Sui fianchi    | Scegli 1 mossa dell'avversario. Non può usare quella mossa nel suo prossimo turno. |
 
-[Poison Whip](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)
+[Velenofrusta ](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)

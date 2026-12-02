@@ -1,10 +1,10 @@
-## Charizard Evolution Set
+## Set Evoluzione Charizard
 
 ### Carte Charmender
 
-#### Burn
+#### Brucia
 
-| Nome           | Burn       |
+| Nome           | Brucia     |
 | -------------- | ---------- |
 | Giapponese     | もやす     |
 | Tipo           | Fuoco      |
@@ -19,11 +19,11 @@
 | Prono          |            |
 | Sui fianchi    |            |
 
-[Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard01.webp)
+[Brucia](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard01.webp)
 
-#### Fire Claws
+#### Fuocartigli
 
-| Nome           | Fire Claws   |
+| Nome           | Fuocartigli  |
 | -------------- | ------------ |
 | Giapponese     | ほのおのツメ |
 | Tipo           | Fuoco        |
@@ -38,11 +38,11 @@
 | Prono          | +20 danni.   |
 | Sui fianchi    |              |
 
-[Fire Claws](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
+[Fuocartigli](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
 
-#### Heat Tackle
+#### Calorazione
 
-| Nome           | Heat Tackle                            |
+| Nome           | Calorazione                            |
 | -------------- | -------------------------------------- |
 | Giapponese     | ヒートタックル                         |
 | Tipo           | Fuoco                                  |
@@ -57,70 +57,70 @@
 | Prono          | Anche questo Pokémon subisce 20 danni. |
 | Sui fianchi    |                                        |
 
-[Heat Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
+[Calorazione](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Carta Evoluzione!
 
-| Nome           | Evolution Chance!                                                                                                |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                   |
-| Tipo           | Evolution                                                                                                        |
-| Codice         | ESW02-004                                                                                                        |
-| Pokémon        | Charmander→Charmeleon                                                                                            |
-| Energia        |                                                                                                                  |
-| Danni          |                                                                                                                  |
-| Effetto        | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| In Piedi       | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| A testa in giù |                                                                                                                  |
-| Supino         |                                                                                                                  |
-| Prono          |                                                                                                                  |
-| Sui fianchi    |                                                                                                                  |
+| Nome           | Carta Evoluzione!                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | 進化チャンス!                                                                                                                 |
+| Tipo           | Evoluzione                                                                                                                    |
+| Codice         | ESW02-004                                                                                                                     |
+| Pokémon        | Charmander→Charmeleon                                                                                                         |
+| Energia        |                                                                                                                               |
+| Danni          |                                                                                                                               |
+| Effetto        | Lancia insieme il dado evoluzione e il PokéDice. Se il dado evoluzione mostra {E}, questo Pokémon si evolve e ottiene +30 HP! |
+| In Piedi       | Gioca un altro turno. (Anche se l'evoluzione fallisce.)                                                                       |
+| A testa in giù |                                                                                                                               |
+| Supino         |                                                                                                                               |
+| Prono          |                                                                                                                               |
+| Sui fianchi    |                                                                                                                               |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
+[Carta Evoluzione!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
 
-### Charmeleon Cards
+### Carte Charmeleon
 
-#### Steady Firebreathing
+#### Soffiofuoco Mirato
 
-| Nome           | Steady Firebreathing |
-| -------------- | -------------------- |
-| Giapponese     | ひをはく             |
-| Tipo           | Fuoco                |
-| Codice         | ESW02-005            |
-| Pokémon        | Charmeleon           |
-| Energia        | {R}{R}{R}            |
-| Danni          | 20                   |
-| Effetto        |                      |
-| In Piedi       | +40 danni.           |
-| A testa in giù |                      |
-| Supino         | +40 danni.           |
-| Prono          |                      |
-| Sui fianchi    |                      |
+| Nome           | Soffiofuoco Mirato |
+| -------------- | ------------------ |
+| Giapponese     | ひをはく           |
+| Tipo           | Fuoco              |
+| Codice         | ESW02-005          |
+| Pokémon        | Charmeleon         |
+| Energia        | {R}{R}{R}          |
+| Danni          | 20                 |
+| Effetto        |                    |
+| In Piedi       | +40 danni.         |
+| A testa in giù |                    |
+| Supino         | +40 danni.         |
+| Prono          |                    |
+| Sui fianchi    |                    |
 
-[Steady Firebreathing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
+[Soffiofuoco Mirato](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
 
-#### Cinder Cloud ?
+#### Nubecenere?
 
-| Nome           | Cinder Cloud ?                                                                   |
-| -------------- | -------------------------------------------------------------------------------- |
-| Giapponese     | あついえんまく                                                                   |
-| Tipo           | Fuoco                                                                            |
-| Codice         | ESW02-006                                                                        |
-| Pokémon        | Charmeleon                                                                       |
-| Energia        | {R}{R}{R}{R}                                                                     |
-| Danni          | 30                                                                               |
-| Effetto        |                                                                                  |
-| In Piedi       | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
-| A testa in giù |                                                                                  |
-| Supino         |                                                                                  |
-| Prono          |                                                                                  |
-| Sui fianchi    | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
+| Nome           | Nubecenere?                                                                                                |
+| -------------- | ---------------------------------------------------------------------------------------------------------- |
+| Giapponese     | あついえんまく                                                                                             |
+| Tipo           | Fuoco                                                                                                      |
+| Codice         | ESW02-006                                                                                                  |
+| Pokémon        | Charmeleon                                                                                                 |
+| Energia        | {R}{R}{R}{R}                                                                                               |
+| Danni          | 30                                                                                                         |
+| Effetto        |                                                                                                            |
+| In Piedi       | Nel prossimo turno dell'avversario, se il PokéDice della sua mossa mostra {hs}{do}, quella mossa fallisce. |
+| A testa in giù |                                                                                                            |
+| Supino         |                                                                                                            |
+| Prono          |                                                                                                            |
+| Sui fianchi    | Nel prossimo turno dell'avversario, se il PokéDice della sua mossa mostra {hs}{do}, quella mossa fallisce. |
 
-[Cinder Cloud](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
+[Nubecenere](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
-#### Flare Tail
+#### Coda-fiammata
 
-| Nome           | Flare Tail             |
+| Nome           | Coda-fiammata          |
 | -------------- | ---------------------- |
 | Giapponese     | フレアテール           |
 | Tipo           | Fuoco                  |
@@ -135,32 +135,32 @@
 | Prono          | Questa mossa fallisce. |
 | Sui fianchi    |                        |
 
-[Flare Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard03.webp)
+[Coda-fiammata](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Carta Evoluzione!
 
-| Nome           | Evolution Chance!                                                                                                |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                   |
-| Tipo           | Evolution                                                                                                        |
-| Codice         | ESW02-008                                                                                                        |
-| Pokémon        | Charmeleon→Charizard                                                                                             |
-| Energia        |                                                                                                                  |
-| Danni          |                                                                                                                  |
-| Effetto        | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| In Piedi       | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| A testa in giù |                                                                                                                  |
-| Supino         |                                                                                                                  |
-| Prono          |                                                                                                                  |
-| Sui fianchi    |                                                                                                                  |
+| Nome           | Carta Evoluzione!                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | 進化チャンス!                                                                                                                 |
+| Tipo           | Evoluzione                                                                                                                    |
+| Codice         | ESW02-008                                                                                                                     |
+| Pokémon        | Charmeleon→Charizard                                                                                                          |
+| Energia        |                                                                                                                               |
+| Danni          |                                                                                                                               |
+| Effetto        | Lancia insieme il dado evoluzione e il PokéDice. Se il dado evoluzione mostra {E}, questo Pokémon si evolve e ottiene +30 HP! |
+| In Piedi       | Gioca un altro turno. (Anche se l'evoluzione fallisce.)                                                                       |
+| A testa in giù |                                                                                                                               |
+| Supino         |                                                                                                                               |
+| Prono          |                                                                                                                               |
+| Sui fianchi    |                                                                                                                               |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
+[Carta Evoluzione!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
 
-### Charizard Cards
+### Carte Charizard
 
-#### Flame Acceleration
+#### Nitroaccelerazione
 
-| Nome           | Flame Acceleration                                    |
+| Nome           | Nitroaccelerazione                                    |
 | -------------- | ----------------------------------------------------- |
 | Giapponese     | フレイムアクセル                                      |
 | Tipo           | Fuoco                                                 |
@@ -175,7 +175,7 @@
 | Prono          | Nel tuo prossimo turno, lancia 2 dadi energia in più. |
 | Sui fianchi    |                                                       |
 
-[Flame Acceleration](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard01.webp)
+[Nitroaccelerazione](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard01.webp)
 
 #### Ali di Fuoco
 
@@ -194,7 +194,7 @@
 | Prono          |                                        |
 | Sui fianchi    | +40 danni.                             |
 
-[Fire Wing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
+[Alafiamma](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
 
 #### Tempesta di Fiamme
 
@@ -213,26 +213,26 @@
 | Prono          |                                                               |
 | Sui fianchi    | Questa mossa infligge 10 danni per ogni Energia {R} ottenuta. |
 
-[Flare Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
+[Fuocobufera](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 
-#### Blast Burn
+#### Incendio
 
-| Nome           | Blast Burn                        |
-| -------------- | --------------------------------- |
-| Giapponese     | ブラストバーン                    |
-| Tipo           | Fuoco                             |
-| Codice         | ESW02-012                         |
-| Pokémon        | Charizard                         |
-| Energia        | {R}{R}{R}{R}{R}{R}{R}{R}          |
-| Danni          | 100                               |
-| Effetto        |                                   |
-| In Piedi       | This attack does 100 more damage. |
-| A testa in giù |                                   |
-| Supino         | This attack does 100 more damage. |
-| Prono          |                                   |
-| Sui fianchi    |                                   |
+| Nome           | Incendio                 |
+| -------------- | ------------------------ |
+| Giapponese     | ブラストバーン           |
+| Tipo           | Fuoco                    |
+| Codice         | ESW02-012                |
+| Pokémon        | Charizard                |
+| Energia        | {R}{R}{R}{R}{R}{R}{R}{R} |
+| Danni          | 100                      |
+| Effetto        |                          |
+| In Piedi       | +100 danni.              |
+| A testa in giù |                          |
+| Supino         | +100 danni.              |
+| Prono          |                          |
+| Sui fianchi    |                          |
 
-[Blast Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
+[Incendio](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
 
 #### Tuonopugno
 
@@ -251,4 +251,4 @@
 | Prono          |                    |
 | Sui fianchi    | +30 danni.         |
 
-[Thunder Punch](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)
+[Tuonopugno](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)

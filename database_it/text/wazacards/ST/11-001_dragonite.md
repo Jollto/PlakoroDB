@@ -108,11 +108,11 @@
 | Energia        | {L}{L}{C}{C}                                           |
 | Danni          | 20                                                     |
 | Effetto        | Lancia il PokéDice 3 volte in totale per questa mossa. |
-| In Piedi       | +20 danni per ogni PokéDice riuscito con questa mossa  |
+| In Piedi       | +20 danni per ogni PokéDice riuscito con questa mossa. |
 | A testa in giù |                                                        |
 | Supino         |                                                        |
 | Prono          |                                                        |
-| Sui fianchi    | +20 danni per ogni PokéDice riuscito con questa mossa  |
+| Sui fianchi    | +20 danni per ogni PokéDice riuscito con questa mossa. |
 
 [Coda uragano](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 

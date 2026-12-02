@@ -99,20 +99,20 @@
 
 #### Cauda Furacão ?
 
-| Nome            | Cauda Furacão ?                                                                                          |
-| --------------- | -------------------------------------------------------------------------------------------------------- |
-| Japonês         | ハリケーンテール                                                                                         |
-| Tipo            | Elétrico                                                                                                 |
-| Código          | STW11-006                                                                                                |
-| Pokémon         | Dragonite                                                                                                |
-| Energia         | {L}{L}{C}{C}                                                                                             |
-| Dano            | 20                                                                                                       |
-| Efeito          | Role o seu Charakoro 3 vezes.                                                                            |
-| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
-| De ponta-cabeça |                                                                                                          |
-| De costas       |                                                                                                          |
-| De bruços       |                                                                                                          |
-| De lado         | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
+| Nome            | Cauda Furacão ?                                                         |
+| --------------- | ----------------------------------------------------------------------- |
+| Japonês         | ハリケーンテール                                                        |
+| Tipo            | Elétrico                                                                |
+| Código          | STW11-006                                                               |
+| Pokémon         | Dragonite                                                               |
+| Energia         | {L}{L}{C}{C}                                                            |
+| Dano            | 20                                                                      |
+| Efeito          | Role o seu Charakoro 3 vezes.                                           |
+| Em pé           | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| De ponta-cabeça |                                                                         |
+| De costas       |                                                                         |
+| De bruços       |                                                                         |
+| De lado         | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
 
 [Cauda Furacão](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 

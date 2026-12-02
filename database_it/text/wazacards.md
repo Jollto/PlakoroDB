@@ -63,19 +63,19 @@
 
 [Carte Dragonite](wazacards/ST/11-001_dragonite.md)
 
-## Evolution Set
+## Set Evoluzione
 
 ### Venusaur
 
-[Venusaur Evolution Set](wazacards/ES/01-001_venusaur.md)
+[Set Evoluzione Venusaur](wazacards/ES/01-001_venusaur.md)
 
 ### Charizard
 
-[Charizard Evolution Set](wazacards/ES/02-001_charizard.md)
+[Set Evoluzione Charizard](wazacards/ES/02-001_charizard.md)
 
 ### Blastoise
 
-[Blastoise Evolution Set](wazacards/ES/03-001_blastoise.md)
+[Set Evoluzione Blastoise](wazacards/ES/03-001_blastoise.md)
 
 ## Box Esplorazione 1
 

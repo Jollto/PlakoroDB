@@ -6,7 +6,7 @@
 
 | Nome           | Gancio     |
 | -------------- | ---------- |
-| Giapponese     | ひっかける |
+| Giapponese     | ひっかける      |
 | Tipo           |            |
 | Codice         | ESW01-001  |
 | Pokémon        | Bulbasaur  |
@@ -25,7 +25,7 @@
 
 | Nome           | Mini Drain                     |
 | -------------- | ------------------------------ |
-| Giapponese     | プチドレイン                   |
+| Giapponese     | プチドレイン                       |
 | Tipo           | Erba                           |
 | Codice         | ESW01-002                      |
 | Pokémon        | Bulbasaur                      |
@@ -42,20 +42,20 @@
 
 #### Semebomba
 
-| Nome           | Semebomba    |
-| -------------- | ------------ |
-| Giapponese     | タネばくだん |
-| Tipo           | Erba         |
-| Codice         | ESW01-003    |
-| Pokémon        | Bulbasaur    |
-| Energia        | {G}{G}{G}    |
-| Danni          | 20           |
-| Effetto        |              |
-| In Piedi       | +30 danni.   |
-| A testa in giù |              |
-| Supino         |              |
-| Prono          |              |
-| Sui fianchi    | +30 danni.   |
+| Nome           | Semebomba  |
+| -------------- | ---------- |
+| Giapponese     | タネばくだん   |
+| Tipo           | Erba       |
+| Codice         | ESW01-003  |
+| Pokémon        | Bulbasaur  |
+| Energia        | {G}{G}{G}  |
+| Danni          | 20         |
+| Effetto        |            |
+| In Piedi       | +30 danni. |
+| A testa in giù |            |
+| Supino         |            |
+| Prono          |            |
+| Sui fianchi    | +30 danni. |
 
 [Semebomba](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
 
@@ -63,7 +63,7 @@
 
 | Nome           | Carta Evoluzione!                                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス!                                                                                                                 |
+| Giapponese     | 進化チャンス!                                                                                                                       |
 | Tipo           | Evoluzione                                                                                                                    |
 | Codice         | ESW01-004                                                                                                                     |
 | Pokémon        | Bulbasaur→Ivysaur                                                                                                             |
@@ -84,7 +84,7 @@
 
 | Nome           | Defogliazione ? |
 | -------------- | --------------- |
-| Giapponese     | リーフタックル  |
+| Giapponese     | リーフタックル         |
 | Tipo           | Erba            |
 | Codice         | ESW01-005       |
 | Pokémon        | Ivysaur         |
@@ -103,7 +103,7 @@
 
 | Nome           | Sonnifero                                                                                   |
 | -------------- | ------------------------------------------------------------------------------------------- |
-| Giapponese     | ねむりごな                                                                                  |
+| Giapponese     | ねむりごな                                                                                      |
 | Tipo           | Erba                                                                                        |
 | Codice         | ESW01-006                                                                                   |
 | Pokémon        | Ivysaur                                                                                     |
@@ -122,7 +122,7 @@
 
 | Nome           | Megassorbimento                |
 | -------------- | ------------------------------ |
-| Giapponese     | メガドレイン                   |
+| Giapponese     | メガドレイン                       |
 | Tipo           | Erba                           |
 | Codice         | ESW01-007                      |
 | Pokémon        | Ivysaur                        |
@@ -141,7 +141,7 @@
 
 | Nome           | Carta Evoluzione!                                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス!                                                                                                                 |
+| Giapponese     | 進化チャンス!                                                                                                                       |
 | Tipo           | Evoluzione                                                                                                                    |
 | Codice         | ESW01-008                                                                                                                     |
 | Pokémon        | Ivysaur→Venusaur                                                                                                              |
@@ -158,11 +158,11 @@
 
 ### Carte Venusaur
 
-#### AspiraVita
+#### Rodiforza
 
-| Nome           | AspiraVita                                                         |
+| Nome           | Rodiforza                                                          |
 | -------------- | ------------------------------------------------------------------ |
-| Giapponese     | パワードレイン                                                     |
+| Giapponese     | パワードレイン                                                          |
 | Tipo           | Erba                                                               |
 | Codice         | ESW01-009                                                          |
 | Pokémon        | Venusaur                                                           |
@@ -175,13 +175,13 @@
 | Prono          |                                                                    |
 | Sui fianchi    | Nel prossimo turno dell'avversario, lancia 2 dadi energia in meno. |
 
-[AspiraVita](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
+[Rodiforza](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
 
 #### Sintesi
 
 | Nome           | Sintesi                        |
 | -------------- | ------------------------------ |
-| Giapponese     | こうごうせい                   |
+| Giapponese     | こうごうせい                        |
 | Tipo           | Erba                           |
 | Codice         | ESW01-010                      |
 | Pokémon        | Venusaur                       |
@@ -200,7 +200,7 @@
 
 | Nome           | Verdebufera        |
 | -------------- | ------------------ |
-| Giapponese     | リーフストーム     |
+| Giapponese     | リーフストーム            |
 | Tipo           | Erba               |
 | Codice         | EW01-011           |
 | Pokémon        | Venusaur           |
@@ -219,7 +219,7 @@
 
 | Nome           | Blossom Tornado ?                                                        |
 | -------------- | ------------------------------------------------------------------------ |
-| Giapponese     | ブロッサムトルネード                                                     |
+| Giapponese     | ブロッサムトルネード                                                             |
 | Tipo           | Erba                                                                     |
 | Codice         | ESW01-012                                                                |
 | Pokémon        | Venusaur                                                                 |
@@ -238,7 +238,7 @@
 
 | Nome           | Velenofrusta ?                                                                     |
 | -------------- | ---------------------------------------------------------------------------------- |
-| Giapponese     | ポイズンウィップ                                                                   |
+| Giapponese     | ポイズンウィップ                                                                        |
 | Tipo           | Buio                                                                               |
 | Codice         | ESW01-013                                                                          |
 | Pokémon        | Venusaur                                                                           |

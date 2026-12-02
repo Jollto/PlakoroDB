@@ -6,7 +6,7 @@
 
 | Nome           | Spruzzapioggia |
 | -------------- | -------------- |
-| Giapponese     | みずかけ          |
+| Giapponese     | みずかけ       |
 | Tipo           | Acqua          |
 | Codice         | ESW03-001      |
 | Pokémon        | Squirtle       |
@@ -25,7 +25,7 @@
 
 | Nome           | Attaccoguscio                                                                       |
 | -------------- | ----------------------------------------------------------------------------------- |
-| Giapponese     | こうらタックル                                                                             |
+| Giapponese     | こうらタックル                                                                      |
 | Tipo           | Acqua                                                                               |
 | Codice         | ESW03-002                                                                           |
 | Pokémon        | Squirtle                                                                            |
@@ -42,20 +42,20 @@
 
 #### Attacco Rotante
 
-| Nome           | Attacco Rotante |
-| -------------- | --------------- |
-| Giapponese     | かいてんアタック        |
-| Tipo           | Acqua           |
-| Codice         | ESW03-003       |
-| Pokémon        | Squirtle        |
-| Energia        | {W}{W}{W}       |
-| Danni          | 20              |
-| Effetto        |                 |
-| In Piedi       | +20 danni.      |
-| A testa in giù |                 |
-| Supino         |                 |
-| Prono          | +20 danni.      |
-| Sui fianchi    | +20 danni.      |
+| Nome           | Attacco Rotante  |
+| -------------- | ---------------- |
+| Giapponese     | かいてんアタック |
+| Tipo           | Acqua            |
+| Codice         | ESW03-003        |
+| Pokémon        | Squirtle         |
+| Energia        | {W}{W}{W}        |
+| Danni          | 20               |
+| Effetto        |                  |
+| In Piedi       | +20 danni.       |
+| A testa in giù |                  |
+| Supino         |                  |
+| Prono          | +20 danni.       |
+| Sui fianchi    | +20 danni.       |
 
 [Attacco Rotante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
 
@@ -63,7 +63,7 @@
 
 | Nome           | Carta Evoluzione!                                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス!                                                                                                                       |
+| Giapponese     | 進化チャンス!                                                                                                                 |
 | Tipo           | Evoluzione                                                                                                                    |
 | Codice         | ESW03-004                                                                                                                     |
 | Pokémon        | Squirtle→Wartortle                                                                                                            |
@@ -84,7 +84,7 @@
 
 | Nome           | Schizzi d'onda |
 | -------------- | -------------- |
-| Giapponese     | スプラッシュ        |
+| Giapponese     | スプラッシュ   |
 | Tipo           | Acqua          |
 | Codice         | ESW03-005      |
 | Pokémon        | Wartortle      |
@@ -103,7 +103,7 @@
 
 | Nome           | Schiacciaguscio                                                                     |
 | -------------- | ----------------------------------------------------------------------------------- |
-| Giapponese     | こうらプレス                                                                             |
+| Giapponese     | こうらプレス                                                                        |
 | Tipo           | Acqua                                                                               |
 | Codice         | ESW03-006                                                                           |
 | Pokémon        | Wartortle                                                                           |
@@ -122,7 +122,7 @@
 
 | Nome           | Idrondata       |
 | -------------- | --------------- |
-| Giapponese     | アクアテール          |
+| Giapponese     | アクアテール    |
 | Tipo           | Acqua           |
 | Codice         | ESW03-007       |
 | Pokémon        | Wartortle       |
@@ -141,7 +141,7 @@
 
 | Nome           | Carta Evoluzione!                                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス!                                                                                                                       |
+| Giapponese     | 進化チャンス!                                                                                                                 |
 | Tipo           | Evoluzione                                                                                                                    |
 | Codice         | ESW03-004                                                                                                                     |
 | Pokémon        | Wartortle→Blastoise                                                                                                           |
@@ -162,7 +162,7 @@
 
 | Nome           | Colpoguscio ?                                                                       |
 | -------------- | ----------------------------------------------------------------------------------- |
-| Giapponese     | こうらストライク                                                                            |
+| Giapponese     | こうらストライク                                                                    |
 | Tipo           | Acqua                                                                               |
 | Codice         | ESW03-009                                                                           |
 | Pokémon        | Blastoise                                                                           |
@@ -181,7 +181,7 @@
 
 | Nome           | Doppio Lanciamissili                                   |
 | -------------- | ------------------------------------------------------ |
-| Giapponese     | ダブルランチャー                                             |
+| Giapponese     | ダブルランチャー                                       |
 | Tipo           | Acqua                                                  |
 | Codice         | ESW03-010                                              |
 | Pokémon        | Blastoise                                              |
@@ -200,7 +200,7 @@
 
 | Nome           | Idrofuria                                    |
 | -------------- | -------------------------------------------- |
-| Giapponese     | ハイドロアンガー                                     |
+| Giapponese     | ハイドロアンガー                             |
 | Tipo           | Acqua                                        |
 | Codice         | ESW03-011                                    |
 | Pokémon        | Blastoise                                    |
@@ -219,7 +219,7 @@
 
 | Nome           | Barricatacqua ?                                                                                                                  |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | げきりゅうシェルター                                                                                                                      |
+| Giapponese     | げきりゅうシェルター                                                                                                             |
 | Tipo           | Acqua                                                                                                                            |
 | Codice         | ESW03-012                                                                                                                        |
 | Pokémon        | Blastoise                                                                                                                        |
@@ -238,7 +238,7 @@
 
 | Nome           | Focalcolpo             |
 | -------------- | ---------------------- |
-| Giapponese     | きあいだま                 |
+| Giapponese     | きあいだま             |
 | Tipo           | Lotta                  |
 | Codice         | ESW03-013              |
 | Pokémon        | Blastoise              |

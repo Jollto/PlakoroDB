@@ -59,9 +59,9 @@
 
 [Scudo Tiranno](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/04/img_wazacard03.webp)
 
-#### Assalto
+#### Carica Avventata
 
-| Nome           | Assalto                                |
+| Nome           | Carica Avventata                       |
 | -------------- | -------------------------------------- |
 | Giapponese     | とつげき                               |
 | Tipo           | Acciaio                                |
@@ -76,7 +76,7 @@
 | Prono          | Anche questo Pokémon subisce 40 danni. |
 | Sui fianchi    |                                        |
 
-[Assalto](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/04/img_wazacard04.webp)
+[Carica Avventata](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/04/img_wazacard04.webp)
 
 #### Rocciatomba
 

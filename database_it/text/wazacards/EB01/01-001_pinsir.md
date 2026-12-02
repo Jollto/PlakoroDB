@@ -135,9 +135,9 @@
 
 [Oscillata Furiosa](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/03/img_wazacard07.webp)
 
-#### Assalto
+#### Carica Avventata
 
-| Nome           | Assalto                                |
+| Nome           | Carica Avventata                       |
 | -------------- | -------------------------------------- |
 | Giapponese     | とつげき                               |
 | Tipo           | Erba                                   |
@@ -152,7 +152,7 @@
 | Prono          | Anche questo Pokémon subisce 20 danni. |
 | Sui fianchi    |                                        |
 
-[Assalto](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/03/img_wazacard08.webp)
+[Carica Avventata](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/03/img_wazacard08.webp)
 
 #### Tenaglia Letale ?
 

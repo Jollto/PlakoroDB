@@ -59,22 +59,22 @@
 
 [Semebomba](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Carta Evoluzione!
 
-| Nome           | Evolution Chance!                                                                                                |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                          |
-| Tipo           | Evolution                                                                                                        |
-| Codice         | ESW01-004                                                                                                        |
-| Pokémon        | Bulbasaur→Ivysaur                                                                                                |
-| Energia        |                                                                                                                  |
-| Danni          |                                                                                                                  |
-| Effetto        | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| In Piedi       | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| A testa in giù |                                                                                                                  |
-| Supino         |                                                                                                                  |
-| Prono          |                                                                                                                  |
-| Sui fianchi    |                                                                                                                  |
+| Nome           | Carta Evoluzione!                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | 進化チャンス!                                                                                                                       |
+| Tipo           | Evoluzione                                                                                                                    |
+| Codice         | ESW01-004                                                                                                                     |
+| Pokémon        | Bulbasaur→Ivysaur                                                                                                             |
+| Energia        |                                                                                                                               |
+| Danni          |                                                                                                                               |
+| Effetto        | Lancia insieme il dado evoluzione e il PokéDice. Se il dado evoluzione mostra {E}, questo Pokémon si evolve e ottiene +30 HP! |
+| In Piedi       | Gioca un altro turno. (Anche se l'evoluzione fallisce.)                                                                       |
+| A testa in giù |                                                                                                                               |
+| Supino         |                                                                                                                               |
+| Prono          |                                                                                                                               |
+| Sui fianchi    |                                                                                                                               |
 
 [Carta Evoluzione!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
@@ -137,22 +137,22 @@
 
 [Megassorbimento](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Carta Evoluzione!
 
-| Nome           | Evolution Chance!                                                                                                |
-| -------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス！                                                                                                          |
-| Tipo           | Evolution                                                                                                        |
-| Codice         | ESW01-008                                                                                                        |
-| Pokémon        | Ivysaur→Venusaur                                                                                                 |
-| Energia        |                                                                                                                  |
-| Danni          |                                                                                                                  |
-| Effetto        | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| In Piedi       | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| A testa in giù |                                                                                                                  |
-| Supino         |                                                                                                                  |
-| Prono          |                                                                                                                  |
-| Sui fianchi    |                                                                                                                  |
+| Nome           | Carta Evoluzione!                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Giapponese     | 進化チャンス!                                                                                                                       |
+| Tipo           | Evoluzione                                                                                                                    |
+| Codice         | ESW01-008                                                                                                                     |
+| Pokémon        | Ivysaur→Venusaur                                                                                                              |
+| Energia        |                                                                                                                               |
+| Danni          |                                                                                                                               |
+| Effetto        | Lancia insieme il dado evoluzione e il PokéDice. Se il dado evoluzione mostra {E}, questo Pokémon si evolve e ottiene +30 HP! |
+| In Piedi       | Gioca un altro turno. (Anche se l'evoluzione fallisce.)                                                                       |
+| A testa in giù |                                                                                                                               |
+| Supino         |                                                                                                                               |
+| Prono          |                                                                                                                               |
+| Sui fianchi    |                                                                                                                               |
 
 [Carta Evoluzione!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 

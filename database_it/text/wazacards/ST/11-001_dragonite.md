@@ -99,20 +99,20 @@
 
 #### Coda uragano
 
-| Nome           | Coda uragano                                                                            |
-| -------------- | --------------------------------------------------------------------------------------- |
-| Giapponese     | ハリケーンテール                                                                                |
-| Tipo           | Elettro                                                                                 |
-| Codice         | STW11-006                                                                               |
-| Pokémon        | Dragonite                                                                               |
-| Energia        | {L}{L}{C}{C}                                                                            |
-| Danni          | 20                                                                                      |
-| Effetto        | Lancia il PokéDice 3 volte in totale per questa mossa.                  |
-| In Piedi       | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
-| A testa in giù |                                                                                         |
-| Supino         |                                                                                         |
-| Prono          |                                                                                         |
-| Sui fianchi    | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| Nome           | Coda uragano                                                           |
+| -------------- | ---------------------------------------------------------------------- |
+| Giapponese     | ハリケーンテール                                                               |
+| Tipo           | Elettro                                                                |
+| Codice         | STW11-006                                                              |
+| Pokémon        | Dragonite                                                              |
+| Energia        | {L}{L}{C}{C}                                                           |
+| Danni          | 20                                                                     |
+| Effetto        | Lancia il PokéDice 3 volte in totale per questa mossa. |
+| In Piedi       | +20 danni per ogni PokéDice riuscito con questa mossa. |
+| A testa in giù |                                                                        |
+| Supino         |                                                                        |
+| Prono          |                                                                        |
+| Sui fianchi    | +20 danni per ogni PokéDice riuscito con questa mossa. |
 
 [Coda uragano](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 

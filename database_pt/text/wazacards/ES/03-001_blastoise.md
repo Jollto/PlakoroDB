@@ -179,20 +179,20 @@
 
 #### Double Launcher
 
-| Nome            | Double Launcher                                                         |
-| --------------- | ----------------------------------------------------------------------- |
-| Japonês         | ダブルランチャー                                                        |
-| Tipo            | Água                                                                    |
-| Código          | ESW03-010                                                               |
-| Pokémon         | Blastoise                                                               |
-| Energia         | {W}{W}{W}{W}{W}                                                         |
-| Dano            |                                                                         |
-| Efeito          | Role o seu Charakoro 2 vezes.                                           |
-| Em pé           | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| De ponta-cabeça |                                                                         |
-| De costas       | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| De bruços       | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| De lado         |                                                                         |
+| Nome            | Double Launcher                                                                                          |
+| --------------- | -------------------------------------------------------------------------------------------------------- |
+| Japonês         | ダブルランチャー                                                                                         |
+| Tipo            | Água                                                                                                     |
+| Código          | ESW03-010                                                                                                |
+| Pokémon         | Blastoise                                                                                                |
+| Energia         | {W}{W}{W}{W}{W}                                                                                          |
+| Dano            |                                                                                                          |
+| Efeito          | Role o seu Charakoro 2 vezes.                                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 50 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                                          |
+| De costas       | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 50 pontos de dano a mais. |
+| De bruços       | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 50 pontos de dano a mais. |
+| De lado         |                                                                                                          |
 
 [Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 

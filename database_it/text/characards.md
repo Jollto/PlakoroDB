@@ -132,83 +132,83 @@
 
 [Dragonite](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_characard.webp)
 
-## Evolution Set
+## Set Evoluzione
 
 ### [Ivysaur](../cards/characards/ES/ESC01-002_ivysaur.png)
 
-| Nome      | Ivysaur   |
-| --------- | --------- |
-| Tipo      | Erba      |
-| Codice    | ESC01-002 |
-| Debolezza | Fuoco     |
-| HP        | 150       |
-| Evolution | Yes       |
-| Enekoro   | 4         |
+| Nome       | Ivysaur   |
+| ---------- | --------- |
+| Tipo       | Erba      |
+| Codice     | ESC01-002 |
+| Debolezza  | Fuoco     |
+| HP         | 150       |
+| Evoluzione | Si        |
+| Energia    | 4         |
 
 [Ivysaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_characard.webp)
 
 ### [Venusaur](../cards/characards/ES/ESC01-003_venusaur.png)
 
-| Nome      | Venusaur  |
-| --------- | --------- |
-| Tipo      | Erba      |
-| Codice    | ESC01-003 |
-| Debolezza | Fuoco     |
-| HP        | 180       |
-| Evolution | Yes       |
-| Enekoro   | 5         |
+| Nome       | Venusaur  |
+| ---------- | --------- |
+| Tipo       | Erba      |
+| Codice     | ESC01-003 |
+| Debolezza  | Fuoco     |
+| HP         | 180       |
+| Evoluzione | Si        |
+| Energia    | 5         |
 
 [Venusaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_characard.webp)
 
 ### [Charmeleon](../cards/characards/ES/ESC02-002_charmeleon.png)
 
-| Nome      | Charmeleon |
-| --------- | ---------- |
-| Tipo      | Fuoco      |
-| Codice    | ESC02-002  |
-| Debolezza | Acqua      |
-| HP        | 150        |
-| Evolution | Yes        |
-| Enekoro   | 4          |
+| Nome       | Charmeleon |
+| ---------- | ---------- |
+| Tipo       | Fuoco      |
+| Codice     | ESC02-002  |
+| Debolezza  | Acqua      |
+| HP         | 150        |
+| Evoluzione | Si         |
+| Energia    | 4          |
 
 [Charmeleon](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_characard.webp)
 
 ### [Charizard](../cards/characards/ES/ESC02-003_charizard.png)
 
-| Nome      | Charizard |
-| --------- | --------- |
-| Tipo      | Fuoco     |
-| Codice    | ESC02-003 |
-| Debolezza | Acqua     |
-| HP        | 180       |
-| Evolution | Yes       |
-| Enekoro   | 5         |
+| Nome       | Charizard |
+| ---------- | --------- |
+| Tipo       | Fuoco     |
+| Codice     | ESC02-003 |
+| Debolezza  | Acqua     |
+| HP         | 180       |
+| Evoluzione | Si        |
+| Energia    | 5         |
 
 [Charizard](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_characard.webp)
 
 ### [Wartortle](../cards/characards/ES/ESC03-002_wartortle.png)
 
-| Nome      | Wartortle |
-| --------- | --------- |
-| Tipo      | Acqua     |
-| Codice    | ESC03-002 |
-| Debolezza | Elettro   |
-| HP        | 150       |
-| Evolution | Yes       |
-| Enekoro   | 4         |
+| Nome       | Wartortle |
+| ---------- | --------- |
+| Tipo       | Acqua     |
+| Codice     | ESC03-002 |
+| Debolezza  | Elettro   |
+| HP         | 150       |
+| Evoluzione | Si        |
+| Energia    | 4         |
 
 [Wartortle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_characard.webp)
 
 ### [Blastoise](../cards/characards/ES/ESC03-003_blastoise.png)
 
-| Nome      | Blastoise |
-| --------- | --------- |
-| Tipo      | Acqua     |
-| Codice    | ESC03-003 |
-| Debolezza | Elettro   |
-| HP        | 180       |
-| Evolution | Yes       |
-| Enekoro   | 5         |
+| Nome       | Blastoise |
+| ---------- | --------- |
+| Tipo       | Acqua     |
+| Codice     | ESC03-003 |
+| Debolezza  | Elettro   |
+| HP         | 180       |
+| Evoluzione | Si        |
+| Energia    | 5         |
 
 [Blastoise](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_characard.webp)
 

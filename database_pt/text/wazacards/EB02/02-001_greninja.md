@@ -6,7 +6,7 @@
 
 | Nome            | Cachoeira                                   |
 | --------------- | ------------------------------------------- |
-| Japonês         | たきのぼり                                  |
+| Japonês         | たきのぼり                                       |
 | Tipo            | Água                                        |
 | Código          | EBW02-001                                   |
 | Pokémon         | Greninja                                    |
@@ -25,7 +25,7 @@
 
 | Nome            | Corte Mutante ?                                                                        |
 | --------------- | -------------------------------------------------------------------------------------- |
-| Japonês         | へんげぎり                                                                             |
+| Japonês         | へんげぎり                                                                                  |
 | Tipo            | Água                                                                                   |
 | Código          | EBW02-002                                                                              |
 | Pokémon         | Greninja                                                                               |
@@ -42,20 +42,20 @@
 
 #### Estrela Ninja de Água
 
-| Nome            | Estrela Ninja de Água                                                   |
-| --------------- | ----------------------------------------------------------------------- |
-| Japonês         | みずしゅりけん                                                          |
-| Tipo            | Água                                                                    |
-| Código          | EBW02-003                                                               |
-| Pokémon         | Greninja                                                                |
-| Energia         | {W}{W}{W}                                                               |
-| Dano            |                                                                         |
-| Efeito          | Role o seu Charakoro 3 vezes.                                           |
-| Em pé           | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
-| De ponta-cabeça |                                                                         |
-| De costas       |                                                                         |
-| De bruços       |                                                                         |
-| De lado         | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| Nome            | Estrela Ninja de Água                                                                    |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Japonês         | みずしゅりけん                                                                                  |
+| Tipo            | Água                                                                                     |
+| Código          | EBW02-003                                                                                |
+| Pokémon         | Greninja                                                                                 |
+| Energia         | {W}{W}{W}                                                                                |
+| Dano            |                                                                                          |
+| Efeito          | Role o seu Charakoro 3 vezes.                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                          |
+| De costas       |                                                                                          |
+| De bruços       |                                                                                          |
+| De lado         | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
 
 [Estrela Ninja de Água](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard03.webp)
 
@@ -63,7 +63,7 @@
 
 | Nome            | Furtividade nas Sombras                     |
 | --------------- | ------------------------------------------- |
-| Japonês         | かげうち                                    |
+| Japonês         | かげうち                                        |
 | Tipo            | Psíquico                                    |
 | Código          | EBW02-004                                   |
 | Pokémon         | Greninja                                    |
@@ -82,7 +82,7 @@
 
 | Nome            | Talho Noturno                               |
 | --------------- | ------------------------------------------- |
-| Japonês         | つじぎり                                    |
+| Japonês         | つじぎり                                        |
 | Tipo            | Sombrio                                     |
 | Código          | EBW02-005                                   |
 | Pokémon         | Greninja                                    |
@@ -101,7 +101,7 @@
 
 | Nome            | Revólver d'Água                             |
 | --------------- | ------------------------------------------- |
-| Japonês         | みずでっぽう                                |
+| Japonês         | みずでっぽう                                      |
 | Tipo            | Água                                        |
 | Código          | EBW02-006                                   |
 | Pokémon         | Greninja                                    |
@@ -120,7 +120,7 @@
 
 | Nome            | Golpe de Névoa                              |
 | --------------- | ------------------------------------------- |
-| Japonês         | かすみぎり                                  |
+| Japonês         | かすみぎり                                       |
 | Tipo            | Água                                        |
 | Código          | EBW02-007                                   |
 | Pokémon         | Greninja                                    |
@@ -137,20 +137,20 @@
 
 #### Jutsu Clone ?
 
-| Nome            | Jutsu Clone ?                                                           |
-| --------------- | ----------------------------------------------------------------------- |
-| Japonês         | ぶんしんのじゅつ                                                        |
-| Tipo            | Água                                                                    |
-| Código          | EBW02-008                                                               |
-| Pokémon         | Greninja                                                                |
-| Energia         | {W}{W}{W}{W}                                                            |
-| Dano            |                                                                         |
-| Efeito          | Role o seu Charakoro 2 vezes.                                           |
-| Em pé           | Each time the Charakoro roll succeeds, this attack does 40 more damage. |
-| De ponta-cabeça |                                                                         |
-| De costas       |                                                                         |
-| De bruços       |                                                                         |
-| De lado         | Each time the Charakoro roll succeeds, this attack does 40 more damage. |
+| Nome            | Jutsu Clone ?                                                                            |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Japonês         | ぶんしんのじゅつ                                                                                 |
+| Tipo            | Água                                                                                     |
+| Código          | EBW02-008                                                                                |
+| Pokémon         | Greninja                                                                                 |
+| Energia         | {W}{W}{W}{W}                                                                             |
+| Dano            |                                                                                          |
+| Efeito          | Role o seu Charakoro 2 vezes.                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 40 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                          |
+| De costas       |                                                                                          |
+| De bruços       |                                                                                          |
+| De lado         | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 40 pontos de dano a mais. |
 
 [Jutsu Clone](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard08.webp)
 
@@ -158,7 +158,7 @@
 
 | Nome            | Desbravar                                   |
 | --------------- | ------------------------------------------- |
-| Japonês         | くさわけ                                    |
+| Japonês         | くさわけ                                        |
 | Tipo            | Planta                                      |
 | Código          | EBW02-009                                   |
 | Pokémon         | Greninja                                    |
@@ -177,7 +177,7 @@
 
 | Nome            | Rasteira                                    |
 | --------------- | ------------------------------------------- |
-| Japonês         | けたぐり                                    |
+| Japonês         | けたぐり                                        |
 | Tipo            | Lutador                                     |
 | Código          | EBW02-010                                   |
 | Pokémon         | Greninja                                    |

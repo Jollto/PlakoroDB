@@ -19,11 +19,11 @@
 | De bruços       |                                             |
 | De lado         | Este ataque causa 10 pontos de dano a mais. |
 
-[Hook](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
+[Gancho](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard01.webp)
 
-#### Mini Drain
+#### Minidreno
 
-| Nome            | Mini Drain                            |
+| Nome            | Minidreno                             |
 | --------------- | ------------------------------------- |
 | Japonês         | プチドレイン                                |
 | Tipo            | Planta                                |
@@ -38,11 +38,11 @@
 | De bruços       |                                       |
 | De lado         |                                       |
 
-[Mini Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard02.webp)
+[Minidreno](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard02.webp)
 
-#### Seed Bomb
+#### Bomba de Sementes
 
-| Nome            | Seed Bomb                                   |
+| Nome            | Bomba de Sementes                           |
 | --------------- | ------------------------------------------- |
 | Japonês         | タネばくだん                                      |
 | Tipo            | Planta                                      |
@@ -57,11 +57,11 @@
 | De bruços       |                                             |
 | De lado         | Este ataque causa 30 pontos de dano a mais. |
 
-[Seed Bomb](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
+[Bomba de Sementes](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Chance de Evolução!
 
-| Nome            | Evolution Chance!                                                                                          |
+| Nome            | Chance de Evolução!                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
 | Japonês         | 進化チャンス！                                                                                                    |
 | Tipo            | Evolução                                                                                                   |
@@ -76,13 +76,13 @@
 | De bruços       |                                                                                                            |
 | De lado         |                                                                                                            |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
+[Chance de Evolução!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
 ### Cartas de Ivysaur
 
-#### Leaf Tackle ?
+#### Investida de Folha ?
 
-| Nome            | Leaf Tackle ?                               |
+| Nome            | Investida de Folha ?                        |
 | --------------- | ------------------------------------------- |
 | Japonês         | リーフタックル                                     |
 | Tipo            | Planta                                      |
@@ -97,11 +97,11 @@
 | De bruços       |                                             |
 | De lado         | Este ataque causa 20 pontos de dano a mais. |
 
-[Leaf Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
+[Investida de Folha](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard01.webp)
 
-#### Sleep Powder
+#### Pó do Sono
 
-| Nome            | Sleep Powder                                                                            |
+| Nome            | Pó do Sono                                                                              |
 | --------------- | --------------------------------------------------------------------------------------- |
 | Japonês         | ねむりごな                                                                                   |
 | Tipo            | Planta                                                                                  |
@@ -116,11 +116,11 @@
 | De bruços       |                                                                                         |
 | De lado         | No próximo turno do oponente, se o Charakoro dele cair {do}{s1}{s2}, esse ataque falha. |
 
-[Sleep Powder](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
+[Pó do Sono](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
 
-#### Mega Drain
+#### Megadreno
 
-| Nome            | Mega Drain                            |
+| Nome            | Megadreno                             |
 | --------------- | ------------------------------------- |
 | Japonês         | メガドレイン                                |
 | Tipo            | Planta                                |
@@ -135,11 +135,11 @@
 | De bruços       |                                       |
 | De lado         |                                       |
 
-[Mega Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
+[Megadreno](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Chance de Evolução!
 
-| Nome            | Evolution Chance!                                                                                          |
+| Nome            | Chance de Evolução!                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
 | Japonês         | 進化チャンス！                                                                                                    |
 | Tipo            | Evolução                                                                                                   |
@@ -154,13 +154,13 @@
 | De bruços       |                                                                                                            |
 | De lado         |                                                                                                            |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
+[Chance de Evolução!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 
 ### Cartas de Venusaur
 
-#### Vitality Drain
+#### Dreno de Poder
 
-| Nome            | Vitality Drain                                            |
+| Nome            | Dreno de Poder                                            |
 | --------------- | --------------------------------------------------------- |
 | Japonês         | パワードレイン                                                   |
 | Tipo            | Planta                                                    |
@@ -175,11 +175,11 @@
 | De bruços       |                                                           |
 | De lado         | No próximo turno do oponente, ele rola 2 Enekoro a menos. |
 
-[Vitality Drain](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
+[Dreno de Poder](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
 
-#### Synthesis
+#### Síntese
 
-| Nome            | Synthesis                                    |
+| Nome            | Síntese                                      |
 | --------------- | -------------------------------------------- |
 | Japonês         | こうごうせい                                       |
 | Tipo            | Planta                                       |
@@ -194,11 +194,11 @@
 | De bruços       | Cure 40 pontos de dano a mais deste Pokémon. |
 | De lado         |                                              |
 
-[Synthesis](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
+[Síntese](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
 
-#### Leaf Storm
+#### Tempestade de Folhas
 
-| Nome            | Leaf Storm                                  |
+| Nome            | Tempestade de Folhas                        |
 | --------------- | ------------------------------------------- |
 | Japonês         | リーフストーム                                     |
 | Tipo            | Planta                                      |
@@ -213,11 +213,11 @@
 | De bruços       |                                             |
 | De lado         |                                             |
 
-[Leaf Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard03.webp)
+[Tempestade de Folhas](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard03.webp)
 
-#### Blossom Tornado ?
+#### Tornado de Flores ?
 
-| Nome            | Blossom Tornado ?                                                     |
+| Nome            | Tornado de Flores ?                                                   |
 | --------------- | --------------------------------------------------------------------- |
 | Japonês         | ブロッサムトルネード                                                            |
 | Tipo            | Planta                                                                |
@@ -232,11 +232,11 @@
 | De bruços       |                                                                       |
 | De lado         |                                                                       |
 
-[Blossom Tornado](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard04.webp)
+[Tornado de Flores](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard04.webp)
 
-#### Poison Whip ?
+#### Chicote Venenoso ?
 
-| Nome            | Poison Whip ?                                                                                         |
+| Nome            | Chicote Venenoso ?                                                                                    |
 | --------------- | ----------------------------------------------------------------------------------------------------- |
 | Japonês         | ポイズンウィップ                                                                                              |
 | Tipo            | Sombrio                                                                                               |
@@ -251,4 +251,4 @@
 | De bruços       |                                                                                                       |
 | De lado         | Escolha 1 dos ataques do seu oponente. Durante o próximo turno dele, ele não poderá usar esse ataque. |
 
-[Poison Whip](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)
+[Chicote Venenoso](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard05.webp)

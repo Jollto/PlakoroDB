@@ -2,20 +2,20 @@
 
 ## Modelo
 
-| Nome            |     |
-| --------------- | --- |
-| Japonês         |     |
-| Tipo            |     |
-| Código          |     |
-| Pokémon         |     |
-| Energia         |     |
-| Dano            |     |
-| Efeito          |     |
-| Em pé           |     |
-| De ponta-cabeça |     |
-| De costas       |     |
-| De bruços       |     |
-| De lado         |     |
+| Nome            |   |
+| --------------- | - |
+| Japonês         |   |
+| Tipo            |   |
+| Código          |   |
+| Pokémon         |   |
+| Energia         |   |
+| Dano            |   |
+| Efeito          |   |
+| Em pé           |   |
+| De ponta-cabeça |   |
+| De costas       |   |
+| De bruços       |   |
+| De lado         |   |
 
 ## Starter Set
 
@@ -67,15 +67,15 @@
 
 ### Venusaur
 
-[Venusaur Evolution Set](wazacards/ES/01-001_venusaur.md)
+[Evolution Set de Venusaur](wazacards/ES/01-001_venusaur.md)
 
 ### Charizard
 
-[Charizard Evolution Set](wazacards/ES/02-001_charizard.md)
+[Evolution Set de Charizard](wazacards/ES/02-001_charizard.md)
 
 ### Blastoise
 
-[Blastoise Evolution Set](wazacards/ES/03-001_blastoise.md)
+[Evolution Set de Blastoise](wazacards/ES/03-001_blastoise.md)
 
 ## Exploration Box 1
 

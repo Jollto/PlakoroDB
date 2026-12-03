@@ -1,4 +1,4 @@
-## Venusaur Evolution Set
+## Evolution Set de Venusaur
 
 ### Cartas de Bulbasaur
 
@@ -6,7 +6,7 @@
 
 | Nome            | Gancho                                      |
 | --------------- | ------------------------------------------- |
-| Japonês         | ひっかける                                  |
+| Japonês         | ひっかける                                       |
 | Tipo            |                                             |
 | Código          | ESW01-001                                   |
 | Pokémon         | Bulbasaur                                   |
@@ -25,7 +25,7 @@
 
 | Nome            | Mini Drain                            |
 | --------------- | ------------------------------------- |
-| Japonês         | プチドレイン                          |
+| Japonês         | プチドレイン                                |
 | Tipo            | Planta                                |
 | Código          | ESW01-002                             |
 | Pokémon         | Bulbasaur                             |
@@ -44,7 +44,7 @@
 
 | Nome            | Seed Bomb                                   |
 | --------------- | ------------------------------------------- |
-| Japonês         | タネばくだん                                |
+| Japonês         | タネばくだん                                      |
 | Tipo            | Planta                                      |
 | Código          | ESW01-003                                   |
 | Pokémon         | Bulbasaur                                   |
@@ -61,30 +61,30 @@
 
 #### Evolution Chance!
 
-| Nome            | Evolution Chance!                                                                                                |
-| --------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonês         | 進化チャンス！                                                                                                   |
-| Tipo            | Evolution                                                                                                        |
-| Código          | ESW01-004                                                                                                        |
-| Pokémon         | Bulbasaur→Ivysaur                                                                                                |
-| Energia         |                                                                                                                  |
-| Dano            |                                                                                                                  |
-| Efeito          | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| Em pé           | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De ponta-cabeça |                                                                                                                  |
-| De costas       |                                                                                                                  |
-| De bruços       |                                                                                                                  |
-| De lado         |                                                                                                                  |
+| Nome            | Evolution Chance!                                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------------------------- |
+| Japonês         | 進化チャンス！                                                                                                    |
+| Tipo            | Evolução                                                                                                   |
+| Código          | ESW01-004                                                                                                  |
+| Pokémon         | Bulbasaur→Ivysaur                                                                                          |
+| Energia         |                                                                                                            |
+| Dano            |                                                                                                            |
+| Efeito          | Role o Evokoro e o Charakoro ao mesmo tempo. Se cair {E}, você evolui! Além disso, seus PS aumentam em 30! |
+| Em pé           | Jogue mais 1 turno. (Mesmo que a evolução falhe.)                                                          |
+| De ponta-cabeça |                                                                                                            |
+| De costas       |                                                                                                            |
+| De bruços       |                                                                                                            |
+| De lado         |                                                                                                            |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/01/img_wazacard04.webp)
 
-### Ivysaur Cards
+### Cartas de Ivysaur
 
 #### Leaf Tackle ?
 
 | Nome            | Leaf Tackle ?                               |
 | --------------- | ------------------------------------------- |
-| Japonês         | リーフタックル                              |
+| Japonês         | リーフタックル                                     |
 | Tipo            | Planta                                      |
 | Código          | ESW01-005                                   |
 | Pokémon         | Ivysaur                                     |
@@ -101,20 +101,20 @@
 
 #### Sleep Powder
 
-| Nome            | Sleep Powder                                                                         |
-| --------------- | ------------------------------------------------------------------------------------ |
-| Japonês         | ねむりごな                                                                           |
-| Tipo            | Planta                                                                               |
-| Código          | ESW01-006                                                                            |
-| Pokémon         | Ivysaur                                                                              |
-| Energia         | {G}{G}{G}{G}                                                                         |
-| Dano            | 20                                                                                   |
-| Efeito          |                                                                                      |
-| Em pé           | On the opponent's next turn, if the Charakoro rolls {do}{s1}{s2}, that attack fails. |
-| De ponta-cabeça |                                                                                      |
-| De costas       |                                                                                      |
-| De bruços       |                                                                                      |
-| De lado         | On the opponent's next turn, if the Charakoro rolls {do}{s1}{s2}, that attack fails. |
+| Nome            | Sleep Powder                                                                            |
+| --------------- | --------------------------------------------------------------------------------------- |
+| Japonês         | ねむりごな                                                                                   |
+| Tipo            | Planta                                                                                  |
+| Código          | ESW01-006                                                                               |
+| Pokémon         | Ivysaur                                                                                 |
+| Energia         | {G}{G}{G}{G}                                                                            |
+| Dano            | 20                                                                                      |
+| Efeito          |                                                                                         |
+| Em pé           | No próximo turno do oponente, se o Charakoro dele cair {do}{s1}{s2}, esse ataque falha. |
+| De ponta-cabeça |                                                                                         |
+| De costas       |                                                                                         |
+| De bruços       |                                                                                         |
+| De lado         | No próximo turno do oponente, se o Charakoro dele cair {do}{s1}{s2}, esse ataque falha. |
 
 [Sleep Powder](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard02.webp)
 
@@ -122,7 +122,7 @@
 
 | Nome            | Mega Drain                            |
 | --------------- | ------------------------------------- |
-| Japonês         | メガドレイン                          |
+| Japonês         | メガドレイン                                |
 | Tipo            | Planta                                |
 | Código          | ESW01-007                             |
 | Pokémon         | Ivysaur                               |
@@ -139,30 +139,30 @@
 
 #### Evolution Chance!
 
-| Nome            | Evolution Chance!                                                                                                |
-| --------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonês         | 進化チャンス！                                                                                                   |
-| Tipo            | Evolution                                                                                                        |
-| Código          | ESW01-008                                                                                                        |
-| Pokémon         | Ivysaur→Venusaur                                                                                                 |
-| Energia         |                                                                                                                  |
-| Dano            |                                                                                                                  |
-| Efeito          | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| Em pé           | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De ponta-cabeça |                                                                                                                  |
-| De costas       |                                                                                                                  |
-| De bruços       |                                                                                                                  |
-| De lado         |                                                                                                                  |
+| Nome            | Evolution Chance!                                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------------------------- |
+| Japonês         | 進化チャンス！                                                                                                    |
+| Tipo            | Evolução                                                                                                   |
+| Código          | ESW01-008                                                                                                  |
+| Pokémon         | Ivysaur→Venusaur                                                                                           |
+| Energia         |                                                                                                            |
+| Dano            |                                                                                                            |
+| Efeito          | Role o Evokoro e o Charakoro ao mesmo tempo. Se cair {E}, você evolui! Além disso, seus PS aumentam em 30! |
+| Em pé           | Jogue mais 1 turno. (Mesmo que a evolução falhe.)                                                          |
+| De ponta-cabeça |                                                                                                            |
+| De costas       |                                                                                                            |
+| De bruços       |                                                                                                            |
+| De lado         |                                                                                                            |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_wazacard04.webp)
 
-### Venusaur Cards
+### Cartas de Venusaur
 
 #### Vitality Drain
 
 | Nome            | Vitality Drain                                            |
 | --------------- | --------------------------------------------------------- |
-| Japonês         | パワードレイン                                            |
+| Japonês         | パワードレイン                                                   |
 | Tipo            | Planta                                                    |
 | Código          | ESW01-009                                                 |
 | Pokémon         | Venusaur                                                  |
@@ -179,20 +179,20 @@
 
 #### Synthesis
 
-| Nome            | Synthesis                              |
-| --------------- | -------------------------------------- |
-| Japonês         | こうごうせい                           |
-| Tipo            | Planta                                 |
-| Código          | ESW01-010                              |
-| Pokémon         | Venusaur                               |
-| Energia         | {G}{G}{G}{G}{G}                        |
-| Dano            |                                        |
-| Efeito          | Cure 20 pontos de dano deste Pokémon.  |
-| Em pé           | Heal 40 more damage from this Pokémon. |
-| De ponta-cabeça |                                        |
-| De costas       |                                        |
-| De bruços       | Heal 40 more damage from this Pokémon. |
-| De lado         |                                        |
+| Nome            | Synthesis                                    |
+| --------------- | -------------------------------------------- |
+| Japonês         | こうごうせい                                       |
+| Tipo            | Planta                                       |
+| Código          | ESW01-010                                    |
+| Pokémon         | Venusaur                                     |
+| Energia         | {G}{G}{G}{G}{G}                              |
+| Dano            |                                              |
+| Efeito          | Cure 20 pontos de dano deste Pokémon.        |
+| Em pé           | Cure 40 pontos de dano a mais deste Pokémon. |
+| De ponta-cabeça |                                              |
+| De costas       |                                              |
+| De bruços       | Cure 40 pontos de dano a mais deste Pokémon. |
+| De lado         |                                              |
 
 [Synthesis](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard02.webp)
 
@@ -200,7 +200,7 @@
 
 | Nome            | Leaf Storm                                  |
 | --------------- | ------------------------------------------- |
-| Japonês         | リーフストーム                              |
+| Japonês         | リーフストーム                                     |
 | Tipo            | Planta                                      |
 | Código          | ESW01-011                                   |
 | Pokémon         | Venusaur                                    |
@@ -217,20 +217,20 @@
 
 #### Blossom Tornado ?
 
-| Nome            | Blossom Tornado ?                                              |
-| --------------- | -------------------------------------------------------------- |
-| Japonês         | ブロッサムトルネード                                           |
-| Tipo            | Planta                                                         |
-| Código          | ESW01-012                                                      |
-| Pokémon         | Venusaur                                                       |
-| Energia         | {C}{C}{C}{C}{C}{C}{C}                                          |
-| Dano            | 40                                                             |
-| Efeito          |                                                                |
-| Em pé           | Heal 10 damage from this Pokémon for each {G} energy produced. |
-| De ponta-cabeça |                                                                |
-| De costas       | Heal 10 damage from this Pokémon for each {G} energy produced. |
-| De bruços       |                                                                |
-| De lado         |                                                                |
+| Nome            | Blossom Tornado ?                                                     |
+| --------------- | --------------------------------------------------------------------- |
+| Japonês         | ブロッサムトルネード                                                            |
+| Tipo            | Planta                                                                |
+| Código          | ESW01-012                                                             |
+| Pokémon         | Venusaur                                                              |
+| Energia         | {C}{C}{C}{C}{C}{C}{C}                                                 |
+| Dano            | 40                                                                    |
+| Efeito          |                                                                       |
+| Em pé           | Cure 10 pontos de dano deste Pokémon para cada Energia {G} produzida. |
+| De ponta-cabeça |                                                                       |
+| De costas       | Cure 10 pontos de dano deste Pokémon para cada Energia {G} produzida. |
+| De bruços       |                                                                       |
+| De lado         |                                                                       |
 
 [Blossom Tornado](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard04.webp)
 
@@ -238,7 +238,7 @@
 
 | Nome            | Poison Whip ?                                                                                         |
 | --------------- | ----------------------------------------------------------------------------------------------------- |
-| Japonês         | ポイズンウィップ                                                                                      |
+| Japonês         | ポイズンウィップ                                                                                              |
 | Tipo            | Sombrio                                                                                               |
 | Código          | ESW01-013                                                                                             |
 | Pokémon         | Venusaur                                                                                              |

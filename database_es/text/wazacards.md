@@ -2,20 +2,20 @@
 
 ## Plantilla
 
-| Nombre      |     |
-| ----------- | --- |
-| Japonés     |     |
-| Tipo        |     |
-| Código      |     |
-| Pokémon     |     |
-| Energía     |     |
-| Daño        |     |
-| Efecto      |     |
-| De pie      |     |
-| De cabeza   |     |
-| Boca arriba |     |
-| Boca abajo  |     |
-| De lado     |     |
+| Nombre      |   |
+| ----------- | - |
+| Japonés     |   |
+| Tipo        |   |
+| Código      |   |
+| Pokémon     |   |
+| Energía     |   |
+| Daño        |   |
+| Efecto      |   |
+| De pie      |   |
+| De cabeza   |   |
+| Boca arriba |   |
+| Boca abajo  |   |
+| De lado     |   |
 
 ## Set de Inicio
 
@@ -75,7 +75,7 @@
 
 ### Blastoise
 
-[Blastoise Evolution Set](wazacards/ES/03-001_blastoise.md)
+[Set de Evolución de Blastoise](wazacards/ES/03-001_blastoise.md)
 
 ## Caja de Exploración 1
 

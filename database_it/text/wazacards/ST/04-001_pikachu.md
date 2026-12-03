@@ -137,9 +137,9 @@
 
 ### Promo
 
-#### Fulmine critico ?
+#### Fulmine Critico ?
 
-| Nome           | Fulmine critico ?          |
+| Nome           | Fulmine Critico ?          |
 | -------------- | -------------------------- |
 | Giapponese     | クリティカルボルト                  |
 | Tipo           | Elettro                    |
@@ -154,4 +154,4 @@
 | Prono          |                            |
 | Sui fianchi    |                            |
 
-[Fulmine critico](https://x.com/plakoro_pokepla/status/2082994699628150947/photo/1)
+[Fulmine Critico](https://x.com/plakoro_pokepla/status/2082994699628150947/photo/1)

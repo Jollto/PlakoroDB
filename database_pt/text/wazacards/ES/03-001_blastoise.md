@@ -2,9 +2,9 @@
 
 ### Cartas de Squirtle
 
-#### Rain Splash
+#### Chuva Borrifante
 
-| Nome            | Rain Splash                                 |
+| Nome            | Chuva Borrifante                            |
 | --------------- | ------------------------------------------- |
 | Japonês         | みずかけ                                        |
 | Tipo            | Água                                        |
@@ -19,11 +19,11 @@
 | De bruços       | Este ataque causa 10 pontos de dano a mais. |
 | De lado         | Este ataque causa 10 pontos de dano a mais. |
 
-[Rain Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
+[Chuva Borrifante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard01.webp)
 
-#### Shell Tackle ?
+#### Investida de Carapaça ?
 
-| Nome            | Shell Tackle ?                                                                              |
+| Nome            | Investida de Carapaça ?                                                                     |
 | --------------- | ------------------------------------------------------------------------------------------- |
 | Japonês         | こうらタックル                                                                                     |
 | Tipo            | Água                                                                                        |
@@ -38,11 +38,11 @@
 | De bruços       | No próximo turno do seu oponente, este Pokémon recebe 10 pontos de dano a menos de ataques. |
 | De lado         |                                                                                             |
 
-[Shell Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
+[Investida de Carapaça](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard02.webp)
 
-#### Spinning Attack
+#### Ataque Giratório
 
-| Nome            | Spinning Attack                             |
+| Nome            | Ataque Giratório                            |
 | --------------- | ------------------------------------------- |
 | Japonês         | かいてんアタック                                    |
 | Tipo            | Água                                        |
@@ -57,11 +57,11 @@
 | De bruços       | Este ataque causa 20 pontos de dano a mais. |
 | De lado         | Este ataque causa 20 pontos de dano a mais. |
 
-[Spinning Attack](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
+[Ataque Giratório](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Chance de Evolução!
 
-| Nome            | Evolution Chance!                                                                                          |
+| Nome            | Chance de Evolução!                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
 | Japonês         | 進化チャンス！                                                                                                    |
 | Tipo            | Evolução                                                                                                   |
@@ -76,13 +76,13 @@
 | De bruços       |                                                                                                            |
 | De lado         |                                                                                                            |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
+[Chance de Evolução!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
 ### Cartas de Wartortle
 
-#### Wave Splash
+#### Onda Borrifante
 
-| Nome            | Wave Splash                                 |
+| Nome            | Onda Borrifante                             |
 | --------------- | ------------------------------------------- |
 | Japonês         | スプラッシュ                                      |
 | Tipo            | Água                                        |
@@ -97,11 +97,11 @@
 | De bruços       |                                             |
 | De lado         | Este ataque causa 30 pontos de dano a mais. |
 
-[Wave Splash](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
+[Onda Borrifante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
 
-#### Shell Press
+#### Prensa de Carapaça
 
-| Nome            | Shell Press                                                                                 |
+| Nome            | Prensa de Carapaça                                                                          |
 | --------------- | ------------------------------------------------------------------------------------------- |
 | Japonês         | こうらプレス                                                                                      |
 | Tipo            | Água                                                                                        |
@@ -116,11 +116,11 @@
 | De bruços       | No próximo turno do seu oponente, este Pokémon recebe 30 pontos de dano a menos de ataques. |
 | De lado         |                                                                                             |
 
-[Shell Press](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
+[Prensa de Carapaça](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard02.webp)
 
-#### Aqua Tail
+#### Aqua Cauda
 
-| Nome            | Aqua Tail                                   |
+| Nome            | Aqua Cauda                                  |
 | --------------- | ------------------------------------------- |
 | Japonês         | アクアテール                                      |
 | Tipo            | Água                                        |
@@ -135,11 +135,11 @@
 | De bruços       | Este ataque causa 30 pontos de dano a mais. |
 | De lado         |                                             |
 
-[Aqua Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
+[Aqua Cauda](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Chance de Evolução!
 
-| Nome            | Evolution Chance!                                                                                          |
+| Nome            | Chance de Evolução!                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
 | Japonês         | 進化チャンス！                                                                                                    |
 | Tipo            | Evolução                                                                                                   |
@@ -154,13 +154,13 @@
 | De bruços       |                                                                                                            |
 | De lado         |                                                                                                            |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
+[Chance de Evolução!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 
 ### Cartas de Blastoise
 
-#### Shell Strike ?
+#### Golpe de Carapaça ?
 
-| Nome            | Shell Strike ?                                                                              |
+| Nome            | Golpe de Carapaça ?                                                                         |
 | --------------- | ------------------------------------------------------------------------------------------- |
 | Japonês         | こうらストライク                                                                                    |
 | Tipo            | Água                                                                                        |
@@ -175,11 +175,11 @@
 | De bruços       |                                                                                             |
 | De lado         | No próximo turno do seu oponente, este Pokémon recebe 30 pontos de dano a menos de ataques. |
 
-[Shell Strike](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
+[Golpe de Carapaça](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard01.webp)
 
-#### Double Launcher
+#### Lançador Duplo
 
-| Nome            | Double Launcher                                                                          |
+| Nome            | Lançador Duplo                                                                           |
 | --------------- | ---------------------------------------------------------------------------------------- |
 | Japonês         | ダブルランチャー                                                                                 |
 | Tipo            | Água                                                                                     |
@@ -194,11 +194,11 @@
 | De bruços       | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 50 pontos de dano a mais. |
 | De lado         |                                                                                          |
 
-[Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
+[Lançador Duplo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 
-#### Hydroanger ?
+#### Hidroira ?
 
-| Nome            | Hydroanger ?                                                                      |
+| Nome            | Hidroira ?                                                                        |
 | --------------- | --------------------------------------------------------------------------------- |
 | Japonês         | ハイドロアンガー                                                                          |
 | Tipo            | Água                                                                              |
@@ -213,11 +213,11 @@
 | De bruços       | Se este Pokémon tiver 50 PS ou menos, este ataque causa 80 pontos de dano a mais. |
 | De lado         |                                                                                   |
 
-[Hydroanger](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
+[Hidroira](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
 
-#### Torrent Shelter ?
+#### Abrigo Torrente ?
 
-| Nome            | Torrent Shelter ?                                                                                                           |
+| Nome            | Abrigo Torrente ?                                                                                                           |
 | --------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | Japonês         | げきりゅうシェルター                                                                                                                  |
 | Tipo            | Água                                                                                                                        |
@@ -232,11 +232,11 @@
 | De bruços       | No próximo turno do seu oponente, este Pokémon recebe 10 pontos de dano a menos de ataques para cada Energia {W} produzida. |
 | De lado         |                                                                                                                             |
 
-[Torrent Shelter](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
+[Abrigo Torrente](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
 
-#### Focus Blast
+#### Explosão Focalizada
 
-| Nome            | Focus Blast                                 |
+| Nome            | Explosão Focalizada                         |
 | --------------- | ------------------------------------------- |
 | Japonês         | きあいだま                                       |
 | Tipo            | Lutador                                     |
@@ -251,4 +251,4 @@
 | De bruços       | Este ataque não faz nada.                   |
 | De lado         | Este ataque não faz nada.                   |
 
-[Focus Blast](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard05.webp)
+[Explosão Focalizada](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard05.webp)

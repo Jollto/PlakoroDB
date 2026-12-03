@@ -99,20 +99,20 @@
 
 #### Cauda Furacão ?
 
-| Nome            | Cauda Furacão ?                                                                                          |
-| --------------- | -------------------------------------------------------------------------------------------------------- |
-| Japonês         | ハリケーンテール                                                                                         |
-| Tipo            | Elétrico                                                                                                 |
-| Código          | STW11-006                                                                                                |
-| Pokémon         | Dragonite                                                                                                |
-| Energia         | {L}{L}{C}{C}                                                                                             |
-| Dano            | 20                                                                                                       |
-| Efeito          | Role o seu Charakoro 3 vezes.                                                                            |
-| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
-| De ponta-cabeça |                                                                                                          |
-| De costas       |                                                                                                          |
-| De bruços       |                                                                                                          |
-| De lado         | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
+| Nome            | Cauda Furacão ?                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Japonês         | ハリケーンテール                                                                         |
+| Tipo            | Elétrico                                                                                 |
+| Código          | STW11-006                                                                                |
+| Pokémon         | Dragonite                                                                                |
+| Energia         | {L}{L}{C}{C}                                                                             |
+| Dano            | 20                                                                                       |
+| Efeito          | Role o seu Charakoro 3 vezes.                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                          |
+| De costas       |                                                                                          |
+| De bruços       |                                                                                          |
+| De lado         | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
 
 [Cauda Furacão](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 
@@ -137,9 +137,9 @@
 
 ### Promo
 
-#### Storm Call ?
+#### Chamado da Tempestade ?
 
-| Nome            | Storm Call ?                                      |
+| Nome            | Chamado da Tempestade ?                           |
 | --------------- | ------------------------------------------------- |
 | Japonês         | ストームコール                                    |
 | Tipo            | Dragão                                            |
@@ -154,4 +154,4 @@
 | De bruços       |                                                   |
 | De lado         |                                                   |
 
-[Storm Call](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)
+[Chamado da Tempestade](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)

@@ -137,9 +137,9 @@
 
 ### Promo
 
-#### Roccia notturna ?
+#### Roccia Notturna ?
 
-| Nome           | Roccia notturna ?                                                  |
+| Nome           | Roccia Notturna ?                                                  |
 | -------------- | ------------------------------------------------------------------ |
 | Giapponese     | ナイトロック                                                       |
 | Tipo           | Buio                                                               |
@@ -154,4 +154,4 @@
 | Prono          |                                                                    |
 | Sui fianchi    |                                                                    |
 
-[Roccia notturna](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260930/img03.webp)
+[Roccia Notturna](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260930/img03.webp)

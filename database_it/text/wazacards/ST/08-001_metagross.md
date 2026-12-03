@@ -137,9 +137,9 @@
 
 ### Promo
 
-#### Artiglio d'acciaio ?
+#### Artiglio d'Acciaio ?
 
-| Nome           | Artiglio d'acciaio ? |
+| Nome           | Artiglio d'Acciaio ? |
 | -------------- | -------------------- |
 | Giapponese     | こうてつのツメ       |
 | Tipo           | Acciaio              |
@@ -154,4 +154,4 @@
 | Prono          |                      |
 | Sui fianchi    |                      |
 
-[Artiglio d'acciaio](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260930/img04.webp)
+[Artiglio d'Acciaio](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260930/img04.webp)

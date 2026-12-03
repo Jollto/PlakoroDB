@@ -139,19 +139,19 @@
 
 #### Canção Sonolenta
 
-| Nome            | Canção Sonolenta                                                                     |
-| --------------- | ------------------------------------------------------------------------------------ |
-| Japonês         | スリーピーソング                                                                     |
-| Tipo            | Voador                                                                               |
-| Código          | PRW03-1-08                                                                           |
-| Pokémon         | Altaria                                                                              |
-| Energia         | {Y}{Y}{Y}                                                                            |
-| Dano            | 20                                                                                   |
-| Efeito          |                                                                                      |
-| Em pé           | On the opponent's next turn, if the Charakoro rolls {do}{s1}{s2}, that attack fails. |
-| De ponta-cabeça |                                                                                      |
-| De costas       | On the opponent's next turn, if the Charakoro rolls {do}{s1}{s2}, that attack fails. |
-| De bruços       |                                                                                      |
-| De lado         |                                                                                      |
+| Nome            | Canção Sonolenta                                                                        |
+| --------------- | --------------------------------------------------------------------------------------- |
+| Japonês         | スリーピーソング                                                                        |
+| Tipo            | Voador                                                                                  |
+| Código          | PRW03-1-08                                                                              |
+| Pokémon         | Altaria                                                                                 |
+| Energia         | {Y}{Y}{Y}                                                                               |
+| Dano            | 20                                                                                      |
+| Efeito          |                                                                                         |
+| Em pé           | No próximo turno do oponente, se o Charakoro dele cair {do}{s1}{s2}, esse ataque falha. |
+| De ponta-cabeça |                                                                                         |
+| De costas       | No próximo turno do oponente, se o Charakoro dele cair {do}{s1}{s2}, esse ataque falha. |
+| De bruços       |                                                                                         |
+| De lado         |                                                                                         |
 
 [Canção Sonolenta](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)

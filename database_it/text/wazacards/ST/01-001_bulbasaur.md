@@ -137,9 +137,9 @@
 
 ### Promo
 
-#### Tempesta aromatica ?
+#### Tempesta Aromatica ?
 
-| Nome           | Tempesta aromatica ?           |
+| Nome           | Tempesta Aromatica ?           |
 | -------------- | ------------------------------ |
 | Giapponese     | アロマストーム                 |
 | Tipo           | Erba                           |
@@ -154,4 +154,4 @@
 | Prono          |                                |
 | Sui fianchi    |                                |
 
-[Tempesta aromatica](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260717_01/img01.webp)
+[Tempesta Aromatica](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260717_01/img01.webp)

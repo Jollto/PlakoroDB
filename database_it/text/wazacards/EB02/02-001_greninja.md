@@ -21,9 +21,9 @@
 
 [Cascata](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard01.webp)
 
-#### Taglio mutevole ?
+#### Taglio Mutevole ?
 
-| Nome           | Taglio mutevole ?                                                                            |
+| Nome           | Taglio Mutevole ?                                                                            |
 | -------------- | -------------------------------------------------------------------------------------------- |
 | Giapponese     | へんげぎり                                                                                   |
 | Tipo           | Acqua                                                                                        |
@@ -38,7 +38,7 @@
 | Prono          |                                                                                              |
 | Sui fianchi    | Scegli 1 dei tuoi dadi energia e sostituisci quanti gettoni vuoi. (Usa gettoni che hai già.) |
 
-[Taglio mutevole](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard02.webp)
+[Taglio Mutevole](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard02.webp)
 
 #### Acqualame
 
@@ -116,9 +116,9 @@
 
 [Pistolacqua](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard06.webp)
 
-#### Taglio nebbioso
+#### Taglio Nebbioso
 
-| Nome           | Taglio nebbioso |
+| Nome           | Taglio Nebbioso |
 | -------------- | --------------- |
 | Giapponese     | かすみぎり      |
 | Tipo           | Acqua           |
@@ -133,11 +133,11 @@
 | Prono          |                 |
 | Sui fianchi    |                 |
 
-[Taglio nebbioso](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard07.webp)
+[Taglio Nebbioso](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard07.webp)
 
-#### Tecnica clone ?
+#### Tecnica Clone ?
 
-| Nome           | Tecnica clone ?                                        |
+| Nome           | Tecnica Clone ?                                        |
 | -------------- | ------------------------------------------------------ |
 | Giapponese     | ぶんしんのじゅつ                                       |
 | Tipo           | Acqua                                                  |
@@ -152,7 +152,7 @@
 | Prono          |                                                        |
 | Sui fianchi    | +40 danni per ogni PokéDice riuscito con questa mossa. |
 
-[Tecnica clone](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard08.webp)
+[Tecnica Clone](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_wazacard08.webp)
 
 #### Apripista
 

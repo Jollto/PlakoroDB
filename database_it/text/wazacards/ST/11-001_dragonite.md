@@ -78,9 +78,9 @@
 
 [Calciorullo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard04.webp)
 
-#### Pressa ?
+#### Pressa di Squame ?
 
-| Nome           | Pressa ?                                                                            |
+| Nome           | Pressa di Squame ?                                                                  |
 | -------------- | ----------------------------------------------------------------------------------- |
 | Giapponese     | スケイルプレス                                                                      |
 | Tipo           | Acqua                                                                               |
@@ -95,11 +95,11 @@
 | Prono          |                                                                                     |
 | Sui fianchi    |                                                                                     |
 
-[Pressa](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard05.webp)
+[Pressa di Squame](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard05.webp)
 
-#### Coda uragano
+#### Coda Uragano
 
-| Nome           | Coda uragano                                           |
+| Nome           | Coda Uragano                                           |
 | -------------- | ------------------------------------------------------ |
 | Giapponese     | ハリケーンテール                                       |
 | Tipo           | Elettro                                                |
@@ -114,7 +114,7 @@
 | Prono          |                                                        |
 | Sui fianchi    | +20 danni per ogni PokéDice riuscito con questa mossa. |
 
-[Coda uragano](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
+[Coda Uragano](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 
 #### Extrarapido
 

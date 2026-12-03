@@ -80,9 +80,9 @@
 
 ### Carte Wartortle
 
-#### Schizzi d'onda
+#### Schizzi d'Onda
 
-| Nome           | Schizzi d'onda |
+| Nome           | Schizzi d'Onda |
 | -------------- | -------------- |
 | Giapponese     | スプラッシュ   |
 | Tipo           | Acqua          |
@@ -97,7 +97,7 @@
 | Prono          |                |
 | Sui fianchi    | +30 danni.     |
 
-[Schizzi d'onda](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
+[Schizzi d'Onda](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard01.webp)
 
 #### Schiacciaguscio
 
@@ -143,7 +143,7 @@
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | Giapponese     | 進化チャンス!                                                                                                                 |
 | Tipo           | Evoluzione                                                                                                                    |
-| Codice         | ESW03-004                                                                                                                     |
+| Codice         | ESW03-008                                                                                                                     |
 | Pokémon        | Wartortle→Blastoise                                                                                                           |
 | Energia        |                                                                                                                               |
 | Danni          |                                                                                                                               |
@@ -198,20 +198,20 @@
 
 #### Idrofuria
 
-| Nome           | Idrofuria                                    |
-| -------------- | -------------------------------------------- |
-| Giapponese     | ハイドロアンガー                             |
-| Tipo           | Acqua                                        |
-| Codice         | ESW03-011                                    |
-| Pokémon        | Blastoise                                    |
-| Energia        | {W}{W}{W}{W}{W}{W}                           |
-| Danni          | 40                                           |
-| Effetto        |                                              |
-| In Piedi       | Se questo Pokémon ha 50 HP o meno: +80 danni |
-| A testa in giù |                                              |
-| Supino         | Se questo Pokémon ha 50 HP o meno: +80 danni |
-| Prono          | Se questo Pokémon ha 50 HP o meno: +80 danni |
-| Sui fianchi    |                                              |
+| Nome           | Idrofuria                                     |
+| -------------- | --------------------------------------------- |
+| Giapponese     | ハイドロアンガー                              |
+| Tipo           | Acqua                                         |
+| Codice         | ESW03-011                                     |
+| Pokémon        | Blastoise                                     |
+| Energia        | {W}{W}{W}{W}{W}{W}                            |
+| Danni          | 40                                            |
+| Effetto        |                                               |
+| In Piedi       | Se questo Pokémon ha 50 HP o meno: +80 danni. |
+| A testa in giù |                                               |
+| Supino         | Se questo Pokémon ha 50 HP o meno: +80 danni. |
+| Prono          | Se questo Pokémon ha 50 HP o meno: +80 danni. |
+| Sui fianchi    |                                               |
 
 [Idrofuria](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
 

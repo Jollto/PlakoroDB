@@ -666,4 +666,4 @@
 
 |   Q   | Due to a Charakoro effect, I would like to swap out my custom chips during a battle. <br>In this case, is it possible to swap any faces other than the custom chips? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | No, you can't.<br>![Swapping custom chips during battle](../../extras/icons/faq/img_customchips.webp)                                                                |
+|   A   | No, you can't. <br>![Swapping custom chips during battle](../../extras/icons/faq/img_customchips.webp)                                                               |

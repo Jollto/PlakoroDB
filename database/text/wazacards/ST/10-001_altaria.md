@@ -154,4 +154,4 @@
 | Down      |                                                                                      |
 | Sideways  |                                                                                      |
 
-[Sleepy Song](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)
+[Sleepy Song](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20261130/img02.webp)

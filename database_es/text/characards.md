@@ -214,7 +214,7 @@
 
 ## Caja de Exploración 1
 
-### [Pinsir](../cards/characards/EBC01-001_pinsir.png)
+### [Pinsir](../cards/characards/EB01/EBC01-001_pinsir.png)
 
 | Nombre    | Pinsir    |
 | --------- | --------- |
@@ -225,7 +225,7 @@
 
 [Pinsir](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/03/img_characard.webp)
 
-### [Moltres](../cards/characards/EBC01-002_moltres.png)
+### [Moltres](../cards/characards/EB01/EBC01-002_moltres.png)
 
 | Nombre    | Moltres   |
 | --------- | --------- |
@@ -236,7 +236,7 @@
 
 [Moltres](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/06/img_characard.webp)
 
-### [Articuno](../cards/characards/EBC01-003_articuno.png)
+### [Articuno](../cards/characards/EB01/EBC01-003_articuno.png)
 
 | Nombre    | Articuno  |
 | --------- | --------- |

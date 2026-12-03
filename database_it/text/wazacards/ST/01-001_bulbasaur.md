@@ -78,9 +78,9 @@
 
 [Laccioerboso](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st01/01/img_wazacard04.webp)
 
-#### Assalto
+#### Carica Avventata
 
-| Nome           | Assalto                                |
+| Nome           | Carica Avventata                       |
 | -------------- | -------------------------------------- |
 | Giapponese     | とつげき                               |
 | Tipo           | Erba                                   |
@@ -95,7 +95,7 @@
 | Prono          | Anche questo Pokémon subisce 30 danni. |
 | Sui fianchi    |                                        |
 
-[Assalto](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st01/01/img_wazacard05.webp)
+[Carica Avventata](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st01/01/img_wazacard05.webp)
 
 #### Gigassorbimento
 

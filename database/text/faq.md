@@ -32,10 +32,10 @@
 
 #### 5
 
-|   Q   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Chansey's move "Chance Tackle". <br>The Enekoro roll succeeded, and the Charakoro roll was {s1}. <br>After that, if I reroll the Charakoro due to the "Chance Tackle" Charakoro effect and I roll {ba}, can I deal damage? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   A   | Yes, you can. <br>With the "Chance Tackle" Charakoro effect, you can disregard the result of the 1st Charakoro roll you made and roll again, and calculate damage based on the direction of the reroll.                                                                                                                   |
-|   R   | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                                                                |
+|   Q   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Chansey's move "Pound". <br>The Enekoro roll succeeded, and the Charakoro roll was {s1}. <br>After that, if I reroll the Charakoro due to the "Chance Tackle" Charakoro effect, the move Chansey used on the previous turn, and I roll {ba}, can I deal damage? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | Yes, you can. <br>With the "Chance Tackle" Charakoro effect, you can disregard the result of the 1st Charakoro roll you made and roll again, and calculate damage based on the direction of the reroll.                                                                                                                                                        |
+|   R   | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Pound](/database/cards/wazacards/EB02/02-006_chansey/EBW02-051.png)<br>[Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                             |
 
 #### 6
 
@@ -666,6 +666,4 @@
 
 |   Q   | Due to a Charakoro effect, I would like to swap out my custom chips during a battle. <br>In this case, is it possible to swap any faces other than the custom chips? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | No, you can't.                                                                                                                                                       |
-
-![](../extras/icons/faq/img_customchips.webp)
+|   A   | No, you can't.<br>![Swapping custom chips during battle](../../extras/icons/faq/img_customchips.webp)                                                                |

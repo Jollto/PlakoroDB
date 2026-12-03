@@ -31,6 +31,7 @@ def symbols(original_text):
     text = re.sub(r"<[^>]+/landscape01.webp[^>]+>", "{s1}", text)
     text = re.sub(r"<[^>]+/landscape02.webp[^>]+>", "{s2}", text)
 
+    text = re.sub(r"<img[^>]+(\/faq\/.+?.webp)[^>]+alt=\"(.+?)\"[^>]+>", r"![\2](icons\1)", text)
     return text    
 
 

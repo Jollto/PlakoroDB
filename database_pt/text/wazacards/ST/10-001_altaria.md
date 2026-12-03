@@ -143,7 +143,7 @@
 | --------------- | --------------------------------------------------------------------------------------- |
 | Japonês         | スリーピーソング                                                                        |
 | Tipo            | Voador                                                                                  |
-| Código          | PRW03-1-08                                                                              |
+| Código          | PRW03-2-08                                                                              |
 | Pokémon         | Altaria                                                                                 |
 | Energia         | {Y}{Y}{Y}                                                                               |
 | Dano            | 20                                                                                      |
@@ -154,4 +154,4 @@
 | De bruços       |                                                                                         |
 | De lado         |                                                                                         |
 
-[Canção Sonolenta](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)
+[Canção Sonolenta](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20261130/img02.webp)

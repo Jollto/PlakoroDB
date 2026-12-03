@@ -143,7 +143,7 @@
 | ----------- | --------------------------------------------------------------------------------------- |
 | Japonés     | スリーピーソング                                                                        |
 | Tipo        | Volador                                                                                 |
-| Código      | PRW03-1-08                                                                              |
+| Código      | PRW03-2-08                                                                              |
 | Pokémon     | Altaria                                                                                 |
 | Energía     | {Y}{Y}{Y}                                                                               |
 | Daño        | 20                                                                                      |
@@ -154,4 +154,4 @@
 | Boca abajo  |                                                                                         |
 | De lado     |                                                                                         |
 
-[Canción Adormecedora](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)
+[Canción Adormecedora](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20261130/img02.webp)

@@ -2,9 +2,9 @@
 
 ### Cartas de Charmander
 
-#### Burn
+#### Queimar
 
-| Nome            | Burn                                        |
+| Nome            | Queimar                                     |
 | --------------- | ------------------------------------------- |
 | Japonês         | もやす                                         |
 | Tipo            | Fogo                                        |
@@ -19,11 +19,11 @@
 | De bruços       |                                             |
 | De lado         |                                             |
 
-[Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard01.webp)
+[Queimar](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard01.webp)
 
-#### Fire Claws
+#### Garras de Fogo
 
-| Nome            | Fire Claws                                  |
+| Nome            | Garras de Fogo                              |
 | --------------- | ------------------------------------------- |
 | Japonês         | ほのおのツメ                                      |
 | Tipo            | Fogo                                        |
@@ -38,11 +38,11 @@
 | De bruços       | Este ataque causa 20 pontos de dano a mais. |
 | De lado         |                                             |
 
-[Fire Claws](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
+[Garras de Fogo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
 
-#### Heat Tackle
+#### Golpe de Colisão Aquecido
 
-| Nome            | Heat Tackle                                      |
+| Nome            | Golpe de Colisão Aquecido                        |
 | --------------- | ------------------------------------------------ |
 | Japonês         | ヒートタックル                                          |
 | Tipo            | Fogo                                             |
@@ -57,11 +57,11 @@
 | De bruços       | Este Pokémon causa 20 pontos de dano a si mesmo. |
 | De lado         |                                                  |
 
-[Heat Tackle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
+[Golpe de Colisão Aquecido](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Chance de Evolução!
 
-| Nome            | Evolution Chance!                                                                                          |
+| Nome            | Chance de Evolução!                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
 | Japonês         | 進化チャンス！                                                                                                    |
 | Tipo            | Evolução                                                                                                   |
@@ -76,13 +76,13 @@
 | De bruços       |                                                                                                            |
 | De lado         |                                                                                                            |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
+[Chance de Evolução!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
 
 ### Cartas de Charmeleon
 
-#### Steady Firebreathing
+#### Hálito de Fogo Constante
 
-| Nome            | Steady Firebreathing                        |
+| Nome            | Hálito de Fogo Constante                    |
 | --------------- | ------------------------------------------- |
 | Japonês         | ひをはく                                        |
 | Tipo            | Fogo                                        |
@@ -97,11 +97,11 @@
 | De bruços       |                                             |
 | De lado         |                                             |
 
-[Steady Firebreathing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
+[Hálito de Fogo Constante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard01.webp)
 
-#### Cinder Cloud ?
+#### Cortina de Fumaça Quente ?
 
-| Nome            | Cinder Cloud ?                                                                      |
+| Nome            | Cortina de Fumaça Quente ?                                                          |
 | --------------- | ----------------------------------------------------------------------------------- |
 | Japonês         | あついえんまく                                                                             |
 | Tipo            | Fogo                                                                                |
@@ -116,11 +116,11 @@
 | De bruços       |                                                                                     |
 | De lado         | No próximo turno do oponente, se o Charakoro dele cair {hs}{do}, esse ataque falha. |
 
-[Cinder Cloud](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
+[Cortina de Fumaça Quente](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
-#### Flare Tail
+#### Cauda Flamejante
 
-| Nome            | Flare Tail                                  |
+| Nome            | Cauda Flamejante                            |
 | --------------- | ------------------------------------------- |
 | Japonês         | フレアテール                                      |
 | Tipo            | Fogo                                        |
@@ -135,11 +135,11 @@
 | De bruços       | Este ataque não faz nada.                   |
 | De lado         |                                             |
 
-[Flare Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard03.webp)
+[Cauda Flamejante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard03.webp)
 
-#### Evolution Chance!
+#### Chance de Evolução!
 
-| Nome            | Evolution Chance!                                                                                          |
+| Nome            | Chance de Evolução!                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
 | Japonês         | 進化チャンス！                                                                                                    |
 | Tipo            | Evolução                                                                                                   |
@@ -154,13 +154,13 @@
 | De bruços       |                                                                                                            |
 | De lado         |                                                                                                            |
 
-[Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
+[Chance de Evolução!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
 
 ### Cartas de Charizard
 
-#### Flame Acceleration
+#### Aceleração Flamejante
 
-| Nome            | Flame Acceleration                                |
+| Nome            | Aceleração Flamejante                             |
 | --------------- | ------------------------------------------------- |
 | Japonês         | フレイムアクセル                                          |
 | Tipo            | Fogo                                              |
@@ -175,7 +175,7 @@
 | De bruços       | No seu próximo turno, você rola 2 Enekoro a mais. |
 | De lado         |                                                   |
 
-[Flame Acceleration](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard01.webp)
+[Aceleração Flamejante](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard01.webp)
 
 #### Asa de Fogo
 
@@ -194,7 +194,7 @@
 | De bruços       |                                                  |
 | De lado         | Este ataque causa 40 pontos de dano a mais.      |
 
-[Fire Wing](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
+[Asa de Fogo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard02.webp)
 
 #### Tempestade de Chamas ?
 
@@ -213,11 +213,11 @@
 | De bruços       |                                                                      |
 | De lado         | Este ataque causa 10 pontos de dano para cada Energia {R} produzida. |
 
-[Flare Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
+[Tempestade de Chamas](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 
-#### Blast Burn
+#### Queimadura Explosiva
 
-| Nome            | Blast Burn                                   |
+| Nome            | Queimadura Explosiva                         |
 | --------------- | -------------------------------------------- |
 | Japonês         | ブラストバーン                                      |
 | Tipo            | Fogo                                         |
@@ -232,7 +232,7 @@
 | De bruços       |                                              |
 | De lado         |                                              |
 
-[Blast Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
+[Queimadura Explosiva](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
 
 #### Soco Trovoada
 
@@ -251,4 +251,4 @@
 | De bruços       |                                             |
 | De lado         | Este ataque causa 30 pontos de dano a mais. |
 
-[Thunder Punch](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)
+[Soco Trovoada](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard05.webp)

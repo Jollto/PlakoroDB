@@ -1,0 +1,95 @@
+\documentclass[a4paper]{article}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage[
+    a4paper,
+    margin=0pt
+]{geometry}
+\usetikzlibrary{matrix,calc}
+\input{../../../../commands.tex}
+
+\begin{document}
+\cardpage{
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC01-001_bulbasaur.png}         \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/01-001_bulbasaur/PRW01-1-08.png}  \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/01-001_bulbasaur/STW01-001.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/01-001_bulbasaur/STW01-002.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/01-001_bulbasaur/STW01-003.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/01-001_bulbasaur/STW01-004.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/01-001_bulbasaur/STW01-005.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/01-001_bulbasaur/STW01-006.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/01-001_bulbasaur/STW01-007.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-001.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-002.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-003.png}    \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-004.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC01-002_ivysaur.png}           \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-005.png}    \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-006.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-007.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-008.png}    \& \\
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC01-003_venusaur.png}          \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-009.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-010.png}    \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-011.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-012.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/01-001_venusaur/ESW01-013.png}    \& \\
+}
+
+\newpage
+\cardpage{
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC02-001_charmander.png}        \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/02-001_charmander/PRW01-2-08.png} \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/02-001_charmander/STW02-001.png}  \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/02-001_charmander/STW02-002.png}  \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/02-001_charmander/STW02-003.png}  \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/02-001_charmander/STW02-004.png}  \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/02-001_charmander/STW02-005.png}  \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/02-001_charmander/STW02-006.png}  \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/02-001_charmander/STW02-007.png}  \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-001.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-002.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-003.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-004.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC02-002_charmeleon.png}        \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-005.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-006.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-007.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-008.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC02-003_charizard.png}         \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-009.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-010.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-011.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-012.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/02-001_charizard/ESW02-013.png}   \& \\
+}
+
+\newpage
+\cardpage{
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC03-001_squirtle.png}          \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/03-001_squirtle/PRW01-3-08.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/03-001_squirtle/STW03-001.png}    \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/03-001_squirtle/STW03-002.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/03-001_squirtle/STW03-003.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/03-001_squirtle/STW03-004.png}    \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/03-001_squirtle/STW03-005.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/03-001_squirtle/STW03-006.png}    \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ST/03-001_squirtle/STW03-007.png}    \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-001.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-002.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-003.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-004.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC03-002_wartortle.png}         \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-005.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-006.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-007.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-008.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../characards/ES/ESC03-003_blastoise.png}         \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-009.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-010.png}   \& \\
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-011.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-012.png}   \&
+    \includegraphics[width=6cm,height=3cm]{../../wazacards/ES/03-001_blastoise/ESW03-013.png}   \& \\
+}
+
+\end{document}

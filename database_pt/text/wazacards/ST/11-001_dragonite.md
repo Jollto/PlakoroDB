@@ -143,7 +143,7 @@
 | --------------- | ------------------------------------------------- |
 | Japonês         | ストームコール                                    |
 | Tipo            | Dragão                                            |
-| Código          | PRW03-2-08                                        |
+| Código          | PRW03-3-08                                        |
 | Pokémon         | Dragonite                                         |
 | Energia         | {W}{W}{L}{L}                                      |
 | Dano            | 30                                                |
@@ -154,4 +154,4 @@
 | De bruços       |                                                   |
 | De lado         |                                                   |
 
-[Chamado da Tempestade](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)
+[Chamado da Tempestade](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20261130/img03.webp)

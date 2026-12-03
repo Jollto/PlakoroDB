@@ -1,4 +1,4 @@
-## Charizard Evolution Set
+## Evolution Set de Charizard
 
 ### Cartas de Charmander
 
@@ -6,7 +6,7 @@
 
 | Nome            | Burn                                        |
 | --------------- | ------------------------------------------- |
-| Japonês         | もやす                                      |
+| Japonês         | もやす                                         |
 | Tipo            | Fogo                                        |
 | Código          | ESW02-001                                   |
 | Pokémon         | Charmander                                  |
@@ -25,7 +25,7 @@
 
 | Nome            | Fire Claws                                  |
 | --------------- | ------------------------------------------- |
-| Japonês         | ほのおのツメ                                |
+| Japonês         | ほのおのツメ                                      |
 | Tipo            | Fogo                                        |
 | Código          | ESW02-002                                   |
 | Pokémon         | Charmander                                  |
@@ -44,7 +44,7 @@
 
 | Nome            | Heat Tackle                                      |
 | --------------- | ------------------------------------------------ |
-| Japonês         | ヒートタックル                                   |
+| Japonês         | ヒートタックル                                          |
 | Tipo            | Fogo                                             |
 | Código          | ESW02-003                                        |
 | Pokémon         | Charmander                                       |
@@ -61,30 +61,30 @@
 
 #### Evolution Chance!
 
-| Nome            | Evolution Chance!                                                                                                |
-| --------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonês         | 進化チャンス！                                                                                                   |
-| Tipo            | Evolution                                                                                                        |
-| Código          | ESW02-004                                                                                                        |
-| Pokémon         | Charmander→Charmeleon                                                                                            |
-| Energia         |                                                                                                                  |
-| Dano            |                                                                                                                  |
-| Efeito          | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| Em pé           | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De ponta-cabeça |                                                                                                                  |
-| De costas       |                                                                                                                  |
-| De bruços       |                                                                                                                  |
-| De lado         |                                                                                                                  |
+| Nome            | Evolution Chance!                                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------------------------- |
+| Japonês         | 進化チャンス！                                                                                                    |
+| Tipo            | Evolução                                                                                                   |
+| Código          | ESW02-004                                                                                                  |
+| Pokémon         | Charmander→Charmeleon                                                                                      |
+| Energia         |                                                                                                            |
+| Dano            |                                                                                                            |
+| Efeito          | Role o Evokoro e o Charakoro ao mesmo tempo. Se cair {E}, você evolui! Além disso, seus PS aumentam em 30! |
+| Em pé           | Jogue mais 1 turno. (Mesmo que a evolução falhe.)                                                          |
+| De ponta-cabeça |                                                                                                            |
+| De costas       |                                                                                                            |
+| De bruços       |                                                                                                            |
+| De lado         |                                                                                                            |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard04.webp)
 
-### Charmeleon Cards
+### Cartas de Charmeleon
 
 #### Steady Firebreathing
 
 | Nome            | Steady Firebreathing                        |
 | --------------- | ------------------------------------------- |
-| Japonês         | ひをはく                                    |
+| Japonês         | ひをはく                                        |
 | Tipo            | Fogo                                        |
 | Código          | ESW02-005                                   |
 | Pokémon         | Charmeleon                                  |
@@ -101,20 +101,20 @@
 
 #### Cinder Cloud ?
 
-| Nome            | Cinder Cloud ?                                                                   |
-| --------------- | -------------------------------------------------------------------------------- |
-| Japonês         | あついえんまく                                                                   |
-| Tipo            | Fogo                                                                             |
-| Código          | ESW02-006                                                                        |
-| Pokémon         | Charmeleon                                                                       |
-| Energia         | {R}{R}{R}{R}                                                                     |
-| Dano            | 30                                                                               |
-| Efeito          |                                                                                  |
-| Em pé           | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
-| De ponta-cabeça |                                                                                  |
-| De costas       |                                                                                  |
-| De bruços       |                                                                                  |
-| De lado         | On the opponent's next turn, if the Charakoro rolls {hs}{do}, that attack fails. |
+| Nome            | Cinder Cloud ?                                                                      |
+| --------------- | ----------------------------------------------------------------------------------- |
+| Japonês         | あついえんまく                                                                             |
+| Tipo            | Fogo                                                                                |
+| Código          | ESW02-006                                                                           |
+| Pokémon         | Charmeleon                                                                          |
+| Energia         | {R}{R}{R}{R}                                                                        |
+| Dano            | 30                                                                                  |
+| Efeito          |                                                                                     |
+| Em pé           | No próximo turno do oponente, se o Charakoro dele cair {hs}{do}, esse ataque falha. |
+| De ponta-cabeça |                                                                                     |
+| De costas       |                                                                                     |
+| De bruços       |                                                                                     |
+| De lado         | No próximo turno do oponente, se o Charakoro dele cair {hs}{do}, esse ataque falha. |
 
 [Cinder Cloud](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard02.webp)
 
@@ -122,7 +122,7 @@
 
 | Nome            | Flare Tail                                  |
 | --------------- | ------------------------------------------- |
-| Japonês         | フレアテール                                |
+| Japonês         | フレアテール                                      |
 | Tipo            | Fogo                                        |
 | Código          | ESW02-007                                   |
 | Pokémon         | Charmeleon                                  |
@@ -139,30 +139,30 @@
 
 #### Evolution Chance!
 
-| Nome            | Evolution Chance!                                                                                                |
-| --------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonês         | 進化チャンス！                                                                                                   |
-| Tipo            | Evolution                                                                                                        |
-| Código          | ESW02-008                                                                                                        |
-| Pokémon         | Charmeleon→Charizard                                                                                             |
-| Energia         |                                                                                                                  |
-| Dano            |                                                                                                                  |
-| Efeito          | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| Em pé           | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De ponta-cabeça |                                                                                                                  |
-| De costas       |                                                                                                                  |
-| De bruços       |                                                                                                                  |
-| De lado         |                                                                                                                  |
+| Nome            | Evolution Chance!                                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------------------------- |
+| Japonês         | 進化チャンス！                                                                                                    |
+| Tipo            | Evolução                                                                                                   |
+| Código          | ESW02-008                                                                                                  |
+| Pokémon         | Charmeleon→Charizard                                                                                       |
+| Energia         |                                                                                                            |
+| Dano            |                                                                                                            |
+| Efeito          | Role o Evokoro e o Charakoro ao mesmo tempo. Se cair {E}, você evolui! Além disso, seus PS aumentam em 30! |
+| Em pé           | Jogue mais 1 turno. (Mesmo que a evolução falhe.)                                                          |
+| De ponta-cabeça |                                                                                                            |
+| De costas       |                                                                                                            |
+| De bruços       |                                                                                                            |
+| De lado         |                                                                                                            |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_wazacard04.webp)
 
-### Charizard Cards
+### Cartas de Charizard
 
 #### Flame Acceleration
 
 | Nome            | Flame Acceleration                                |
 | --------------- | ------------------------------------------------- |
-| Japonês         | フレイムアクセル                                  |
+| Japonês         | フレイムアクセル                                          |
 | Tipo            | Fogo                                              |
 | Código          | ESW02-009                                         |
 | Pokémon         | Charizard                                         |
@@ -181,7 +181,7 @@
 
 | Nome            | Asa de Fogo                                      |
 | --------------- | ------------------------------------------------ |
-| Japonês         | ほのおのつばさ                                   |
+| Japonês         | ほのおのつばさ                                          |
 | Tipo            | Fogo                                             |
 | Código          | ESW02-010                                        |
 | Pokémon         | Charizard                                        |
@@ -200,7 +200,7 @@
 
 | Nome            | Tempestade de Chamas ?                                               |
 | --------------- | -------------------------------------------------------------------- |
-| Japonês         | フレアストーム                                                       |
+| Japonês         | フレアストーム                                                              |
 | Tipo            | Fogo                                                                 |
 | Código          | ESW02-011                                                            |
 | Pokémon         | Charizard                                                            |
@@ -217,20 +217,20 @@
 
 #### Blast Burn
 
-| Nome            | Blast Burn                        |
-| --------------- | --------------------------------- |
-| Japonês         | ブラストバーン                    |
-| Tipo            | Fogo                              |
-| Código          | ESW02-012                         |
-| Pokémon         | Charizard                         |
-| Energia         | {R}{R}{R}{R}{R}{R}{R}{R}          |
-| Dano            | 100                               |
-| Efeito          |                                   |
-| Em pé           | This attack does 100 more damage. |
-| De ponta-cabeça |                                   |
-| De costas       | This attack does 100 more damage. |
-| De bruços       |                                   |
-| De lado         |                                   |
+| Nome            | Blast Burn                                   |
+| --------------- | -------------------------------------------- |
+| Japonês         | ブラストバーン                                      |
+| Tipo            | Fogo                                         |
+| Código          | ESW02-012                                    |
+| Pokémon         | Charizard                                    |
+| Energia         | {R}{R}{R}{R}{R}{R}{R}{R}                     |
+| Dano            | 100                                          |
+| Efeito          |                                              |
+| Em pé           | Este ataque causa 100 pontos de dano a mais. |
+| De ponta-cabeça |                                              |
+| De costas       | Este ataque causa 100 pontos de dano a mais. |
+| De bruços       |                                              |
+| De lado         |                                              |
 
 [Blast Burn](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard04.webp)
 
@@ -238,7 +238,7 @@
 
 | Nome            | Soco Trovoada                               |
 | --------------- | ------------------------------------------- |
-| Japonês         | かみなりパンチ                              |
+| Japonês         | かみなりパンチ                                     |
 | Tipo            | Elétrico                                    |
 | Código          | ESW02-013                                   |
 | Pokémon         | Charizard                                   |

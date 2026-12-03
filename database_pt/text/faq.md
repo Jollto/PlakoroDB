@@ -32,10 +32,10 @@
 
 #### 5
 
-|           P          | Enquanto o efeito de Charakoro do golpe "Voo Fofinho" da Altaria do oponente estava ativo, usei o golpe "Investida Oportuna" da Chansey. <br>A rolagem de Enekoro foi bem-sucedida, e a rolagem de Charakoro deu {s1}. <br>Depois disso, se eu rolar o Charakoro de novo pelo efeito de Charakoro de "Investida Oportuna" e sair {ba}, posso causar dano? |
-| :------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|           R          | Sim, pode. <br>Com o efeito de Charakoro de "Investida Oportuna", você pode desconsiderar o resultado da 1ª rolagem de Charakoro e rolar de novo, calculando o dano pela orientação da nova rolagem.                                                                                                                                                      |
-| Ref. | [Voo Fofinho](/database_pt/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                                                                                                                       |
+|           P          | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Chansey's move "Pound". <br>A rolagem de Enekoro foi bem-sucedida, e a rolagem de Charakoro deu {s1}. <br>After that, if I reroll the Charakoro due to the "Chance Tackle" Charakoro effect, the move Chansey used on the previous turn, and I roll {ba}, can I deal damage? |
+| :------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|           R          | Sim, pode. <br>Com o efeito de Charakoro de "Investida Oportuna", você pode desconsiderar o resultado da 1ª rolagem de Charakoro e rolar de novo, calculando o dano pela orientação da nova rolagem.                                                                                                                                                                        |
+| Ref. | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Pound](/database/cards/wazacards/EB02/02-006_chansey/EBW02-051.png)<br>[Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                                                                          |
 
 #### 6
 
@@ -666,6 +666,4 @@
 
 |  P  | Por causa de um efeito de Charakoro, quero trocar minhas peças personalizadas durante a batalha. <br>Nesse caso, é possível trocar alguma face que não seja das peças personalizadas? |
 | :-: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  R  | Não, não pode.                                                                                                                                                                        |
-
-![](../extras/icons/faq/img_customchips.webp)
+|  R  | No, you can't.<br>![Swapping custom chips during battle](../../extras/icons/faq/img_customchips.webp)                                                                                 |

@@ -247,7 +247,7 @@
 
 [Articuno](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/04/img_characard.webp)
 
-### [Zapdos](../cards/characards/EBC01-004_zapdos.png)
+### [Zapdos](../cards/characards/EB01/EBC01-004_zapdos.png)
 
 | Nombre    | Zapdos    |
 | --------- | --------- |
@@ -258,7 +258,7 @@
 
 [Zapdos](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/05/img_characard.webp)
 
-### [Onix](../cards/characards/EBC01-005_onix.png)
+### [Onix](../cards/characards/EB01/EBC01-005_onix.png)
 
 | Nombre    | Onix      |
 | --------- | --------- |
@@ -269,7 +269,7 @@
 
 [Onix](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/02/img_characard.webp)
 
-### [Grimer](../cards/characards/EBC01-006_grimer.png)
+### [Grimer](../cards/characards/EB01/EBC01-006_grimer.png)
 
 | Nombre    | Grimer    |
 | --------- | --------- |
@@ -282,7 +282,7 @@
 
 ## Caja de Exploración 2
 
-### [Greninja](../cards/characards/EBC02-001_greninja.png)
+### [Greninja](../cards/characards/EB02/EBC02-001_greninja.png)
 
 | Nombre    | Greninja  |
 | --------- | --------- |
@@ -293,7 +293,7 @@
 
 [Greninja](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_characard.webp)
 
-### [Tinkatink](../cards/characards/EBC02-002_tinkatink.png)
+### [Tinkatink](../cards/characards/EB02/EBC02-002_tinkatink.png)
 
 | Nombre    | Tinkatink |
 | --------- | --------- |
@@ -304,7 +304,7 @@
 
 [Tinkatink](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/02/img_characard.webp)
 
-### [Sableye](../cards/characards/EBC02-003_sableye.png)
+### [Sableye](../cards/characards/EB02/EBC02-003_sableye.png)
 
 | Nombre    | Sableye   |
 | --------- | --------- |
@@ -315,7 +315,7 @@
 
 [Sableye](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/03/img_characard.webp)
 
-### [Aggron](../cards/characards/EBC02-004_aggron.png)
+### [Aggron](../cards/characards/EB02/EBC02-004_aggron.png)
 
 | Nombre    | Aggron    |
 | --------- | --------- |
@@ -326,7 +326,7 @@
 
 [Aggron](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/04/img_characard.webp)
 
-### [Rayquaza](../cards/characards/EBC02-005_rayquaza.png)
+### [Rayquaza](../cards/characards/EB02/EBC02-005_rayquaza.png)
 
 | Nombre    | Rayquaza  |
 | --------- | --------- |
@@ -337,7 +337,7 @@
 
 [Rayquaza](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/05/img_characard.webp)
 
-### [Chansey](../cards/characards/EBC02-006_chansey.png)
+### [Chansey](../cards/characards/EB02/EBC02-006_chansey.png)
 
 | Nombre    | Chansey   |
 | --------- | --------- |

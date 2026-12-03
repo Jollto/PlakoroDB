@@ -137,9 +137,9 @@
 
 ### Promo
 
-#### Storm Call ?
+#### Chamado da Tempestade ?
 
-| Nome            | Storm Call ?                                                      |
+| Nome            | Chamado da Tempestade ?                                           |
 | --------------- | ----------------------------------------------------------------- |
 | Japonês         | ストームコール                                                           |
 | Tipo            | Dragão                                                            |
@@ -154,4 +154,4 @@
 | De bruços       |                                                                   |
 | De lado         |                                                                   |
 
-[Storm Call](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)
+[Chamado da Tempestade](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)

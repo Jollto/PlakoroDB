@@ -1,4 +1,4 @@
-## Blastoise Evolution Set
+## Evolution Set de Blastoise
 
 ### Cartas de Squirtle
 
@@ -61,24 +61,24 @@
 
 #### Evolution Chance!
 
-| Nome            | Evolution Chance!                                                                                                |
-| --------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonês         | 進化チャンス！                                                                                                          |
-| Tipo            | Evolution                                                                                                        |
-| Código          | ESW03-004                                                                                                        |
-| Pokémon         | Squirtle→Wartortle                                                                                               |
-| Energia         |                                                                                                                  |
-| Dano            |                                                                                                                  |
-| Efeito          | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| Em pé           | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De ponta-cabeça |                                                                                                                  |
-| De costas       |                                                                                                                  |
-| De bruços       |                                                                                                                  |
-| De lado         |                                                                                                                  |
+| Nome            | Evolution Chance!                                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------------------------- |
+| Japonês         | 進化チャンス！                                                                                                    |
+| Tipo            | Evolução                                                                                                   |
+| Código          | ESW03-004                                                                                                  |
+| Pokémon         | Squirtle→Wartortle                                                                                         |
+| Energia         |                                                                                                            |
+| Dano            |                                                                                                            |
+| Efeito          | Role o Evokoro e o Charakoro ao mesmo tempo. Se cair {E}, você evolui! Além disso, seus PS aumentam em 30! |
+| Em pé           | Jogue mais 1 turno. (Mesmo que a evolução falhe.)                                                          |
+| De ponta-cabeça |                                                                                                            |
+| De costas       |                                                                                                            |
+| De bruços       |                                                                                                            |
+| De lado         |                                                                                                            |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/01/img_wazacard04.webp)
 
-### Wartortle Cards
+### Cartas de Wartortle
 
 #### Wave Splash
 
@@ -139,24 +139,24 @@
 
 #### Evolution Chance!
 
-| Nome            | Evolution Chance!                                                                                                |
-| --------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japonês         | 進化チャンス！                                                                                                          |
-| Tipo            | Evolution                                                                                                        |
-| Código          | ESW03-008                                                                                                        |
-| Pokémon         | Wartortle→Blastoise                                                                                              |
-| Energia         |                                                                                                                  |
-| Dano            |                                                                                                                  |
-| Efeito          | Roll the Evokoro and the Charakoro at the same time. If you roll {E}, you evolve! Plus, your HP increases by 30! |
-| Em pé           | Take 1 more turn. (Even if the evolution fails.)                                                                 |
-| De ponta-cabeça |                                                                                                                  |
-| De costas       |                                                                                                                  |
-| De bruços       |                                                                                                                  |
-| De lado         |                                                                                                                  |
+| Nome            | Evolution Chance!                                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------------------------- |
+| Japonês         | 進化チャンス！                                                                                                    |
+| Tipo            | Evolução                                                                                                   |
+| Código          | ESW03-008                                                                                                  |
+| Pokémon         | Wartortle→Blastoise                                                                                        |
+| Energia         |                                                                                                            |
+| Dano            |                                                                                                            |
+| Efeito          | Role o Evokoro e o Charakoro ao mesmo tempo. Se cair {E}, você evolui! Além disso, seus PS aumentam em 30! |
+| Em pé           | Jogue mais 1 turno. (Mesmo que a evolução falhe.)                                                          |
+| De ponta-cabeça |                                                                                                            |
+| De costas       |                                                                                                            |
+| De bruços       |                                                                                                            |
+| De lado         |                                                                                                            |
 
 [Evolution Chance!](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_wazacard04.webp)
 
-### Blastoise Cards
+### Cartas de Blastoise
 
 #### Shell Strike ?
 
@@ -179,58 +179,58 @@
 
 #### Double Launcher
 
-| Nome            | Double Launcher                                                         |
-| --------------- | ----------------------------------------------------------------------- |
-| Japonês         | ダブルランチャー                                                                |
-| Tipo            | Água                                                                    |
-| Código          | ESW03-010                                                               |
-| Pokémon         | Blastoise                                                               |
-| Energia         | {W}{W}{W}{W}{W}                                                         |
-| Dano            |                                                                         |
-| Efeito          | Role o seu Charakoro 2 vezes.                                           |
-| Em pé           | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| De ponta-cabeça |                                                                         |
-| De costas       | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| De bruços       | Each time the Charakoro roll succeeds, this attack does 50 more damage. |
-| De lado         |                                                                         |
+| Nome            | Double Launcher                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Japonês         | ダブルランチャー                                                                                 |
+| Tipo            | Água                                                                                     |
+| Código          | ESW03-010                                                                                |
+| Pokémon         | Blastoise                                                                                |
+| Energia         | {W}{W}{W}{W}{W}                                                                          |
+| Dano            |                                                                                          |
+| Efeito          | Role o seu Charakoro 2 vezes.                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 50 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                          |
+| De costas       | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 50 pontos de dano a mais. |
+| De bruços       | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 50 pontos de dano a mais. |
+| De lado         |                                                                                          |
 
 [Double Launcher](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard02.webp)
 
 #### Hydroanger ?
 
-| Nome            | Hydroanger ?                                                                  |
-| --------------- | ----------------------------------------------------------------------------- |
-| Japonês         | ハイドロアンガー                                                                      |
-| Tipo            | Água                                                                          |
-| Código          | ESW03-011                                                                     |
-| Pokémon         | Blastoise                                                                     |
-| Energia         | {W}{W}{W}{W}{W}{W}                                                            |
-| Dano            | 40                                                                            |
-| Efeito          |                                                                               |
-| Em pé           | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| De ponta-cabeça |                                                                               |
-| De costas       | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| De bruços       | If this Pokémon has 50 or less HP remaining, this attack does 80 more damage. |
-| De lado         |                                                                               |
+| Nome            | Hydroanger ?                                                                      |
+| --------------- | --------------------------------------------------------------------------------- |
+| Japonês         | ハイドロアンガー                                                                          |
+| Tipo            | Água                                                                              |
+| Código          | ESW03-011                                                                         |
+| Pokémon         | Blastoise                                                                         |
+| Energia         | {W}{W}{W}{W}{W}{W}                                                                |
+| Dano            | 40                                                                                |
+| Efeito          |                                                                                   |
+| Em pé           | Se este Pokémon tiver 50 PS ou menos, este ataque causa 80 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                   |
+| De costas       | Se este Pokémon tiver 50 PS ou menos, este ataque causa 80 pontos de dano a mais. |
+| De bruços       | Se este Pokémon tiver 50 PS ou menos, este ataque causa 80 pontos de dano a mais. |
+| De lado         |                                                                                   |
 
 [Hydroanger](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard03.webp)
 
 #### Torrent Shelter ?
 
-| Nome            | Torrent Shelter ?                                                                                              |
-| --------------- | -------------------------------------------------------------------------------------------------------------- |
-| Japonês         | げきりゅうシェルター                                                                                                     |
-| Tipo            | Água                                                                                                           |
-| Código          | ESW03-012                                                                                                      |
-| Pokémon         | Blastoise                                                                                                      |
-| Energia         | {C}{C}{C}{C}{C}{C}{C}                                                                                          |
-| Dano            | 40                                                                                                             |
-| Efeito          |                                                                                                                |
-| Em pé           | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| De ponta-cabeça |                                                                                                                |
-| De costas       | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| De bruços       | During your opponent's next turn, this Pokémon takes 10 less damage from attacks for each {W} energy produced. |
-| De lado         |                                                                                                                |
+| Nome            | Torrent Shelter ?                                                                                                           |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Japonês         | げきりゅうシェルター                                                                                                                  |
+| Tipo            | Água                                                                                                                        |
+| Código          | ESW03-012                                                                                                                   |
+| Pokémon         | Blastoise                                                                                                                   |
+| Energia         | {C}{C}{C}{C}{C}{C}{C}                                                                                                       |
+| Dano            | 40                                                                                                                          |
+| Efeito          |                                                                                                                             |
+| Em pé           | No próximo turno do seu oponente, este Pokémon recebe 10 pontos de dano a menos de ataques para cada Energia {W} produzida. |
+| De ponta-cabeça |                                                                                                                             |
+| De costas       | No próximo turno do seu oponente, este Pokémon recebe 10 pontos de dano a menos de ataques para cada Energia {W} produzida. |
+| De bruços       | No próximo turno do seu oponente, este Pokémon recebe 10 pontos de dano a menos de ataques para cada Energia {W} produzida. |
+| De lado         |                                                                                                                             |
 
 [Torrent Shelter](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_wazacard04.webp)
 

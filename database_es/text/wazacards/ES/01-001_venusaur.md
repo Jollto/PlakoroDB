@@ -6,7 +6,7 @@
 
 | Nombre      | Garfio                                  |
 | ----------- | --------------------------------------- |
-| Japonés     | ひっかける                              |
+| Japonés     | ひっかける                                   |
 | Tipo        |                                         |
 | Código      | ESW01-001                               |
 | Pokémon     | Bulbasaur                               |
@@ -25,7 +25,7 @@
 
 | Nombre      | Minidrenaje                             |
 | ----------- | --------------------------------------- |
-| Japonés     | プチドレイン                            |
+| Japonés     | プチドレイン                                  |
 | Tipo        | Planta                                  |
 | Código      | ESW01-002                               |
 | Pokémon     | Bulbasaur                               |
@@ -44,7 +44,7 @@
 
 | Nombre      | Bomba Germen                            |
 | ----------- | --------------------------------------- |
-| Japonés     | タネばくだん                            |
+| Japonés     | タネばくだん                                  |
 | Tipo        | Planta                                  |
 | Código      | ESW01-003                               |
 | Pokémon     | Bulbasaur                               |
@@ -63,7 +63,7 @@
 
 | Nombre      | ¡Evolución!                                                                                        |
 | ----------- | -------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                     |
+| Japonés     | 進化チャンス！                                                                                            |
 | Tipo        | Evolución                                                                                          |
 | Código      | ESW01-004                                                                                          |
 | Pokémon     | Bulbasaur→Ivysaur                                                                                  |
@@ -84,7 +84,7 @@
 
 | Nombre      | Placaje Hoja ?                          |
 | ----------- | --------------------------------------- |
-| Japonés     | リーフタックル                          |
+| Japonés     | リーフタックル                                 |
 | Tipo        | Planta                                  |
 | Código      | ESW01-005                               |
 | Pokémon     | Ivysaur                                 |
@@ -103,7 +103,7 @@
 
 | Nombre      | Somnífero                                                                               |
 | ----------- | --------------------------------------------------------------------------------------- |
-| Japonés     | ねむりごな                                                                              |
+| Japonés     | ねむりごな                                                                                   |
 | Tipo        | Planta                                                                                  |
 | Código      | ESW01-006                                                                               |
 | Pokémon     | Ivysaur                                                                                 |
@@ -122,7 +122,7 @@
 
 | Nombre      | Megaagotar                              |
 | ----------- | --------------------------------------- |
-| Japonés     | メガドレイン                            |
+| Japonés     | メガドレイン                                  |
 | Tipo        | Planta                                  |
 | Código      | ESW01-007                               |
 | Pokémon     | Ivysaur                                 |
@@ -141,7 +141,7 @@
 
 | Nombre      | ¡Evolución!                                                                                        |
 | ----------- | -------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                     |
+| Japonés     | 進化チャンス！                                                                                            |
 | Tipo        | Evolución                                                                                          |
 | Código      | ESW01-008                                                                                          |
 | Pokémon     | Ivysaur→Venusaur                                                                                   |
@@ -162,7 +162,7 @@
 
 | Nombre      | Robaenergía                                                                 |
 | ----------- | --------------------------------------------------------------------------- |
-| Japonés     | パワードレイン                                                              |
+| Japonés     | パワードレイン                                                                     |
 | Tipo        | Planta                                                                      |
 | Código      | ESW01-009                                                                   |
 | Pokémon     | Venusaur                                                                    |
@@ -181,7 +181,7 @@
 
 | Nombre      | Fotosíntesis                                |
 | ----------- | ------------------------------------------- |
-| Japonés     | こうごうせい                                |
+| Japonés     | こうごうせい                                      |
 | Tipo        | Planta                                      |
 | Código      | ESW01-010                                   |
 | Pokémon     | Venusaur                                    |
@@ -200,7 +200,7 @@
 
 | Nombre      | Lluevehojas                             |
 | ----------- | --------------------------------------- |
-| Japonés     | リーフストーム                          |
+| Japonés     | リーフストーム                                 |
 | Tipo        | Planta                                  |
 | Código      | ESW01-011                               |
 | Pokémon     | Venusaur                                |
@@ -219,7 +219,7 @@
 
 | Nombre      | Tornado de Flores ?                                                    |
 | ----------- | ---------------------------------------------------------------------- |
-| Japonés     | ブロッサムトルネード                                                   |
+| Japonés     | ブロッサムトルネード                                                             |
 | Tipo        | Planta                                                                 |
 | Código      | ESW01-012                                                              |
 | Pokémon     | Venusaur                                                               |
@@ -238,7 +238,7 @@
 
 | Nombre      | Látigo Venenoso ?                                                                        |
 | ----------- | ---------------------------------------------------------------------------------------- |
-| Japonés     | ポイズンウィップ                                                                         |
+| Japonés     | ポイズンウィップ                                                                                 |
 | Tipo        | Siniestro                                                                                |
 | Código      | ESW01-013                                                                                |
 | Pokémon     | Venusaur                                                                                 |

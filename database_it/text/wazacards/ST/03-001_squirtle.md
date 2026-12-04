@@ -116,9 +116,9 @@
 
 [Idrofuria](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st03/01/img_wazacard06.webp)
 
-#### Colpo fango
+#### Colpodifango
 
-| Nome           | Colpo fango    |
+| Nome           | Colpodifango   |
 | -------------- | -------------- |
 | Giapponese     | マッドショット |
 | Tipo           | Lotta          |
@@ -133,13 +133,13 @@
 | Prono          |                |
 | Sui fianchi    | +30 danni.     |
 
-[Colpo Fango](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st03/01/img_wazacard07.webp)
+[Colpodifango](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st03/01/img_wazacard07.webp)
 
 ### Promo
 
-#### Guscio duro ?
+#### Guscio Duro ?
 
-| Nome           | Guscio duro ?                                                                       |
+| Nome           | Guscio Duro ?                                                                       |
 | -------------- | ----------------------------------------------------------------------------------- |
 | Giapponese     | カチカチこうら                                                                      |
 | Tipo           | Acqua                                                                               |

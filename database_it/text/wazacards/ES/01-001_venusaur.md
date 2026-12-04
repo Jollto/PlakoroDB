@@ -158,9 +158,9 @@
 
 ### Carte Venusaur
 
-#### AspiraVita
+#### Rodiforza
 
-| Nome           | AspiraVita                                                         |
+| Nome           | Rodiforza                                                          |
 | -------------- | ------------------------------------------------------------------ |
 | Giapponese     | パワードレイン                                                     |
 | Tipo           | Erba                                                               |
@@ -175,7 +175,7 @@
 | Prono          |                                                                    |
 | Sui fianchi    | Nel prossimo turno dell'avversario, lancia 2 dadi energia in meno. |
 
-[AspiraVita](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
+[Rodiforza](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_wazacard01.webp)
 
 #### Sintesi
 

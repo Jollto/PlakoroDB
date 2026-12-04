@@ -137,9 +137,9 @@
 
 ### Promo
 
-#### Fiamma crescente ?
+#### Fiamma Crescente ?
 
-| Nome           | Fiamma crescente ?                                     |
+| Nome           | Fiamma Crescente ?                                     |
 | -------------- | ------------------------------------------------------ |
 | Giapponese     | フレイムアップ                                         |
 | Tipo           | Fuoco                                                  |
@@ -154,4 +154,4 @@
 | Prono          |                                                        |
 | Sui fianchi    |                                                        |
 
-[Fiamma crescente](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260717_01/img02.webp)
+[Fiamma Crescente](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20260717_01/img02.webp)

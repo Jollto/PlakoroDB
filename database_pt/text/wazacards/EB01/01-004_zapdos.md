@@ -42,20 +42,20 @@
 
 #### Investida Voltaica ?
 
-| Nome            | Investida Voltaica ?                                                                                     |
-| --------------- | -------------------------------------------------------------------------------------------------------- |
-| Japonês         | ボルトラッシュ                                                                                           |
-| Tipo            | Elétrico                                                                                                 |
-| Código          | EBW01-033                                                                                                |
-| Pokémon         | Zapdos                                                                                                   |
-| Energia         | {L}{L}{L}{L}                                                                                             |
-| Dano            | 10                                                                                                       |
-| Efeito          | Role o seu Charakoro 3 vezes.                                                                            |
-| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 30 pontos de dano a mais. |
-| De ponta-cabeça |                                                                                                          |
-| De costas       |                                                                                                          |
-| De bruços       |                                                                                                          |
-| De lado         | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 30 pontos de dano a mais. |
+| Nome            | Investida Voltaica ?                                                                     |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Japonês         | ボルトラッシュ                                                                           |
+| Tipo            | Elétrico                                                                                 |
+| Código          | EBW01-033                                                                                |
+| Pokémon         | Zapdos                                                                                   |
+| Energia         | {L}{L}{L}{L}                                                                             |
+| Dano            | 10                                                                                       |
+| Efeito          | Role o seu Charakoro 3 vezes.                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 30 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                          |
+| De costas       |                                                                                          |
+| De bruços       |                                                                                          |
+| De lado         | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 30 pontos de dano a mais. |
 
 [Investida Voltaica](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/05/img_wazacard03.webp)
 
@@ -99,20 +99,20 @@
 
 #### Trovão Duplo ?
 
-| Nome            | Trovão Duplo ?                                                                                           |
-| --------------- | -------------------------------------------------------------------------------------------------------- |
-| Japonês         | ダブルサンダー                                                                                           |
-| Tipo            | Elétrico                                                                                                 |
-| Código          | EBW01-036                                                                                                |
-| Pokémon         | Zapdos                                                                                                   |
-| Energia         | {L}                                                                                                      |
-| Dano            |                                                                                                          |
-| Efeito          | Role o seu Charakoro 2 vezes.                                                                            |
-| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
-| De ponta-cabeça |                                                                                                          |
-| De costas       | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
-| De bruços       | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
-| De lado         |                                                                                                          |
+| Nome            | Trovão Duplo ?                                                                           |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Japonês         | ダブルサンダー                                                                           |
+| Tipo            | Elétrico                                                                                 |
+| Código          | EBW01-036                                                                                |
+| Pokémon         | Zapdos                                                                                   |
+| Energia         | {L}                                                                                      |
+| Dano            |                                                                                          |
+| Efeito          | Role o seu Charakoro 2 vezes.                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                          |
+| De costas       | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
+| De bruços       | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
+| De lado         |                                                                                          |
 
 [Trovão Duplo](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/05/img_wazacard06.webp)
 

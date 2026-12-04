@@ -51,11 +51,11 @@
 | Energia        | {D}{D}{D}                                                                                              |
 | Danni          | 30                                                                                                     |
 | Effetto        |                                                                                                        |
-| In Piedi       | Se nel tuo turno precedente “Velenogas” ha superato il tiro di energia: Questo Pokémon recupera 30 HP. |
+| In Piedi       | Se nel tuo turno precedente "Velenogas" ha superato il tiro di energia: Questo Pokémon recupera 30 HP. |
 | A testa in giù |                                                                                                        |
-| Supino         | Se nel tuo turno precedente “Velenogas” ha superato il tiro di energia: Questo Pokémon recupera 30 HP. |
+| Supino         | Se nel tuo turno precedente "Velenogas" ha superato il tiro di energia: Questo Pokémon recupera 30 HP. |
 | Prono          |                                                                                                        |
-| Sui fianchi    | Se nel tuo turno precedente “Velenogas” ha superato il tiro di energia: Questo Pokémon recupera 30 HP. |
+| Sui fianchi    | Se nel tuo turno precedente "Velenogas" ha superato il tiro di energia: Questo Pokémon recupera 30 HP. |
 
 [Cura Tossica](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/01/img_wazacard03.webp)
 
@@ -127,10 +127,10 @@
 | Energia        | {D}{D}{D}                                                                          |
 | Danni          | 30                                                                                 |
 | Effetto        |                                                                                    |
-| In Piedi       | Se nel tuo turno precedente “Velenogas” ha superato il tiro di energia: +30 danni. |
+| In Piedi       | Se nel tuo turno precedente "Velenogas" ha superato il tiro di energia: +30 danni. |
 | A testa in giù |                                                                                    |
-| Supino         | Se nel tuo turno precedente “Velenogas” ha superato il tiro di energia: +30 danni. |
-| Prono          | Se nel tuo turno precedente “Velenogas” ha superato il tiro di energia: +30 danni. |
+| Supino         | Se nel tuo turno precedente "Velenogas" ha superato il tiro di energia: +30 danni. |
+| Prono          | Se nel tuo turno precedente "Velenogas" ha superato il tiro di energia: +30 danni. |
 | Sui fianchi    |                                                                                    |
 
 [Bomba Tossica](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/01/img_wazacard08.webp)

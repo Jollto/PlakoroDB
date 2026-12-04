@@ -143,7 +143,7 @@
 | ----------- | -------------------------------------------------------------------- |
 | Japonés     | ストームコール                                                       |
 | Tipo        | Dragón                                                               |
-| Código      | PRW03-2-08                                                           |
+| Código      | PRW03-3-08                                                           |
 | Pokémon     | Dragonite                                                            |
 | Energía     | {W}{W}{L}{L}                                                         |
 | Daño        | 30                                                                   |
@@ -154,4 +154,4 @@
 | Boca abajo  |                                                                      |
 | De lado     |                                                                      |
 
-[Llamada Tormenta](https://www.bandai-tabletop-games.com/images/banners/8f926d3c-a8a3-4819-90b9-0a7c2fe4f711.png)
+[Llamada Tormenta](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20261130/img03.webp)

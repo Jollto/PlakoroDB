@@ -4,164 +4,164 @@
 
 #### 1
 
-|   P   | I used Dragonite's move "Dragon Blast". <br>The Enekoro roll was {W}{L}, {W}{L}, {W}{L}, and the Charakoro roll was {hs}. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | 60 pontos de dano.                                                                                                                                                              |
-| Ref.  | [Dragon Blast](/database/cards/wazacards/ST/11-001_dragonite/STW11-004.png)                                                                                                     |
+|   P   | Usei o golpe "Explosão do Dragão" do Dragonite. <br>A rolagem de Enekoro deu {W}{L}, {W}{L}, {W}{L}, e a rolagem de Charakoro deu {hs}. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 60 pontos de dano.                                                                                                                                                                            |
+| Ref.  | [Explosão do Dragão](/database_pt/cards/wazacards/ST/11-001_dragonite/STW11-004.png)                                                                                                          |
 
 #### 2
 
-|   P   | I used Dragonite's move "Scale Press". <br>The Enekoro roll was {W}{L}, {L}{L}, {W}, and the Charakoro roll was {hs}. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 30 pontos de dano.                                                                                                                                                          |
-| Ref.  | [Scale Press](/database/cards/wazacards/ST/11-001_dragonite/STW11-005.png)                                                                                                  |
+|   P   | Usei o golpe "Prensa de Escamas" do Dragonite. <br>A rolagem de Enekoro deu {W}{L}, {L}{L}, {W}, e a rolagem de Charakoro deu {hs}. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 30 pontos de dano.                                                                                                                                                                        |
+| Ref.  | [Prensa de Escamas](/database_pt/cards/wazacards/ST/11-001_dragonite/STW11-005.png)                                                                                                       |
 
 #### 3
 
-|   P   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Dragonite's move "Claw Slash". <br>The Enekoro roll succeeded, and the Charakoro roll was {s1}. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
-| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 0 pontos de dano. <br>Due to the "Fluffy Flight" Charakoro effect, since you rolled {s1} or {s2}, your opponent does not take damage from that move.                                                                                                 |
-| Ref.  | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Claw Slash](/database/cards/wazacards/ST/11-001_dragonite/STW11-002.png)                                                                                              |
+|   P   | Enquanto o efeito de Charakoro do golpe "Voo Fofinho" da Altaria do oponente estava ativo, usei o golpe "Golpe de Garra" do Dragonite. <br>A rolagem de Enekoro foi bem-sucedida, e a rolagem de Charakoro deu {s1}. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 0 pontos de dano. <br>Pelo efeito de Charakoro de "Voo Fofinho", como saiu {s1} ou {s2}, seu oponente não recebe dano desse golpe.                                                                                                                                         |
+| Ref.  | [Voo Fofinho](/database_pt/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Golpe de Garra](/database_pt/cards/wazacards/ST/11-001_dragonite/STW11-002.png)                                                                                                            |
 
 #### 4
 
-|   P   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Dragonite's move "Hurricane Tail". <br>The Enekoro roll succeeded, and the Charakoro rolls were {st}{st}{s1}. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 0 pontos de dano. <br>Due to the "Fluffy Flight" Charakoro effect, since you rolled {s1} or {s2} at least 1 time, your opponent does not take damage from that move.                                                                                               |
-| Ref.  | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Hurricane Tail](/database/cards/wazacards/ST/11-001_dragonite/STW11-006.png)                                                                                                        |
+|   P   | Enquanto o efeito de Charakoro do golpe "Voo Fofinho" da Altaria do oponente estava ativo, usei o golpe "Cauda Furacão" do Dragonite. <br>A rolagem de Enekoro foi bem-sucedida, e as rolagens de Charakoro deram {st}{st}{s1}. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   R   | 0 pontos de dano. <br>Pelo efeito de Charakoro de "Voo Fofinho", como saiu {s1} ou {s2} pelo menos 1 vez, seu oponente não recebe dano desse golpe.                                                                                                                                   |
+| Ref.  | [Voo Fofinho](/database_pt/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Cauda Furacão](/database_pt/cards/wazacards/ST/11-001_dragonite/STW11-006.png)                                                                                                                        |
 
 #### 5
 
-|   P   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Chansey's move "Chance Tackle". <br>The Enekoro roll succeeded, and the Charakoro roll was {s1}. <br>After that, if I reroll the Charakoro due to the "Chance Tackle" Charakoro effect and I roll {ba}, can I deal damage? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | Sim, pode. <br>With the "Chance Tackle" Charakoro effect, you can disregard the result of the 1st Charakoro roll you made and roll again, and calculate damage based on the direction of the reroll.                                                                                                                      |
-| Ref.  | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                                                                |
+|   P   | Enquanto o efeito de Charakoro do golpe "Voo Fofinho" da Altaria do oponente estava ativo, usei o golpe "Pancada" da Chansey. <br>A rolagem de Enekoro foi bem-sucedida, e a rolagem de Charakoro deu {s1}. <br>After that, if I reroll the Charakoro due to the "Chance Tackle" Charakoro effect, the move Chansey used on the previous turn, and I roll {ba}, can I deal damage? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Sim, pode. <br>Com o efeito de Charakoro de "Investida Oportuna", você pode desconsiderar o resultado da 1ª rolagem de Charakoro e rolar de novo, calculando o dano pela orientação da nova rolagem.                                                                                                                                                                               |
+| Ref.  | [Voo Fofinho](/database_pt/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Pancada](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-051.png)<br>[Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                                   |
 
 #### 6
 
-|   P   | While the Charakoro effect of Altaria's move "Fly" ({st}{s1}{s2}) was active, my opponent successfully passed the Enekoro and Charakoro rolls for Squirtle's move "Bubble Beam". <br>Nesse caso, quanto dano eu recebo? <br>Also, how many Enekoro can I roll on my next turn? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 0 pontos de dano. <br>Due to the "Fly" Charakoro effect, you don't take damage from that move. <br>However, since any other effects of attacks still happen, you will roll 1 Enekoro less next turn.                                                                           |
-| Ref.  | [Fly](/database/cards/wazacards/ST/10-001_altaria/STW10-005.png)<br>[Bubble Beam](/database/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                                  |
+|   P   | Enquanto o efeito de Charakoro do golpe "Voar" da Altaria ({st}{s1}{s2}) estava ativo, meu oponente foi bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Jato de Bolhas" do Squirtle. <br>Nesse caso, quanto dano eu recebo? <br>E quantos Enekoro posso rolar no meu próximo turno? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 0 pontos de dano. <br>Pelo efeito de Charakoro de "Voar", você não recebe dano desse golpe. <br>Mas, como os outros efeitos dos ataques ainda acontecem, você vai rolar 1 Enekoro a menos no próximo turno.                                                                                    |
+| Ref.  | [Voar](/database_pt/cards/wazacards/ST/10-001_altaria/STW10-005.png)<br>[Jato de Bolhas](/database_pt/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                                        |
 
 #### 7
 
-|   P   | Due to the Charakoro effect of Chansey's "Chance Tackle", next turn, I can reroll the Charakoro 1 time. <br>In this case, can I choose not to reroll it? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Sim, pode.                                                                                                                                               |
-| Ref.  | [Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                     |
+|   P   | Pelo efeito de Charakoro do golpe "Investida Oportuna" da Chansey, no próximo turno posso rolar o Charakoro de novo 1 vez. <br>Nesse caso, posso escolher não rolar de novo? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Sim, pode.                                                                                                                                                                   |
+| Ref.  | [Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                         |
 
 #### 8
 
-|   P   | Due to the Charakoro effect of Chansey's "Chance Tackle", next turn, I can reroll the Charakoro 2 times. <br>If I rerolled it once, can I choose not to reroll it the 2nd time? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | Sim, pode.                                                                                                                                                                      |
-| Ref.  | [Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                            |
+|   P   | Pelo efeito de Charakoro do golpe "Investida Oportuna" da Chansey, no próximo turno posso rolar o Charakoro de novo 2 vezes. <br>Se eu rolar de novo uma vez, posso escolher não rolar de novo pela 2ª vez? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Sim, pode.                                                                                                                                                                                                  |
+| Ref.  | [Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                        |
 
 #### 9
 
-|   P   | Due to the Charakoro effect of Chansey's "Chance Tackle", next turn, I can reroll the Charakoro 1 time. <br>No turno seguinte, meu oponente foi bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "De Ponta-Cabeça" do Gengar. <br>In this case, what will be the orientation of the Charakoro I roll and the one I reroll on my next turn, respectively? |
-| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | As the orientation of all the Charakoro rolled next turn will be {hs}, it will remain {hs} even if you reroll them.                                                                                                                                                                                                                                               |
-| Ref.  | [Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)<br>[De Ponta-Cabeça](/database_pt/cards/wazacards/ST/07-001_gengar/STW07-003.png)                                                                                                                                                                                            |
+|   P   | Pelo efeito de Charakoro do golpe "Investida Oportuna" da Chansey, no próximo turno posso rolar o Charakoro de novo 1 vez. <br>No turno seguinte, meu oponente foi bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "De Ponta-Cabeça" do Gengar. <br>Nesse caso, qual será a orientação do Charakoro que eu rolar e do que eu rolar de novo no meu próximo turno, respectivamente? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   R   | Como a orientação de todos os Charakoro rolados no próximo turno será {hs}, ela continua {hs} mesmo que você os role de novo.                                                                                                                                                                                                                                                               |
+| Ref.  | [Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)<br>[De Ponta-Cabeça](/database_pt/cards/wazacards/ST/07-001_gengar/STW07-003.png)                                                                                                                                                                                                                      |
 
 #### 10
 
-|   P   | Fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Instigar" do Sableye. <br>Can I choose the move my opponent used during their previous turn and make them use it again during their next turn? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | Não, não pode.                                                                                                                                                                                                |
-| Ref.  | [Instigar](/database_pt/cards/wazacards/EB02/02-003_sableye/EBW02-024.png)                                                                                                                                    |
+|   P   | Fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Instigar" do Sableye. <br>Posso escolher o golpe que meu oponente usou no turno anterior dele e fazê-lo usar esse golpe de novo no próximo turno dele? |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode.                                                                                                                                                                                                        |
+| Ref.  | [Instigar](/database_pt/cards/wazacards/EB02/02-003_sableye/EBW02-024.png)                                                                                                                                            |
 
 #### 11
 
-|   P   | Fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Flash de Joia" do Sableye. <br>On the opponent's next turn, if their move fails, do I still choose 2 Enekoro and have them roll them again? |
-| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Sim. You must choose 2 Enekoro and have them roll them again.                                                                                                                                              |
-| Ref.  | [Flash de Joia](/database_pt/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)                                                                                                                            |
+|   P   | Fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Flash de Joia" do Sableye. <br>No próximo turno do oponente, se o golpe dele falhar, ainda escolho 2 Enekoro e faço-o rolá-los de novo? |
+| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Sim. Você precisa escolher 2 Enekoro e fazê-lo rolá-los de novo.                                                                                                                                       |
+| Ref.  | [Flash de Joia](/database_pt/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)                                                                                                                        |
 
 #### 12
 
-|   P   | While the Charakoro effect of Sableye's move "Jewel Flash" was active, the Charakoro effect of the opponent's Charmander's move "Heat Up" meant that the opponent had 2 more Enekoro to roll on their next turn. <br>How is the effect "On the opponent's next turn, choose 2 rolled Enekoro, and have them roll them again." applied?                                                                                                                                                 |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | If your opponent only has 3 Enekoro, choose 2 of the 3 originally rolled Enekoro and have them roll them again. <br>Then, they reroll the Enekoro added due to the Charakoro effect. <br>All the Energy revealed during this process, including the first 3 Enekoro after rerolls and the 2 extra from the Charakoro effect, counts as the Energy produced this turn. <br>If additional Enekoro are added and rolled simultaneously, choose 2 rolled Enekoro and have them roll again. |
-| Ref.  | [Flash de Joia](/database_pt/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)<br>[Aquecimento](/database_pt/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                                                                                                                                                                                                      |
+|   P   | Enquanto o efeito de Charakoro do golpe "Flash de Joia" do Sableye estava ativo, o efeito de Charakoro do golpe "Aquecimento" do Charmander do oponente fez com que o oponente tivesse 2 Enekoro a mais para rolar no próximo turno dele. <br>Como funciona o efeito "No próximo turno do oponente, escolha 2 Enekoro rolados e faça-o rolá-los de novo."?                                                                                                                                                     |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Se o seu oponente tiver só 3 Enekoro, escolha 2 dos 3 Enekoro rolados originalmente e faça-o rolá-los de novo. <br>Depois, ele rola de novo os Enekoro adicionados pelo efeito de Charakoro. <br>Toda a Energia revelada nesse processo, incluindo os 3 primeiros Enekoro depois de rolados de novo e os 2 extras do efeito de Charakoro, conta como Energia produzida neste turno. <br>Se Enekoro adicionais forem adicionados e rolados ao mesmo tempo, escolha 2 Enekoro rolados e faça-o rolá-los de novo. |
+| Ref.  | [Flash de Joia](/database_pt/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)<br>[Aquecimento](/database_pt/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                                                                                                                                                                                                                              |
 
 #### 13
 
-|   P   | While the Charakoro effect of Sableye's move "Jewel Flash" was active, the Charakoro effect of the opponent's Pikachu's move "Thunderbolt" meant that the opponent had 2 Enekoro less to roll on their next turn. <br>How is the effect "On the opponent's next turn, choose 2 rolled Enekoro, and have them roll them again." applied? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | If there is only 1 Enekoro, choose that 1 Enekoro and have them roll it again. <br>(You can only reroll the die 1 time.)                                                                                                                                                                                                                |
-| Ref.  | [Jewel Flash](/database/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)<br>[Thunderbolt](/database/cards/wazacards/ST/04-001_pikachu/STW04-004.png)                                                                                                                                                                                  |
+|   P   | Enquanto o efeito de Charakoro do golpe "Flash de Joia" do Sableye estava ativo, o efeito de Charakoro do golpe "Relâmpago" do Pikachu do oponente fez com que o oponente tivesse 2 Enekoro a menos para rolar no próximo turno dele. <br>Como funciona o efeito "No próximo turno do oponente, escolha 2 Enekoro rolados e faça-o rolá-los de novo."? |
+| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Se houver só 1 Enekoro, escolha esse 1 Enekoro e faça-o rolá-lo de novo. <br>(Só é possível rolar o dado de novo 1 vez.)                                                                                                                                                                                                                               |
+| Ref.  | [Flash de Joia](/database_pt/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)<br>[Relâmpago](/database_pt/cards/wazacards/ST/04-001_pikachu/STW04-004.png)                                                                                                                                                                                           |
 
 #### 14
 
-|   P   | While the Charakoro effect of Aggron's move "Tyrant Shield" was active, my opponent successfully passed the Enekoro and Charakoro rolls for Mew's move "Psyshot", and I took 50 damage. <br>In this case, how much damage do I actually take? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 50 pontos de dano. <br>If the damage dealt by the opponent is 40 or less, you will not take any damage; however, if it is 50 or more, you will take the full amount of damage.                                                                |
-| Ref.  | [Escudo Tirano](/database_pt/cards/wazacards/EB02/02-004_aggron/EBW02-033.png)<br>[Tiro Psíquico](/database_pt/cards/wazacards/ST/06-001_mew/STW06-005.png)                                                                                   |
+|   P   | Enquanto o efeito de Charakoro do golpe "Escudo Tirano" do Aggron estava ativo, meu oponente foi bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Tiro Psíquico" do Mew, e eu recebi 50 pontos de dano. <br>Nesse caso, quanto dano eu recebo de fato? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 50 pontos de dano. <br>Se o dano causado pelo oponente for 40 ou menos, você não recebe dano nenhum; mas, se for 50 ou mais, você recebe o dano inteiro.                                                                                                         |
+| Ref.  | [Escudo Tirano](/database_pt/cards/wazacards/EB02/02-004_aggron/EBW02-033.png)<br>[Tiro Psíquico](/database_pt/cards/wazacards/ST/06-001_mew/STW06-005.png)                                                                                                      |
 
 #### 15
 
-|   P   | While the Charakoro effect of Aggron's move "Tyrant Shield" was active, I took 30 damage from my opponent's Lucario's move "Aura Jab". <br>In this case, how much damage do I actually take?                         |
+|   P   | Enquanto o efeito de Charakoro do golpe "Escudo Tirano" do Aggron estava ativo, recebi 30 pontos de dano do golpe "Soco Aura" do Lucario do meu oponente. <br>Nesse caso, quanto dano eu recebo de fato?             |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 50 pontos de dano. <br>As Aggron's weakness is Fighting-type attacks, the damage it takes is 30 + 20 = 50 damage. <br>In this case, as the damage taken will be 50 or more, you will take the full amount of damage. |
+|   R   | 50 pontos de dano. <br>Como a fraqueza do Aggron são ataques do tipo Lutador, o dano que ele recebe é 30 + 20 = 50 pontos de dano. <br>Nesse caso, como o dano recebido será 50 ou mais, você recebe o dano inteiro. |
 | Ref.  | [Escudo Tirano](/database_pt/cards/wazacards/EB02/02-004_aggron/EBW02-033.png)<br>[Soco Aura](/database_pt/cards/wazacards/ST/09-001_lucario/STW09-005.png)                                                          |
 
 #### 16
 
-|   P   | On the turn after my opponent failed a move, I successfully passed the Enekoro and Charakoro rolls for Aggron's move "Powerful Steel". <br>Nesse caso, quanto dano eu causo ao meu oponente? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 60 pontos de dano. <br>In addition to the 20 damage dealt by the move, as Aggron did not take any damage from a move during the opponent's previous turn, you deal an additional 40 damage.  |
-| Ref.  | [Aço Poderoso](/database_pt/cards/wazacards/EB02/02-004_aggron/EBW02-038.png)                                                                                                                |
+|   P   | No turno seguinte a uma falha de golpe do meu oponente, fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Aço Poderoso" do Aggron. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 60 pontos de dano. <br>Além dos 20 pontos de dano causados pelo golpe, como o Aggron não recebeu dano de nenhum golpe no turno anterior do oponente, você causa 40 pontos de dano adicionais.         |
+| Ref.  | [Aço Poderoso](/database_pt/cards/wazacards/EB02/02-004_aggron/EBW02-038.png)                                                                                                                         |
 
 #### 17
 
-|   P   | On the first turn of the match, I successfully passed the Enekoro and Charakoro rolls for Aggron's move "Powerful Steel". <br>In this case, can I deal additional damage with the Charakoro effect? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não pode. <br>Since the opponent has not taken a turn, you can't deal any additional damage.                                                                                                   |
-| Ref.  | [Aço Poderoso](/database_pt/cards/wazacards/EB02/02-004_aggron/EBW02-038.png)                                                                                                                       |
+|   P   | No primeiro turno da partida, fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Aço Poderoso" do Aggron. <br>Nesse caso, posso causar dano adicional com o efeito de Charakoro? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode. <br>Como o oponente ainda não jogou nenhum turno, você não pode causar dano adicional.                                                                                        |
+| Ref.  | [Aço Poderoso](/database_pt/cards/wazacards/EB02/02-004_aggron/EBW02-038.png)                                                                                                                |
 
 #### 18
 
-|   P   | Usei o golpe "Ultraje Feroz" do Rayquaza. <br>The Enekoro roll was {R}{L}, {R}{L}, {R}{L}, and the Charakoro roll was {hs}. <br>Nesse caso, quanto dano eu causo ao meu oponente?          |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 60 pontos de dano. <br>As the Energy required for the move ({R}{R}{R}{L}{L}) was generated, the Enekoro check was successful. <br>As the Charakoro effect failed, it just deals 60 damage. |
-| Ref.  | [Ultraje Feroz](/database_pt/cards/wazacards/EB02/02-005_rayquaza/EBW02-044.png)                                                                                                           |
+|   P   | Usei o golpe "Ultraje Feroz" do Rayquaza. <br>A rolagem de Enekoro deu {R}{L}, {R}{L}, {R}{L}, e a rolagem de Charakoro deu {hs}. <br>Nesse caso, quanto dano eu causo ao meu oponente?                              |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 60 pontos de dano. <br>Como a Energia necessária para o golpe ({R}{R}{R}{L}{L}) foi produzida, a verificação de Enekoro foi bem-sucedida. <br>Como o efeito de Charakoro falhou, o golpe causa só 60 pontos de dano. |
+| Ref.  | [Ultraje Feroz](/database_pt/cards/wazacards/EB02/02-005_rayquaza/EBW02-044.png)                                                                                                                                     |
 
 #### 19
 
-|   P   | Usei o golpe "Rajada do Dragão" do Rayquaza. <br>The Enekoro roll was {R}{L}, {R}{L}, {R}{L}, and the Charakoro roll was {st}. <br>Nesse caso, quanto dano eu causo ao meu oponente?    |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 70 pontos de dano. <br>In addition to the base 10 damage, due to the Charakoro effect of "Dragon Burst", you can add 20 damage for each {L} Energy produced, adding 20 x 3 = 60 damage. |
-| Ref.  | [Rajada do Dragão](/database_pt/cards/wazacards/EB02/02-005_rayquaza/EBW02-049.png)                                                                                                     |
+|   P   | Usei o golpe "Rajada do Dragão" do Rayquaza. <br>A rolagem de Enekoro deu {R}{L}, {R}{L}, {R}{L}, e a rolagem de Charakoro deu {st}. <br>Nesse caso, quanto dano eu causo ao meu oponente?                            |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 70 pontos de dano. <br>Além dos 10 pontos de dano básicos, pelo efeito de Charakoro de "Rajada do Dragão", você pode adicionar 20 pontos de dano para cada Energia {L} produzida, somando 20 x 3 = 60 pontos de dano. |
+| Ref.  | [Rajada do Dragão](/database_pt/cards/wazacards/EB02/02-005_rayquaza/EBW02-049.png)                                                                                                                                   |
 
 #### 20
 
-|   P   | If the Charakoro effect of Greninja's move "Shifting Slash" is successful, how should I prepare the custom chips for the swap? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Please prepare them when you're getting ready for a match. (You don't need to show them to your opponent.)                     |
-| Ref.  | [Corte Mutante](/database_pt/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                               |
+|   P   | Se o efeito de Charakoro do golpe "Corte Mutante" do Greninja for bem-sucedido, como devo preparar as peças personalizadas para a troca? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Prepare-as quando estiver se preparando para uma partida. (Não é preciso mostrá-las ao oponente.)                                        |
+| Ref.  | [Corte Mutante](/database_pt/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                         |
 
 #### 21
 
-|   P   | Due to the Charakoro effect of Greninja's move "Shifting Slash", I can now swap out the custom chips on my Enekoro. <br>Is it possible not to swap any of the custom chips? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Sim, pode. <br>In that case, inform your opponent that you will not be swapping any, and end the turn.                                                                      |
-| Ref.  | [Corte Mutante](/database_pt/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                                                            |
+|   P   | Por causa do efeito de Charakoro do golpe "Corte Mutante" do Greninja, agora posso trocar as peças personalizadas do meu Enekoro. <br>É possível não trocar nenhuma das peças personalizadas? |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Sim, pode. <br>Nesse caso, avise o oponente que você não vai trocar nenhuma e termine o turno.                                                                                                |
+| Ref.  | [Corte Mutante](/database_pt/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                                                                              |
 
 #### 22
 
-|   P   | Due to the Charakoro effect of Greninja's move "Shifting Slash", I can now swap out the custom chips on my Enekoro. <br>Rather than changing the custom chips, can I swap it for another Enekoro I own? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | Não, não pode. Only custom chips can be swapped.                                                                                                                                                        |
-| Ref.  | [Corte Mutante](/database_pt/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                                                                                        |
+|   P   | Por causa do efeito de Charakoro do golpe "Corte Mutante" do Greninja, agora posso trocar as peças personalizadas do meu Enekoro. <br>Em vez de trocar as peças personalizadas, posso trocar o Enekoro por outro Enekoro que eu tenha? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode. Só as peças personalizadas podem ser trocadas.                                                                                                                                                                          |
+| Ref.  | [Corte Mutante](/database_pt/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                                                                                                                       |
 
 #### 23
 
-|   P   | Por causa do efeito de Charakoro do golpe "Golpe de Martelo" do Tinkatink, tenho 2 Enekoro a menos para rolar no meu próximo turno. <br>On my opponent's next turn, due to the Charakoro effect of Lucario's move "Force Palm", I will have 1 Enekoro less to roll on my next turn. <br>Nesse caso, quantos Enekoro posso rolar no meu próximo turno? |
-| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 0 Enekoro. <br>Even on a turn where you have 0 Enekoro to roll, select the move you wish to use for that turn and roll only the Charakoro. <br>After the outcome is known, the turn will end.                                                                                                                                                         |
-| Ref.  | [Golpe de Martelo](/database_pt/cards/wazacards/EB02/02-002_tinkatink/EBW02-013.png)<br>[Palma da Força](/database_pt/cards/wazacards/ST/09-001_lucario/STW09-002.png)                                                                                                                                                                                |
+|   P   | Por causa do efeito de Charakoro do golpe "Golpe de Martelo" do Tinkatink, tenho 2 Enekoro a menos para rolar no meu próximo turno. <br>No turno seguinte do meu oponente, por causa do efeito de Charakoro do golpe "Palma da Força" do Lucario, terei 1 Enekoro a menos para rolar no meu próximo turno. <br>Nesse caso, quantos Enekoro posso rolar no meu próximo turno? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 0 Enekoro. <br>Mesmo num turno em que você tem 0 Enekoro para rolar, escolha o golpe que quer usar nesse turno e role só o Charakoro. <br>Depois que o resultado for conhecido, o turno termina.                                                                                                                                                                             |
+| Ref.  | [Golpe de Martelo](/database_pt/cards/wazacards/EB02/02-002_tinkatink/EBW02-013.png)<br>[Palma da Força](/database_pt/cards/wazacards/ST/09-001_lucario/STW09-002.png)                                                                                                                                                                                                       |
 
 #### 24
 
@@ -277,10 +277,10 @@
 
 #### 40
 
-|   P   | While the Charakoro effect of Moltres' move "Fly" ({st}{s1}{s2}) was active, my opponent successfully passed the Enekoro and Charakoro rolls for Squirtle's move "Bubble Beam". <br>Nesse caso, quanto dano eu recebo? <br>Also, how many Enekoro can I roll on my next turn? |
-| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 0 pontos de dano. <br>Due to the "Fly" Charakoro effect, you don't take damage from that move. <br>However, since any other effects of attacks still happen, you will roll 1 Enekoro less next turn.                                                                          |
-| Ref.  | [Voar](/database_pt/cards/wazacards/EB01/01-002_moltres/EBW01-020.png)<br>[Jato de Bolhas](/database_pt/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                     |
+|   P   | Enquanto o efeito de Charakoro do golpe "Voar" do Moltres ({st}{s1}{s2}) estava ativo, meu oponente foi bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Jato de Bolhas" do Squirtle. <br>Nesse caso, quanto dano eu recebo? <br>E quantos Enekoro posso rolar no meu próximo turno? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 0 pontos de dano. <br>Pelo efeito de Charakoro de "Voar", você não recebe dano desse golpe. <br>Mas, como os outros efeitos dos ataques ainda acontecem, você vai rolar 1 Enekoro a menos no próximo turno.                                                                                    |
+| Ref.  | [Voar](/database_pt/cards/wazacards/EB01/01-002_moltres/EBW01-020.png)<br>[Jato de Bolhas](/database_pt/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                                      |
 
 #### 41
 
@@ -354,17 +354,17 @@
 
 #### 51
 
-|   P   | My opponent successfully passed the Enekoro and Charakoro rolls for Bulbasaur's move "Leech Seed", so on my next turn, I will roll 1 Enekoro less. <br>No meu turno seguinte, com 2 Enekoro restantes, fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Investida Elétrica" do Pikachu. <br>Quando uso "Investida Elétrica" pela segunda vez seguida, quantos Enekoro preciso usar? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | 2 Enekoro. <br>Mesmo que você continue tendo sucesso, o número de Enekoro que você pode rolar continua sendo 2.                                                                                                                                                                                                                                                                                   |
-| Ref.  | [Investida Elétrica](/database_pt/cards/wazacards/ST/04-001_pikachu/STW04-003.png)<br>[Semente Sanguessuga](/database_pt/cards/wazacards/ST/01-001_bulbasaur/STW01-003.png)                                                                                                                                                                                                                       |
+|   P   | Meu oponente foi bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Semente Sanguessuga" do Bulbasaur, então no meu próximo turno vou rolar 1 Enekoro a menos. <br>No meu turno seguinte, com 2 Enekoro restantes, fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Investida Elétrica" do Pikachu. <br>Quando uso "Investida Elétrica" pela segunda vez seguida, quantos Enekoro preciso usar? |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 2 Enekoro. <br>Mesmo que você continue tendo sucesso, o número de Enekoro que você pode rolar continua sendo 2.                                                                                                                                                                                                                                                                                                       |
+| Ref.  | [Investida Elétrica](/database_pt/cards/wazacards/ST/04-001_pikachu/STW04-003.png)<br>[Semente Sanguessuga](/database_pt/cards/wazacards/ST/01-001_bulbasaur/STW01-003.png)                                                                                                                                                                                                                                           |
 
 #### 52
 
-|   P   | On the first turn of the match, with 2 Enekoro, I successfully passed the Enekoro and Charakoro rolls for Pikachu's move "Electric Rush". <br>Quando uso "Investida Elétrica" pela segunda vez seguida, quantos Enekoro preciso usar? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | 2 Enekoro. <br>Mesmo que você continue tendo sucesso, o número de Enekoro que você pode rolar continua sendo 2.                                                                                                                       |
-| Ref.  | [Investida Elétrica](/database_pt/cards/wazacards/ST/04-001_pikachu/STW04-003.png)                                                                                                                                                    |
+|   P   | No primeiro turno da partida, com 2 Enekoro, fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Investida Elétrica" do Pikachu. <br>Quando uso "Investida Elétrica" pela segunda vez seguida, quantos Enekoro preciso usar? |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | 2 Enekoro. <br>Mesmo que você continue tendo sucesso, o número de Enekoro que você pode rolar continua sendo 2.                                                                                                                         |
+| Ref.  | [Investida Elétrica](/database_pt/cards/wazacards/ST/04-001_pikachu/STW04-003.png)                                                                                                                                                      |
 
 #### 53
 
@@ -375,10 +375,10 @@
 
 #### 54
 
-|   P   | Usei o golpe "Arrancada Total" do Eevee. <br>How many Energy of which type do I need to succeed? |
-| :---: | :----------------------------------------------------------------------------------------------- |
-|   R   | This move succeeds as long as you have 5 Energy of any type.                                     |
-| Ref.  | [Arrancada Total](/database_pt/cards/wazacards/ST/05-001_eevee/STW05-005.png)                    |
+|   P   | Usei o golpe "Arrancada Total" do Eevee. <br>Quantas Energias de qual tipo preciso para ter sucesso? |
+| :---: | :--------------------------------------------------------------------------------------------------- |
+|   R   | Este golpe tem sucesso desde que você tenha 5 Energias de qualquer tipo.                             |
+| Ref.  | [Arrancada Total](/database_pt/cards/wazacards/ST/05-001_eevee/STW05-005.png)                        |
 
 #### 55
 
@@ -405,7 +405,7 @@
 
 |   P   | Meu oponente foi bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Cauda de Ferro" do Pikachu, e eu recebi 20 pontos de dano. <br>No meu turno seguinte, fui bem-sucedido nas rolagens de Enekoro do golpe "Reflexão" do Mew. <br>Nesse caso, quanto dano eu causo ao meu oponente? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | 10 pontos de dano. <br>"O dano do último ataque escolhido pelo seu oponente" é 20 de dano. <br>However, as the opponent can reduce the damage taken by 10 due to the effect of "Iron Tail", the damage becomes 20 - 10 = 10.                                                                 |
+|   R   | 10 pontos de dano. <br>"O dano do último ataque escolhido pelo seu oponente" é 20 de dano. <br>Mas, como o oponente pode reduzir o dano recebido em 10 pelo efeito de "Cauda de Ferro", o dano passa a ser 20 - 10 = 10.                                                                     |
 | Ref.  | [Reflexão](/database_pt/cards/wazacards/ST/06-001_mew/STW06-007.png)<br>[Cauda de Ferro](/database_pt/cards/wazacards/ST/04-001_pikachu/STW04-007.png)                                                                                                                                       |
 
 ## Sobre as Regras Básicas
@@ -466,9 +466,9 @@
 
 #### 10
 
-|   P   | O que é uma Characard?                                                                                                                            |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | É uma carta que mostra o Pokémon que você está usando, junto com os PS e a Fraqueza dele. <br>You place it in the Characard zone during a battle. |
+|   P   | O que é uma Characard?                                                                                                                           |
+| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | É uma carta que mostra o Pokémon que você está usando, junto com os PS e a Fraqueza dele. <br>Ela fica na zona das Characards durante a batalha. |
 
 #### 11
 
@@ -490,9 +490,9 @@
 
 #### 14
 
-|   P   | O que é uma Wazacard?                                                                                                                                      |
-| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | É uma carta que permite a um Pokémon usar um golpe. <br>The move is successful if you have at least as many Energy as the number shown on the chosen move. |
+|   P   | O que é uma Wazacard?                                                                                                                                             |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | É uma carta que permite a um Pokémon usar um golpe. <br>O golpe tem sucesso se você tiver pelo menos tantas Energias quanto o número mostrado no golpe escolhido. |
 
 #### 15
 
@@ -526,7 +526,7 @@
 
 #### 20
 
-|   P   | If a move fails, can I still apply the Charakoro effect?                              |
+|   P   | Se um golpe falhar, ainda posso aplicar o efeito de Charakoro?                        |
 | :---: | :------------------------------------------------------------------------------------ |
 |   R   | Não, não pode. Nesse caso, a verificação de Charakoro não é feita, e o turno termina. |
 
@@ -562,15 +562,15 @@
 
 #### 26
 
-|   P   | O que é curar?                                                                                                                                                                                 |
-| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | É o ato de recuperar os PS de um Pokémon que foram reduzidos por dano. <br>Whenever an effect states something like "Heal XX HP from this Pokémon.", the Life Counter is restored accordingly. |
+|   P   | O que é curar?                                                                                                                                                                                       |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | É o ato de recuperar os PS de um Pokémon que foram reduzidos por dano. <br>Sempre que um efeito disser algo como "Cure XX pontos de dano deste Pokémon.", o Contador de Vida é restaurado de acordo. |
 
 #### 27
 
-|   P   | Can I heal a Pokémon beyond the "120 HP" stated on its Characard?                          |
-| :---: | :----------------------------------------------------------------------------------------- |
-|   R   | Não, não pode. <br>You can't heal a Pokémon beyond the maximum HP stated on its Characard. |
+|   P   | Posso curar um Pokémon além dos "120 PS" indicados na Characard dele?                            |
+| :---: | :----------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode. <br>Não é possível curar um Pokémon além do PS máximo indicado na Characard dele. |
 
 #### 28
 
@@ -592,21 +592,21 @@
 
 #### 31
 
-|   P   | How many Energy types appear on Enekoro?                                                               |
+|   P   | Quantos tipos de Energia aparecem nos Enekoro?                                                         |
 | :---: | :----------------------------------------------------------------------------------------------------- |
 |   R   | Existem 9 tipos. <br>São eles: Planta, Fogo, Água, Elétrico, Psíquico, Lutador, Sombrio, Aço e Voador. |
 
 #### 32
 
-|   P   | How many types of Pokémon appear on Characards?                                                                         |
+|   P   | Quantos tipos de Pokémon aparecem nas Characards?                                                                       |
 | :---: | :---------------------------------------------------------------------------------------------------------------------- |
 |   R   | Existem 11 tipos. <br>São eles: Planta, Fogo, Água, Elétrico, Psíquico, Lutador, Sombrio, Aço, Dragão, Voador e Normal. |
 
 #### 33
 
-|   P   | O que é a Energia "Normal" mostrada nas Wazacards?                                                                                                                                                          |
-| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | É uma Energia que conta independentemente do tipo. <br>For example, if a Wazacard shows 5 "Normal" Energy, the Energy check is successful as long as there are 5 Energy in total, regardless of their type. |
+|   P   | O que é a Energia "Normal" mostrada nas Wazacards?                                                                                                                                                                  |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   R   | É uma Energia que conta independentemente do tipo. <br>Por exemplo, se uma Wazacard mostra 5 Energias "Normal", a verificação de Energia tem sucesso desde que haja 5 Energias no total, independentemente do tipo. |
 
 #### 34
 
@@ -634,38 +634,36 @@
 
 #### 38
 
-|   P   | I added more Enekoro during the battle to roll more of them, due to a move's effect. <br>In this case, can I choose to use the added Enekoro even on turns when the effect that increases the number of Enekoro is not in effect? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não pode. <br>On turns when the effect that increases the number of Enekoro is not in effect, you must roll the 3 Enekoro you showed your opponent during battle preparation.                                                |
+|   P   | Adicionei mais Enekoro durante a batalha para rolar mais deles, por causa do efeito de um golpe. <br>Nesse caso, posso escolher usar os Enekoro adicionados mesmo nos turnos em que o efeito que aumenta o número de Enekoro não está ativo? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode. <br>Nos turnos em que o efeito que aumenta o número de Enekoro não está ativo, você deve rolar os 3 Enekoro que mostrou ao oponente durante a preparação da batalha.                                                          |
 
 #### 39
 
-|   P   | I added more Enekoro during the battle to roll more of them, due to a move's effect. <br>Se o efeito que me permite usar mais Enekoro voltar a valer em outro turno, preciso usar os mesmos Enekoro? |
-| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não precisa usar os mesmos. <br>Mostre ao seu oponente os Enekoro toda vez que adicioná-los.                                                                                                    |
+|   P   | Adicionei mais Enekoro durante a batalha para rolar mais deles, por causa do efeito de um golpe. <br>Se o efeito que me permite usar mais Enekoro voltar a valer em outro turno, preciso usar os mesmos Enekoro? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não precisa usar os mesmos. <br>Mostre ao seu oponente os Enekoro toda vez que adicioná-los.                                                                                                                |
 
 #### 40
 
-|   P   | Can I choose my Charakoro and Enekoro types after looking at my opponent's Wazacards?                                                                                                                                                              |
+|   P   | Posso escolher os tipos do meu Charakoro e dos meus Enekoro depois de ver as Wazacards do meu oponente?                                                                                                                                            |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   R   | Não, não pode. <br>Vocês precisam revelar o Charakoro e os Enekoro um ao outro ao mesmo tempo durante a preparação da batalha. <br>Quando toda a preparação da batalha estiver concluída, virem as quatro Wazacards para cima e comecem a batalha. |
 
 #### 41
 
-|   P   | O que devo fazer se o número de Enekoro que posso rolar ficar 0 por causa do efeito de um golpe ou de outro motivo?                                                           |
-| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Mesmo num turno em que você tem 0 Enekoro para rolar, escolha o golpe que quer usar nesse turno e role apenas o Charakoro. <br>After the outcome is known, the turn will end. |
+|   P   | O que devo fazer se o número de Enekoro que posso rolar ficar 0 por causa do efeito de um golpe ou de outro motivo?                                                                   |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   R   | Mesmo num turno em que você tem 0 Enekoro para rolar, escolha o golpe que quer usar nesse turno e role apenas o Charakoro. <br>Depois que o resultado for conhecido, o turno termina. |
 
 #### 42
 
-|   P   | Due to a Charakoro effect, I would like to swap out my custom chips during a battle. <br>In this case, do I need to show the opponent the custom chips I wish to swap during battle preparation? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não precisa mostrá-lo durante a preparação da batalha. <br>When you wish to swap your custom chips, please show your opponent the custom chips you wish to swap.                            |
+|   P   | Por causa de um efeito de Charakoro, quero trocar minhas peças personalizadas durante a batalha. <br>Nesse caso, preciso mostrar ao oponente, durante a preparação da batalha, as peças personalizadas que quero trocar? |
+| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não precisa mostrá-lo durante a preparação da batalha. <br>Quando quiser trocar suas peças personalizadas, mostre ao oponente as peças personalizadas que quer trocar.                                              |
 
 #### 43
 
-|   P   | Due to a Charakoro effect, I would like to swap out my custom chips during a battle. <br>In this case, is it possible to swap any faces other than the custom chips? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não pode.                                                                                                                                                       |
-
-![](../extras/icons/faq/img_customchips.webp)
+|   P   | Por causa de um efeito de Charakoro, quero trocar minhas peças personalizadas durante a batalha. <br>Nesse caso, é possível trocar alguma face que não seja das peças personalizadas? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   R   | Não, não pode. <br>![Swapping custom chips during battle](../../extras/icons/faq/img_customchips.webp)                                                                                |

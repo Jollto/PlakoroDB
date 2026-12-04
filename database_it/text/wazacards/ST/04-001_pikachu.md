@@ -2,24 +2,24 @@
 
 ### Set Starter
 
-#### Rosicchiare
+#### Rosicchiamento
 
-| Nome           | Rosicchiare |
-| -------------- | ----------- |
-| Giapponese     | かじる      |
-| Tipo           | Elettro     |
-| Codice         | STW04-001   |
-| Pokémon        | Pikachu     |
-| Energia        | {L}         |
-| Danni          | 10          |
-| Effetto        |             |
-| In Piedi       | +30 danni.  |
-| A testa in giù |             |
-| Supino         | +30 danni.  |
-| Prono          |             |
-| Sui fianchi    |             |
+| Nome           | Rosicchiamento |
+| -------------- | -------------- |
+| Giapponese     | かじる         |
+| Tipo           | Elettro        |
+| Codice         | STW04-001      |
+| Pokémon        | Pikachu        |
+| Energia        | {L}            |
+| Danni          | 10             |
+| Effetto        |                |
+| In Piedi       | +30 danni.     |
+| A testa in giù |                |
+| Supino         | +30 danni.     |
+| Prono          |                |
+| Sui fianchi    |                |
 
-[Rosicchiare](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st04/01/img_wazacard01.webp)
+[Rosicchiamento](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st04/01/img_wazacard01.webp)
 
 #### Tuonoshock
 
@@ -42,20 +42,20 @@
 
 #### Elettrocarica ?
 
-| Nome           | Elettrocarica ?                                                                                   |
-| -------------- | ------------------------------------------------------------------------------------------------- |
-| Giapponese     | エレキラッシュ                                                                                    |
-| Tipo           | Elettro                                                                                           |
-| Codice         | STW04-003                                                                                         |
-| Pokémon        | Pikachu                                                                                           |
-| Energia        | {L}{L}                                                                                            |
-| Danni          | 20                                                                                                |
-| Effetto        | La debolezza non si applica a questa mossa.                                                       |
-| In Piedi       | Usa di nuovo “Elettrocarica”. (Ripetibile finché non fallisce.) (Ripetibile finché non fallisce.) |
-| A testa in giù |                                                                                                   |
-| Supino         | Usa di nuovo “Elettrocarica”. (Ripetibile finché non fallisce.) (Ripetibile finché non fallisce.) |
-| Prono          |                                                                                                   |
-| Sui fianchi    |                                                                                                   |
+| Nome           | Elettrocarica ?                                                 |
+| -------------- | --------------------------------------------------------------- |
+| Giapponese     | エレキラッシュ                                                  |
+| Tipo           | Elettro                                                         |
+| Codice         | STW04-003                                                       |
+| Pokémon        | Pikachu                                                         |
+| Energia        | {L}{L}                                                          |
+| Danni          | 20                                                              |
+| Effetto        | La debolezza non si applica a questa mossa.                     |
+| In Piedi       | Usa di nuovo "Elettrocarica". (Ripetibile finché non fallisce.) |
+| A testa in giù |                                                                 |
+| Supino         | Usa di nuovo "Elettrocarica". (Ripetibile finché non fallisce.) |
+| Prono          |                                                                 |
+| Sui fianchi    |                                                                 |
 
 [Elettrocarica](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st04/01/img_wazacard03.webp)
 
@@ -137,9 +137,9 @@
 
 ### Promo
 
-#### Fulmine critico ?
+#### Fulmine Critico ?
 
-| Nome           | Fulmine critico ?  |
+| Nome           | Fulmine Critico ?  |
 | -------------- | ------------------ |
 | Giapponese     | クリティカルボルト |
 | Tipo           | Elettro            |
@@ -154,4 +154,4 @@
 | Prono          |                    |
 | Sui fianchi    |                    |
 
-[Fulmine critico](https://x.com/plakoro_pokepla/status/2082994699628150947/photo/1)
+[Fulmine Critico](https://x.com/plakoro_pokepla/status/2082994699628150947/photo/1)

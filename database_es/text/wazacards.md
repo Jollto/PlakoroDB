@@ -75,7 +75,7 @@
 
 ### Blastoise
 
-[Blastoise Evolution Set](wazacards/ES/03-001_blastoise.md)
+[Set de Evolución de Blastoise](wazacards/ES/03-001_blastoise.md)
 
 ## Caja de Exploración 1
 

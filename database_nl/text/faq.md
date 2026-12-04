@@ -32,7 +32,7 @@
 
 #### 5
 
-|  Q  | I successfully passed the Enekoro and Charakoro rolls for Charizards move "Flame Acceleration". <br>How is the effect "On your next turn, increase the number of Enekoro you roll by 2." applied? <br>Also, who chooses which Enekoro to add?                                                                                                                                                            |
+|  Q  | I successfully passed the Enekoro and Charakoro rolls for Charizard's move "Flame Acceleration". <br>How is the effect "On your next turn, increase the number of Enekoro you roll by 2." applied? <br>Also, who chooses which Enekoro to add?                                                                                                                                                           |
 | :-: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |  A  | First, roll 5 Enekoro. <br>Next, choose 2 of the rolled Enekoro and roll them again. <br>If you have 6 or more Enekoro, you may add any Enekoro of your choice and roll them all at the same time. <br>All the Energy revealed during this process counts as the Energy produced this turn. <br>The player rolling the Enekoro chooses which one to add. |
 |  R  | [Flame Acceleration](/database/cards/wazacards/ES/02-001_charizard/ESW02-009.png)                                                                                                                                                                                                                                                                                                                                                        |
@@ -314,7 +314,7 @@
 
 |  Q  | While the Charakoro effect of the opponent's Sableye's move "Trip Over" was active, I used Zapdos' move "Thunder Chain". <br>How is the effect "{st}{ba}{do}: This attack does 30 more damage. Reroll your Charakoro. (Can be repeated until it fails.)" applied? |
 | :-: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | As the orientation of all the Charakoro rolled next turn will be {do}, you can keep rerolling your Charakoro until you deal enough damage to knock out the opponent's Pokémon.                                                                                                                                                                       |
+|  A  | As the orientation of all the Charakoro rolled on your turn will be {do}, you can keep rerolling your Charakoro until you deal enough damage to knock out the opponent's Pokémon.                                                                                                                                                                    |
 |  R  | [Thunder Chain](/database/cards/wazacards/EB01/01-004_zapdos/EBW01-039.png)                                                                                                                                                                                                                                                                                          |
 
 #### 46
@@ -715,7 +715,7 @@
 
 |  Q  | Due to a Charakoro effect, I would like to swap out my custom chips during a battle. <br>In this case, is it possible to swap any faces other than the custom chips? |
 | :-: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | No, you can't. <br>![Swapping custom chips during battle](../../extras/icons/faq/img_customchips.webp)                                                               |
+|  A  | No, you can't. <br>![Swapping custom chips during battle](/extras/icons/faq/img_customchips.webp)                                                                    |
 
 #### 44
 
@@ -739,7 +739,7 @@
 
 |  Q  | When a Charakoro effect that reduces the number of Enekoro is active, do I need to reduce the number of Evokoro? |
 | :-: | :--------------------------------------------------------------------------------------------------------------- |
-|  A  | No, you do not need to reduce the number of Evokoro.                                             |
+|  A  | No, you don't need to reduce the number of Evokoro.                                              |
 
 #### 48
 

@@ -6,7 +6,7 @@
 
 | Name      | Rain Splash                      |
 | --------- | -------------------------------- |
-| Japanese  | みずかけ                         |
+| Japanese  | みずかけ                             |
 | Type      | Water                            |
 | Code      | ESW03-001                        |
 | Pokémon   | Squirtle                         |
@@ -25,7 +25,7 @@
 
 | Name      | Shell Tackle ?                                                                    |
 | --------- | --------------------------------------------------------------------------------- |
-| Japanese  | こうらタックル                                                                    |
+| Japanese  | こうらタックル                                                                           |
 | Type      | Water                                                                             |
 | Code      | ESW03-002                                                                         |
 | Pokémon   | Squirtle                                                                          |
@@ -44,7 +44,7 @@
 
 | Name      | Spinning Attack                  |
 | --------- | -------------------------------- |
-| Japanese  | かいてんアタック                 |
+| Japanese  | かいてんアタック                         |
 | Type      | Water                            |
 | Code      | ESW03-003                        |
 | Pokémon   | Squirtle                         |
@@ -63,7 +63,7 @@
 
 | Name      | Evolution Chance!                                                                                                |
 | --------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japanese  | 進化チャンス！                                                                                                   |
+| Japanese  | 進化チャンス！                                                                                                          |
 | Type      | Evolution                                                                                                        |
 | Code      | ESW03-004                                                                                                        |
 | Pokémon   | Squirtle→Wartortle                                                                                               |
@@ -84,7 +84,7 @@
 
 | Name      | Wave Splash                      |
 | --------- | -------------------------------- |
-| Japanese  | スプラッシュ                     |
+| Japanese  | スプラッシュ                           |
 | Type      | Water                            |
 | Code      | ESW03-005                        |
 | Pokémon   | Wartortle                        |
@@ -103,7 +103,7 @@
 
 | Name      | Shell Press                                                                       |
 | --------- | --------------------------------------------------------------------------------- |
-| Japanese  | こうらプレス                                                                      |
+| Japanese  | こうらプレス                                                                            |
 | Type      | Water                                                                             |
 | Code      | ESW03-006                                                                         |
 | Pokémon   | Wartortle                                                                         |
@@ -122,7 +122,7 @@
 
 | Name      | Aqua Tail                        |
 | --------- | -------------------------------- |
-| Japanese  | アクアテール                     |
+| Japanese  | アクアテール                           |
 | Type      | Water                            |
 | Code      | ESW03-007                        |
 | Pokémon   | Wartortle                        |
@@ -141,7 +141,7 @@
 
 | Name      | Evolution Chance!                                                                                                |
 | --------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japanese  | 進化チャンス！                                                                                                   |
+| Japanese  | 進化チャンス！                                                                                                          |
 | Type      | Evolution                                                                                                        |
 | Code      | ESW03-008                                                                                                        |
 | Pokémon   | Wartortle→Blastoise                                                                                              |
@@ -162,7 +162,7 @@
 
 | Name      | Shell Strike ?                                                                    |
 | --------- | --------------------------------------------------------------------------------- |
-| Japanese  | こうらストライク                                                                  |
+| Japanese  | こうらストライク                                                                          |
 | Type      | Water                                                                             |
 | Code      | ESW03-009                                                                         |
 | Pokémon   | Blastoise                                                                         |
@@ -181,7 +181,7 @@
 
 | Name      | Double Launcher                                                         |
 | --------- | ----------------------------------------------------------------------- |
-| Japanese  | ダブルランチャー                                                        |
+| Japanese  | ダブルランチャー                                                                |
 | Type      | Water                                                                   |
 | Code      | ESW03-010                                                               |
 | Pokémon   | Blastoise                                                               |
@@ -200,7 +200,7 @@
 
 | Name      | Hydroanger ?                                                                  |
 | --------- | ----------------------------------------------------------------------------- |
-| Japanese  | ハイドロアンガー                                                              |
+| Japanese  | ハイドロアンガー                                                                      |
 | Type      | Water                                                                         |
 | Code      | ESW03-011                                                                     |
 | Pokémon   | Blastoise                                                                     |
@@ -219,7 +219,7 @@
 
 | Name      | Torrent Shelter ?                                                                                              |
 | --------- | -------------------------------------------------------------------------------------------------------------- |
-| Japanese  | げきりゅうシェルター                                                                                           |
+| Japanese  | げきりゅうシェルター                                                                                                     |
 | Type      | Water                                                                                                          |
 | Code      | ESW03-012                                                                                                      |
 | Pokémon   | Blastoise                                                                                                      |
@@ -238,7 +238,7 @@
 
 | Name      | Focus Blast                      |
 | --------- | -------------------------------- |
-| Japanese  | きあいだま                       |
+| Japanese  | きあいだま                            |
 | Type      | Fighting                         |
 | Code      | ESW03-013                        |
 | Pokémon   | Blastoise                        |

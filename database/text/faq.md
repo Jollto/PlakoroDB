@@ -4,404 +4,453 @@
 
 #### 1
 
+|   Q   | While the Charakoro effect of Charmeleon's "Cinder Cloud" was active, my opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
+| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | No, you can't.                                                                                                                                                                                                                                                                 |
+|   R   | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Cinder Cloud](/database/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                 |
+
+#### 2
+
+|   Q   | While the Charakoro effect of the opponent's Squirtle's move "Shell Attack" was active, I used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll failed, but the Charakoro roll succeeded, so thanks to the Charakoro effect, I was able to take another turn. <br>In this case, can I deal damage using Bulbasaur's move "Hook"? |
+| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | Yes, you can.                                                                                                                                                                                                                                                                                                                              |
+|   R   | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Shell Attack](/database/cards/wazacards/ST/03-001_squirtle/STW03-004.png)<br>[Hook](/database/cards/wazacards/ES/01-001_venusaur/ESW01-001.png)                                                                                                        |
+
+#### 3
+
+|   Q   | I successfully passed the Enekoro and Charakoro rolls for Venusaur's move "Poison Whip". <br>Is it possible to prevent my opponent's Charmander from using its move "Evolution Chance!"? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | Yes, you can.                                                                                                                                                                            |
+|   R   | [Poison Whip](/database/cards/wazacards/ES/01-001_venusaur/ESW01-013.png)<br>[Evolution Chance!](/database/cards/wazacards/ES/02-001_charizard/ESW02-004.png)                            |
+
+#### 4
+
+|   Q   | While the Charakoro effect of the opponent's Ivysaur's "Sleep Powder" was active, I used Charmander's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Charmander into Charmeleon using "Evolution Chance!"? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   A   | No, you can't.                                                                                                                                                                                                                                                                        |
+|   R   | [Evolution Chance!](/database/cards/wazacards/ES/02-001_charizard/ESW02-004.png)<br>[Sleep Powder](/database/cards/wazacards/ES/01-001_venusaur/ESW01-006.png)                                                                                                                        |
+
+#### 5
+
+|   Q   | I successfully passed the Enekoro and Charakoro rolls for Charizards move "Flame Acceleration". <br>How is the effect "On your next turn, increase the number of Enekoro you roll by 2." applied? <br>Also, who chooses which Enekoro to add?                                                                                                            |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | First, roll 5 Enekoro. <br>Next, choose 2 of the rolled Enekoro and roll them again. <br>If you have 6 or more Enekoro, you may add any Enekoro of your choice and roll them all at the same time. <br>All the Energy revealed during this process counts as the Energy produced this turn. <br>The player rolling the Enekoro chooses which one to add. |
+|   R   | [Flame Acceleration](/database/cards/wazacards/ES/02-001_charizard/ESW02-009.png)                                                                                                                                                                                                                                                                        |
+
+#### 6
+
 |   Q   | I used Dragonite's move "Dragon Blast". <br>The Enekoro roll was {W}{L}, {W}{L}, {W}{L}, and the Charakoro roll was {hs}. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | 60 damage.                                                                                                                                                                            |
 |   R   | [Dragon Blast](/database/cards/wazacards/ST/11-001_dragonite/STW11-004.png)                                                                                                           |
 
-#### 2
+#### 7
 
 |   Q   | I used Dragonite's move "Scale Press". <br>The Enekoro roll was {W}{L}, {L}{L}, {W}, and the Charakoro roll was {hs}. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 30 damage.                                                                                                                                                                        |
 |   R   | [Scale Press](/database/cards/wazacards/ST/11-001_dragonite/STW11-005.png)                                                                                                        |
 
-#### 3
+#### 8
 
 |   Q   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Dragonite's move "Claw Slash". <br>The Enekoro roll succeeded, and the Charakoro roll was {s1}. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 0 damage. <br>Due to the "Fluffy Flight" Charakoro effect, since you rolled {s1} or {s2}, your opponent does not take damage from that move.                                                                                                               |
 |   R   | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Claw Slash](/database/cards/wazacards/ST/11-001_dragonite/STW11-002.png)                                                                                                    |
 
-#### 4
+#### 9
 
 |   Q   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Dragonite's move "Hurricane Tail". <br>The Enekoro roll succeeded, and the Charakoro rolls were {st}{st}{s1}. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 0 damage. <br>Due to the "Fluffy Flight" Charakoro effect, since you rolled {s1} or {s2} at least 1 time, your opponent does not take damage from that move.                                                                                                             |
 |   R   | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Hurricane Tail](/database/cards/wazacards/ST/11-001_dragonite/STW11-006.png)                                                                                                              |
 
-#### 5
+#### 10
 
-|   Q   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Chansey's move "Chance Tackle". <br>The Enekoro roll succeeded, and the Charakoro roll was {s1}. <br>After that, if I reroll the Charakoro due to the "Chance Tackle" Charakoro effect and I roll {ba}, can I deal damage? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   A   | Yes, you can. <br>With the "Chance Tackle" Charakoro effect, you can disregard the result of the 1st Charakoro roll you made and roll again, and calculate damage based on the direction of the reroll.                                                                                                                   |
-|   R   | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                                                                |
+|   Q   | While the Charakoro effect of the opponent's Altaria's move "Fluffy Flight" was active, I used Chansey's move "Pound". <br>The Enekoro roll succeeded, and the Charakoro roll was {s1}. <br>After that, if I reroll the Charakoro due to the "Chance Tackle" Charakoro effect, the move Chansey used on the previous turn, and I roll {ba}, can I deal damage? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | Yes, you can. <br>With the "Chance Tackle" Charakoro effect, you can disregard the result of the 1st Charakoro roll you made and roll again, and calculate damage based on the direction of the reroll.                                                                                                                                                        |
+|   R   | [Fluffy Flight](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Pound](/database/cards/wazacards/EB02/02-006_chansey/EBW02-051.png)<br>[Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                             |
 
-#### 6
+#### 11
 
 |   Q   | While the Charakoro effect of Altaria's move "Fly" ({st}{s1}{s2}) was active, my opponent successfully passed the Enekoro and Charakoro rolls for Squirtle's move "Bubble Beam". <br>In this case, how much damage do I take? <br>Also, how many Enekoro can I roll on my next turn? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 0 damage. <br>Due to the "Fly" Charakoro effect, you don't take damage from that move. <br>However, since any other effects of attacks still happen, you will roll 1 Enekoro less next turn.                                                                                         |
 |   R   | [Fly](/database/cards/wazacards/ST/10-001_altaria/STW10-005.png)<br>[Bubble Beam](/database/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                                        |
 
-#### 7
+#### 12
 
 |   Q   | Due to the Charakoro effect of Chansey's "Chance Tackle", next turn, I can reroll the Charakoro 1 time. <br>In this case, can I choose not to reroll it? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Yes, you can.                                                                                                                                            |
 |   R   | [Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                             |
 
-#### 8
+#### 13
 
 |   Q   | Due to the Charakoro effect of Chansey's "Chance Tackle", next turn, I can reroll the Charakoro 2 times. <br>If I rerolled it once, can I choose not to reroll it the 2nd time? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | Yes, you can.                                                                                                                                                                   |
 |   R   | [Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                    |
 
-#### 9
+#### 14
 
 |   Q   | Due to the Charakoro effect of Chansey's "Chance Tackle", next turn, I can reroll the Charakoro 1 time. <br>On the opponent's next turn, my opponent successfully passed the Enekoro and Charakoro rolls for Gengar's move "Upside Down". <br>In this case, what will be the orientation of the Charakoro I roll and the one I reroll on my next turn, respectively? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | As the orientation of all the Charakoro rolled next turn will be {hs}, it will remain {hs} even if you reroll them.                                                                                                                                                                                                                                                  |
 |   R   | [Chance Tackle](/database/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)<br>[Upside Down](/database/cards/wazacards/ST/07-001_gengar/STW07-003.png)                                                                                                                                                                                                              |
 
-#### 10
+#### 15
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Sableye's move "Instigate". <br>Can I choose the move my opponent used during their previous turn and make them use it again during their next turn? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | No, you can't.                                                                                                                                                                                                 |
 |   R   | [Instigate](/database/cards/wazacards/EB02/02-003_sableye/EBW02-024.png)                                                                                                                                       |
 
-#### 11
+#### 16
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Sableye's move "Jewel Flash". <br>On the opponent's next turn, if their move fails, do I still choose 2 Enekoro and have them roll them again? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Yes. You must choose 2 Enekoro and have them roll them again.                                                                                                                                            |
 |   R   | [Jewel Flash](/database/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)                                                                                                                               |
 
-#### 12
+#### 17
 
 |   Q   | While the Charakoro effect of Sableye's move "Jewel Flash" was active, the Charakoro effect of the opponent's Charmander's move "Heat Up" meant that the opponent had 2 more Enekoro to roll on their next turn. <br>How is the effect "On the opponent's next turn, choose 2 rolled Enekoro, and have them roll them again." applied?                                                                                                                                                 |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | If your opponent only has 3 Enekoro, choose 2 of the 3 originally rolled Enekoro and have them roll them again. <br>Then, they reroll the Enekoro added due to the Charakoro effect. <br>All the Energy revealed during this process, including the first 3 Enekoro after rerolls and the 2 extra from the Charakoro effect, counts as the Energy produced this turn. <br>If additional Enekoro are added and rolled simultaneously, choose 2 rolled Enekoro and have them roll again. |
 |   R   | [Jewel Flash](/database/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)<br>[Heat Up](/database/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                                                                                                                                                                                                                  |
 
-#### 13
+#### 18
 
 |   Q   | While the Charakoro effect of Sableye's move "Jewel Flash" was active, the Charakoro effect of the opponent's Pikachu's move "Thunderbolt" meant that the opponent had 2 Enekoro less to roll on their next turn. <br>How is the effect "On the opponent's next turn, choose 2 rolled Enekoro, and have them roll them again." applied? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | If there is only 1 Enekoro, choose that 1 Enekoro and have them roll it again. <br>(You can only reroll the die 1 time.)                                                                                                                                                                                                                |
 |   R   | [Jewel Flash](/database/cards/wazacards/EB02/02-003_sableye/EBW02-029.png)<br>[Thunderbolt](/database/cards/wazacards/ST/04-001_pikachu/STW04-004.png)                                                                                                                                                                                  |
 
-#### 14
+#### 19
 
 |   Q   | While the Charakoro effect of Aggron's move "Tyrant Shield" was active, my opponent successfully passed the Enekoro and Charakoro rolls for Mew's move "Psyshot", and I took 50 damage. <br>In this case, how much damage do I actually take? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 50 damage. <br>If the damage dealt by the opponent is 40 or less, you will not take any damage; however, if it is 50 or more, you will take the full amount of damage.                                                                        |
 |   R   | [Tyrant Shield](/database/cards/wazacards/EB02/02-004_aggron/EBW02-033.png)<br>[Psyshot](/database/cards/wazacards/ST/06-001_mew/STW06-005.png)                                                                                               |
 
-#### 15
+#### 20
 
 |   Q   | While the Charakoro effect of Aggron's move "Tyrant Shield" was active, I took 30 damage from my opponent's Lucario's move "Aura Jab". <br>In this case, how much damage do I actually take?                 |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 50 damage. <br>As Aggron's weakness is Fighting-type attacks, the damage it takes is 30 + 20 = 50 damage. <br>In this case, as the damage taken will be 50 or more, you will take the full amount of damage. |
 |   R   | [Tyrant Shield](/database/cards/wazacards/EB02/02-004_aggron/EBW02-033.png)<br>[Aura Jab](/database/cards/wazacards/ST/09-001_lucario/STW09-005.png)                                                         |
 
-#### 16
+#### 21
 
 |   Q   | On the turn after my opponent failed a move, I successfully passed the Enekoro and Charakoro rolls for Aggron's move "Powerful Steel". <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 60 damage. <br>In addition to the 20 damage dealt by the move, as Aggron did not take any damage from a move during the opponent's previous turn, you deal an additional 40 damage.                |
 |   R   | [Powerful Steel](/database/cards/wazacards/EB02/02-004_aggron/EBW02-038.png)                                                                                                                       |
 
-#### 17
+#### 22
 
 |   Q   | On the first turn of the match, I successfully passed the Enekoro and Charakoro rolls for Aggron's move "Powerful Steel". <br>In this case, can I deal additional damage with the Charakoro effect? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | No, you can't. <br>Since the opponent has not taken a turn, you can't deal any additional damage.                                                                                                   |
 |   R   | [Powerful Steel](/database/cards/wazacards/EB02/02-004_aggron/EBW02-038.png)                                                                                                                        |
 
-#### 18
+#### 23
 
 |   Q   | I used Rayquaza's move "Wild Rampage". <br>The Enekoro roll was {R}{L}, {R}{L}, {R}{L}, and the Charakoro roll was {hs}. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 60 damage. <br>As the Energy required for the move ({R}{R}{R}{L}{L}) was generated, the Enekoro check was successful. <br>As the Charakoro effect failed, it just deals 60 damage.   |
 |   R   | [Wild Rampage](/database/cards/wazacards/EB02/02-005_rayquaza/EBW02-044.png)                                                                                                         |
 
-#### 19
+#### 24
 
 |   Q   | I used Rayquaza's move "Dragon Burst". <br>The Enekoro roll was {R}{L}, {R}{L}, {R}{L}, and the Charakoro roll was {st}. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 70 damage. <br>In addition to the base 10 damage, due to the Charakoro effect of "Dragon Burst", you can add 20 damage for each {L} Energy produced, adding 20 x 3 = 60 damage.      |
 |   R   | [Dragon Burst](/database/cards/wazacards/EB02/02-005_rayquaza/EBW02-049.png)                                                                                                         |
 
-#### 20
+#### 25
 
 |   Q   | If the Charakoro effect of Greninja's move "Shifting Slash" is successful, how should I prepare the custom chips for the swap? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Please prepare them when you're getting ready for a match. (You don't need to show them to your opponent.)                     |
 |   R   | [Shifting Slash](/database/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                 |
 
-#### 21
+#### 26
 
 |   Q   | Due to the Charakoro effect of Greninja's move "Shifting Slash", I can now swap out the custom chips on my Enekoro. <br>Is it possible not to swap any of the custom chips? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Yes, you can. <br>In that case, inform your opponent that you will not be swapping any, and end the turn.                                                                   |
 |   R   | [Shifting Slash](/database/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                                                              |
 
-#### 22
+#### 27
 
 |   Q   | Due to the Charakoro effect of Greninja's move "Shifting Slash", I can now swap out the custom chips on my Enekoro. <br>Rather than changing the custom chips, can I swap it for another Enekoro I own? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | No, you can't. Only custom chips can be swapped.                                                                                                                                                        |
 |   R   | [Shifting Slash](/database/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                                                                                          |
 
-#### 23
+#### 28
 
 |   Q   | Due to the Charakoro effect of Tinkatink's move "Hammer Strike", I have 2 Enekoro less to roll on my next turn. <br>On my opponent's next turn, due to the Charakoro effect of Lucario's move "Force Palm", I will have 1 Enekoro less to roll on my next turn. <br>In this case, how many Enekoro can I roll on my next turn? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 0 Enekoro. <br>Even on a turn where you have 0 Enekoro to roll, select the move you wish to use for that turn and roll only the Charakoro. <br>After the outcome is known, the turn will end.                                                                                                                                  |
 |   R   | [Hammer Strike](/database/cards/wazacards/EB02/02-002_tinkatink/EBW02-013.png)<br>[Force Palm](/database/cards/wazacards/ST/09-001_lucario/STW09-002.png)                                                                                                                                                                      |
 
-#### 24
+#### 29
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Gengar's move "Upside Down". <br>How is the effect "On the opponent's next turn, set the direction of their Charakoro to {hs}." applied?                             |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | On the opponent's next turn, after the opponent rolls the Charakoro, they set it to {hs}. <br>This ensures that even if the opponent rolls the Charakoro multiple times on their next turn, all Charakoro will be set to {hs}. |
 |   R   | [Upside Down](/database/cards/wazacards/ST/07-001_gengar/STW07-003.png)                                                                                                                                                        |
 
-#### 25
+#### 30
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Gengar's move "Upside Down". <br>On my opponent's next turn, my opponent successfully passed the Enekoro and Charakoro rolls for Zapdos' move "Dual Thunder". <br>In this case, what will be the orientation of the Charakoro the opponent rolls on their next turn? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | On the next turn, all the Charakoro the opponent rolls will be {hs}. <br>As a result, all "Dual Thunder" Charakoro checks will fail.                                                                                                                                                                                           |
 |   R   | [Upside Down](/database/cards/wazacards/ST/07-001_gengar/STW07-003.png)<br>[Dual Thunder](/database/cards/wazacards/EB01/01-004_zapdos/EBW01-036.png)                                                                                                                                                                          |
 
-#### 26
+#### 31
 
 |   Q   | I successfully passed the Enekoro roll for Metagross' move "Basic Calculation", and the Charakoro result was {st}. <br>On the opponent's next turn, my opponent successfully passed the Enekoro and Charakoro rolls for Gengar's move "Upside Down". <br>In this case, what will be the orientation of the Charakoro I roll on my next turn? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Due to the "Upside Down" Charakoro effect, the Charakoro's orientation will be {hs}.                                                                                                                                                                                                                                                         |
 |   R   | [Basic Calculation](/database/cards/wazacards/ST/08-001_metagross/STW08-002.png)<br>[Upside Down](/database/cards/wazacards/ST/07-001_gengar/STW07-003.png)                                                                                                                                                                                  |
 
-#### 27
+#### 32
 
 |   Q   | I successfully passed the Enekoro roll for Metagross' move "Basic Calculation", and the Charakoro result was {st}. <br>On the opponent's next turn, my opponent successfully passed the Enekoro and Charakoro rolls for Gengar's move "Shadow Bind". <br>In this case, what will be the orientation of the Charakoro I roll on my next turn? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Due to the "Shadow Bind" Charakoro effect, you will be unable to roll the Charakoro.                                                                                                                                                                                                                                                         |
 |   R   | [Basic Calculation](/database/cards/wazacards/ST/08-001_metagross/STW08-002.png)<br>[Shadow Bind](/database/cards/wazacards/ST/07-001_gengar/STW07-004.png)                                                                                                                                                                                  |
 
-#### 28
+#### 33
 
 |   Q   | Due to the self-damage effect of Metagross' move "Explosion", Metagross also took damage, and both Pokémon lost all their HP at the same time. <br>In this case, who wins or loses? |
 | :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | You lose. <br>If both Pokémon lose all their HP at the same time, the player who used the move loses.                                                                               |
 |   R   | [Explosion](/database/cards/wazacards/ST/08-001_metagross/STW08-007.png)                                                                                                            |
 
-#### 29
+#### 34
 
 |   Q   | When Lucario's HP was 120, I successfully passed the Enekoro and Charakoro rolls for Lucario's move "Aura Knuckle". <br>In this case, can I deal additional damage? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | No, you can't. <br>You can only deal additional damage via the Charakoro effect of "Aura Knuckle" when HP is 80 or less.                                            |
 |   R   | [Aura Knuckle](/database/cards/wazacards/ST/09-001_lucario/STW09-003.png)                                                                                           |
 
-#### 30
+#### 35
 
 |   Q   | I used Grimer's move "Poison Gas". <br>The Enekoro roll succeeded, but the Charakoro roll failed. <br>On my next turn, if I succeed at the Enekoro and Charakoro rolls for Grimer's move "Toxic Blast", can I deal additional damage? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | Yes, you can.                                                                                                                                                                                                                         |
 |   R   | [Poison Gas](/database/cards/wazacards/EB01/01-006_grimer/EBW01-051.png)<br>[Toxic Blast](/database/cards/wazacards/EB01/01-006_grimer/EBW01-058.png)                                                                                 |
 
-#### 31
+#### 36
 
 |   Q   | My opponent used Pikachu's move "Electric Rush". <br>The first Enekoro and Charakoro rolls were successful, but the second Enekoro roll failed. <br>On my next turn, if I succeed at the Enekoro and Charakoro rolls for Grimer's move "Harassment Venom", can I deal additional damage? |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Yes, you can.                                                                                                                                                                                                                                                                            |
 |   R   | [Harassment Venom](/database/cards/wazacards/EB01/01-006_grimer/EBW01-060.png)<br>[Electric Rush](/database/cards/wazacards/ST/04-001_pikachu/STW04-003.png)                                                                                                                             |
 
-#### 32
+#### 37
+
+|   Q   | My opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll failed, and the Charakoro roll failed. <br>On my next turn, if I succeed at the Enekoro and Charakoro rolls for Grimer's move "Harassment Venom", can I deal additional damage? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | No, you can't.                                                                                                                                                                                                                                              |
+|   R   | [Harassment Venom](/database/cards/wazacards/EB01/01-006_grimer/EBW01-060.png)<br>[Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)                                                                                           |
+
+#### 38
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Onix's move "Rock Wall". <br>On my opponent's next turn, they successfully used Pikachu's move "Electric Rush" twice. <br>In this case, how much damage do I take? |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 0 damage. <br>Each time you take a hit from a move, you can reduce the damage you take by 30.                                                                                                                                |
 |   R   | [Rock Wall](/database/cards/wazacards/EB01/01-005_onix/EBW01-043.png)<br>[Electric Rush](/database/cards/wazacards/ST/04-001_pikachu/STW04-003.png)                                                                          |
 
-#### 33
+#### 39
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Onix's move "Rock Wall". <br>On my opponent's next turn, they successfully rolled the Charakoro for Zapdos' move "Volt Rush" twice. <br>In this case, how much damage do I take? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 40 damage. <br>You can reduce the damage taken by 30 from the total damage dealt by "Volt Rush".                                                                                                                                           |
 |   R   | [Rock Wall](/database/cards/wazacards/EB01/01-005_onix/EBW01-043.png)<br>[Volt Rush](/database/cards/wazacards/EB01/01-004_zapdos/EBW01-033.png)                                                                                           |
 
-#### 34
+#### 40
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Pinsir's move "Pincers Charge". <br>How is the effect "On your next turn, increase the number of Enekoro you roll by 1." applied? <br>Also, who chooses which Enekoro to add?                                                                                          |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | After rolling 3 Enekoro, choose 1 of them and roll it again. <br>All the Energy revealed during this process counts as the Energy produced this turn. <br>If you have 4 or more Enekoro, you may add any Enekoro of your choice and roll them all at the same time. <br>The player rolling the Enekoro chooses which one to add. |
 |   R   | [Pincers Charge](/database/cards/wazacards/EB01/01-001_pinsir/EBW01-006.png)                                                                                                                                                                                                                                                     |
 
-#### 35
+#### 41
 
 |   Q   | I used Pinsir's move "Guillotine". <br>The Enekoro roll showed 4 Grass {G} Energy, and the Charakoro roll was {st}. <br>In this case, can I deal damage? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | No, you can't. <br>As the Enekoro roll failed, the move fails. <br>In this case, the Charakoro check is not carried out, and the turn ends.              |
 |   R   | [Guillotine](/database/cards/wazacards/EB01/01-001_pinsir/EBW01-004.png)                                                                                 |
 
-#### 36
+#### 42
 
 |   Q   | Due to the Charakoro effect of Articuno's move "Ice Wing", the opponent has to roll 1 Enekoro less during their next turn. <br>Who chooses which Enekoro to remove? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | The opponent. <br>The player rolling the Enekoro chooses which one to remove.                                                                                       |
 |   R   | [Ice Wing](/database/cards/wazacards/EB01/01-003_articuno/EBW01-021.png)                                                                                            |
 
-#### 37
+#### 43
 
 |   Q   | Due to the Charakoro effect of Charmander's move "Heat Up", I have 2 more Enekoro to roll on my next turn. <br>However, due to the Charakoro effect of Articuno's move "Cold Breath", I also have 2 Enekoro less to roll on my next turn. <br>In this case, how many Enekoro can I roll on my next turn? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 3 Enekoro.                                                                                                                                                                                                                                                                                               |
 |   R   | [Cold Breath](/database/cards/wazacards/EB01/01-003_articuno/EBW01-028.png)<br>[Heat Up](/database/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                                   |
 
-#### 38
+#### 44
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Zapdos' move "Thunder Chain". <br>How is the effect "Reroll your Charakoro. (Can be repeated until it fails.)" applied?                       |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | Roll the Charakoro until a result other than {st}{ba}{do} appears. <br>Inflict damage on your opponent's Pokémon equal to the number of times {st}{ba}{do} appeared multiplied by 30, plus the base 30. |
 |   R   | [Thunder Chain](/database/cards/wazacards/EB01/01-004_zapdos/EBW01-039.png)                                                                                                                             |
 
-#### 39
+#### 45
+
+|   Q   | While the Charakoro effect of the opponent's Sableye's move "Trip Over" was active, I used Zapdos' move "Thunder Chain". <br>How is the effect "{st}{ba}{do}: This attack does 30 more damage. Reroll your Charakoro. (Can be repeated until it fails.)" applied? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | As the orientation of all the Charakoro rolled next turn will be {do}, you can keep rerolling your Charakoro until you deal enough damage to knock out the opponent's Pokémon.                                                                                    |
+|   R   | [Thunder Chain](/database/cards/wazacards/EB01/01-004_zapdos/EBW01-039.png)                                                                                                                                                                                       |
+
+#### 46
 
 |   Q   | Due to the self-damage effect of Moltres' move "Fire Wing", Moltres also took damage, and both Pokémon lost all their HP at the same time. <br>In this case, who wins or loses? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | You lose. <br>If both Pokémon lose all their HP at the same time, the player who used the move loses.                                                                           |
 |   R   | [Fire Wing](/database/cards/wazacards/EB01/01-002_moltres/EBW01-011.png)                                                                                                        |
 
-#### 40
+#### 47
 
 |   Q   | While the Charakoro effect of Moltres' move "Fly" ({st}{s1}{s2}) was active, my opponent successfully passed the Enekoro and Charakoro rolls for Squirtle's move "Bubble Beam". <br>In this case, how much damage do I take? <br>Also, how many Enekoro can I roll on my next turn? |
 | :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 0 damage. <br>Due to the "Fly" Charakoro effect, you don't take damage from that move. <br>However, since any other effects of attacks still happen, you will roll 1 Enekoro less next turn.                                                                                        |
 |   R   | [Fly](/database/cards/wazacards/EB01/01-002_moltres/EBW01-020.png)<br>[Bubble Beam](/database/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                                     |
 
-#### 41
+#### 48
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Bulbasaur's move "Leech Seed". <br>How is the effect "On your next turn, increase the number of Enekoro you roll by 1." applied?                                                                                                                                                             |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | First, roll 3 Enekoro. <br>Next, choose 1 of the rolled Enekoro and roll it again. <br>The player rolling the Enekoro chooses which one to add. <br>All the Energy revealed during this process counts as the Energy produced this turn. <br>If you have 4 or more Enekoro, you may add any Enekoro of your choice and roll them all at the same time. |
 |   R   | [Leech Seed](/database/cards/wazacards/ST/01-001_bulbasaur/STW01-003.png)                                                                                                                                                                                                                                                                              |
 
-#### 42
+#### 49
 
 |   Q   | When Bulbasaur's HP was 120, I successfully passed the Enekoro and Charakoro rolls for Bulbasaur's move "Giga Drain". <br>In this case, can I raise its HP to 160? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | No, you can't. Bulbasaur's max HP is 120.                                                                                                                          |
 |   R   | [Giga Drain](/database/cards/wazacards/ST/01-001_bulbasaur/STW01-006.png)                                                                                          |
 
-#### 43
+#### 50
 
 |   Q   | Due to the self-damage effect of Bulbasaur's move "Reckless Charge", Bulbasaur also took damage, and both Pokémon lost all their HP at the same time. <br>In this case, who wins or loses? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | You lose. <br>If both Pokémon lose all their HP at the same time, the player who used the move loses.                                                                                      |
 |   R   | [Reckless Charge](/database/cards/wazacards/ST/01-001_bulbasaur/STW01-005.png)                                                                                                             |
 
-#### 44
+#### 51
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Charmander's move "Heat Up". <br>How is the effect "On your next turn, increase the number of Enekoro you roll by 2." applied? <br>Also, who chooses which Enekoro to add?                                                                                                                     |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | First, roll 3 Enekoro. <br>Next, choose 2 of the rolled Enekoro and roll them again. <br>If you have 4 or more Enekoro, you may add any Enekoro of your choice and roll them all at the same time. <br>All the Energy revealed during this process counts as the Energy produced this turn. <br>The player rolling the Enekoro chooses which one to add. |
 |   R   | [Heat Up](/database/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                                                                                                                                                                  |
 
-#### 45
+#### 52
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Charmander's move "Flare Storm". <br>I got 5 Fire {R} Energy symbols. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | 70 damage.                                                                                                                                                                                  |
 |   R   | [Flare Storm](/database/cards/wazacards/ST/02-001_charmander/STW02-005.png)                                                                                                                 |
 
-#### 46
+#### 53
 
 |   Q   | On my previous turn, I successfully passed the Enekoro and Charakoro rolls for Squirtle's move "Shell Attack". <br>On my opponent's next turn, my opponent used Bulbasaur's move "Vine Whip". <br>The Enekoro roll succeeded, but the Charakoro roll failed. <br>In this case, how much damage do I take? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 0 damage.                                                                                                                                                                                                                                                                                                 |
 |   R   | [Shell Attack](/database/cards/wazacards/ST/03-001_squirtle/STW03-004.png)<br>[Vine Whip](/database/cards/wazacards/ST/01-001_bulbasaur/STW01-001.png)                                                                                                                                                    |
 
-#### 47
+#### 54
 
 |   Q   | On my previous turn, I successfully passed the Enekoro and Charakoro rolls for Squirtle's move "Shell Attack". <br>On my opponent's next turn, my opponent used Bulbasaur's move "Vine Whip" and successfully passed the Enekoro and Charakoro rolls. <br>In this case, how much damage do I take? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 10 damage.                                                                                                                                                                                                                                                                                         |
 |   R   | [Shell Attack](/database/cards/wazacards/ST/03-001_squirtle/STW03-004.png)<br>[Vine Whip](/database/cards/wazacards/ST/01-001_bulbasaur/STW01-001.png)                                                                                                                                             |
 
-#### 48
+#### 55
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Pikachu's move "Electric Rush". <br>How is the effect "Use 'Electric Rush' 1 more time. (Can be repeated until it fails.)" applied? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Roll the Enekoro and Charakoro again to attempt "Electric Rush". <br>Repeat this until you fail either the Enekoro or Charakoro rolls.                                                        |
 |   R   | [Electric Rush](/database/cards/wazacards/ST/04-001_pikachu/STW04-003.png)                                                                                                                    |
 
-#### 49
+#### 56
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Pikachu's move "Thunderbolt". <br>How is the effect "On your next turn, reduce the number of Enekoro you roll by 2." applied? <br>Also, who chooses which Enekoro to remove? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | Choose any 1 of your 3 Enekoro and roll it. <br>The player rolling the Enekoro chooses which one to remove.                                                                                                                            |
 |   R   | [Thunderbolt](/database/cards/wazacards/ST/04-001_pikachu/STW04-004.png)                                                                                                                                                               |
 
-#### 50
+#### 57
 
 |   Q   | Due to the self-damage effect of Pikachu's move "Volt Tackle", Pikachu also took damage, and both Pokémon lost all their HP at the same time. <br>In this case, who wins or loses? |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | You lose. <br>If both Pokémon lose all their HP at the same time, the player who used the move loses.                                                                              |
 |   R   | [Volt Tackle](/database/cards/wazacards/ST/04-001_pikachu/STW04-006.png)                                                                                                           |
 
-#### 51
+#### 58
 
 |   Q   | My opponent successfully passed the Enekoro and Charakoro rolls for Bulbasaur's move "Leech Seed", so on my next turn, I will roll 1 Enekoro less. <br>On my next turn, with 2 Enekoro remaining, I successfully passed the Enekoro and Charakoro rolls for Pikachu's move "Electric Rush". <br>When I use "Electric Rush" for the 2nd time in a row, how many Enekoro do I have to use? |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 2 Enekoro. <br>Even if you continue to succeed, the number of Enekoro you can roll remains at 2.                                                                                                                                                                                                                                                                                         |
 |   R   | [Electric Rush](/database/cards/wazacards/ST/04-001_pikachu/STW04-003.png)<br>[Leech Seed](/database/cards/wazacards/ST/01-001_bulbasaur/STW01-003.png)                                                                                                                                                                                                                                  |
 
-#### 52
+#### 59
 
 |   Q   | On the first turn of the match, with 2 Enekoro, I successfully passed the Enekoro and Charakoro rolls for Pikachu's move "Electric Rush". <br>When I use "Electric Rush" for the 2nd time in a row, how many Enekoro do I have to use? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 2 Enekoro. <br>Even if you continue to succeed, the number of Enekoro you can roll remains at 2.                                                                                                                                       |
 |   R   | [Electric Rush](/database/cards/wazacards/ST/04-001_pikachu/STW04-003.png)                                                                                                                                                             |
 
-#### 53
+#### 60
 
 |   Q   | I used Eevee's move "Take Down". <br>The Enekoro roll showed 3 Flying {Y} Energy, and the Charakoro roll was {s1}. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 30 damage.                                                                                                                                                                     |
 |   R   | [Take Down](/database/cards/wazacards/ST/05-001_eevee/STW05-003.png)                                                                                                           |
 
-#### 54
+#### 61
 
 |   Q   | I used Eevee's move "Best Dash". <br>How many Energy of which type do I need to succeed? |
 | :---: | :--------------------------------------------------------------------------------------- |
 |   A   | This move succeeds as long as you have 5 Energy of any type.                             |
 |   R   | [Best Dash](/database/cards/wazacards/ST/05-001_eevee/STW05-005.png)                     |
 
-#### 55
+#### 62
 
 |   Q   | Due to the self-damage effect of Eevee's move "Take Down", Eevee also took damage, and both Pokémon lost all their HP at the same time. <br>In this case, who wins or loses? |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | You lose. <br>If both Pokémon lose all their HP at the same time, the player who used the move loses.                                                                        |
 |   R   | [Take Down](/database/cards/wazacards/ST/05-001_eevee/STW05-003.png)                                                                                                         |
 
-#### 56
+#### 63
 
 |   Q   | I successfully passed the Enekoro and Charakoro rolls for Mew's move "Psychic". <br>My opponent rolled their Enekoro, and got one Grass {G} Energy, one Fire {R} Energy and one Water {W} Energy. <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | 30 damage. <br>Since the number of the most common Energy type is 1, 1 x 10 = 10 damage is added.                                                                                                                                                             |
 |   R   | [Psychic](/database/cards/wazacards/ST/06-001_mew/STW06-006.png)                                                                                                                                                                                              |
 
-#### 57
+#### 64
 
 |   Q   | My opponent successfully passed the Enekoro and Charakoro rolls for Pikachu's move "Gnaw", and I took 40 damage. <br>On my next turn, I successfully passed the Enekoro and Charakoro rolls for Mew's move "Reflection". <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 20 damage. <br>"The damage of your opponent's last selected attack" is 10 damage. <br>Because the Charakoro effect of "Reflection" allows you to deal 2 times that amount, the damage is 10 x 2 = 20 damage.                                                                         |
 |   R   | [Reflection](/database/cards/wazacards/ST/06-001_mew/STW06-007.png)<br>[Gnaw](/database/cards/wazacards/ST/04-001_pikachu/STW04-001.png)                                                                                                                                             |
 
-#### 58
+#### 65
 
 |   Q   | My opponent successfully passed the Enekoro and Charakoro rolls for Pikachu's move "Iron Tail", and I took 20 damage. <br>On my next turn, I successfully passed the Enekoro rolls for Mew's move "Reflection". <br>In this case, how much damage do I deal to my opponent? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -600,7 +649,7 @@
 
 |   Q   | How many types of Pokémon appear on Characards?                                                                            |
 | :---: | :------------------------------------------------------------------------------------------------------------------------- |
-|   A   | There are 11 types. <br>These are Grass, Fire, Water, Electric, Psychic, Fighting, Dark, Steel, Dragon, Flying and Normal. |
+|   A   | There are 11 types. <br>These are Grass, Fire, Water, Electric, Psychic, Fighting, Dark, Steel, Flying, Dragon and Normal. |
 
 #### 33
 
@@ -666,6 +715,40 @@
 
 |   Q   | Due to a Charakoro effect, I would like to swap out my custom chips during a battle. <br>In this case, is it possible to swap any faces other than the custom chips? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | No, you can't.                                                                                                                                                       |
+|   A   | No, you can't. <br>![Swapping custom chips during battle](../../extras/icons/faq/img_customchips.webp)                                                               |
 
-![](../extras/icons/faq/img_customchips.webp)
+#### 44
+
+|   Q   | Can I mix and match the Wazacards for Bulbasaur from the Evolution Set with those from the Starter Set?                                                                       |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | Yes, you can. <br>As long as the Pokémon's name on the top-left corner of the Wazacard matches the one on the Characard, you can mix and match Wazacards from different sets. |
+
+#### 45
+
+|   Q   | Can I use the move "Evolution Chance!" on the first turn? |
+| :---: | :-------------------------------------------------------- |
+|   A   | Yes, you can.                                             |
+
+#### 46
+
+|   Q   | After successfully passing the Evokoro roll for Bulbasaur's move "Evolution Chance!", can I use Ivysaur's move "Evolution Chance!" on the next turn? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | No, you can't. <br>You can't use moves with the same name consecutively.                                                                             |
+
+#### 47
+
+|   Q   | When a Charakoro effect that reduces the number of Enekoro is active, do I need to reduce the number of Evokoro? |
+| :---: | :--------------------------------------------------------------------------------------------------------------- |
+|   A   | No, you do not need to reduce the number of Evokoro.                                                             |
+
+#### 48
+
+|   Q   | Can I start a battle with Ivysaur?                                                                |
+| :---: | :------------------------------------------------------------------------------------------------ |
+|   A   | No, you can't. <br>You can't start a battle with a Pokémon that has "Evolution" on the Characard. |
+
+#### 49
+
+|   Q   | Do I need to show the opponent the Enekoro I wish to add with evolution during battle preparation?                                                                                                                                                                                                         |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | No, you don't need to show them during battle preparation. <br>When you add your Enekoro, please show your opponent the additional Enekoro you wish to add. <br>If you are adding Enekoro through evolution, you can't swap an Enekoro you were already using for another one once the battle has started. |

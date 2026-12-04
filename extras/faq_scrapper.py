@@ -96,7 +96,6 @@ def process_faq(url):
     return faq_text
 
 
-# def strip_line(line):
 faq = "# PLAKORO FAQ\n\n## ワザカードについて about skill cards"
 faq += process_faq(url_wazac)
 
@@ -104,6 +103,8 @@ faq += "\n\n## 基本ルールについて about basic rules"
 faq += process_faq(url_basic)
 faq += "\n"
 
+# When importing to crowdin, that ! gives errors and splits the strings, better without it.
+faq = re.sub("進化チャンス！", "進化チャンス", faq)
 
 with open("extras/faq_jp.md", "w", encoding="utf-8") as f:
     f.write(re.sub(r"<br>\n", r" |\n", faq))

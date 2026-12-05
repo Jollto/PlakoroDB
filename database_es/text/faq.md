@@ -4,10 +4,10 @@
 
 #### 1
 
-|  Q  | While the Charakoro effect of Charmeleon's "Cinder Cloud" was active, my opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
-| :-: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | No, no puedes.                                                                                                                                                                                                                                                                                 |
-|  R  | [¡Evolución!](/database_es/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Nube Ceniza](/database_es/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                                                  |
+|  Q  | Mientras que el efecto de Charakoro del ataque de Charmeleon "Nube Ceniza" estaba activo, mi rival ha lanzado usó el ataque de Bulbasaur "¡Evolución!". <br>La tirada de Evokoro fue exitosa, y la tirada de Charakoro fue {do}. <br>En este caso, ¿puedo evolucionar a Bulbasaur a Ivysaur usando "¡Evolución!"? |
+| :-: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|  A  | No, no puedes.                                                                                                                                                                                                                                                                                                                    |
+|  R  | [¡Evolución!](/database_es/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Nube Ceniza](/database_es/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                                                                                     |
 
 #### 2
 
@@ -25,10 +25,10 @@
 
 #### 4
 
-|  Q  | While the Charakoro effect of the opponent's Ivysaur's "Sleep Powder" was active, I used Charmander's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Charmander into Charmeleon using "Evolution Chance!"? |
-| :-: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | No, no puedes.                                                                                                                                                                                                                                                                                        |
-|  R  | [Evolution Chance!](/database/cards/wazacards/ES/02-001_charizard/ESW02-004.png)<br>[Sleep Powder](/database/cards/wazacards/ES/01-001_venusaur/ESW01-006.png)                                                                                                                                                        |
+|  Q  | While the Charakoro effect of the opponent's Ivysaur's "Sleep Powder" was active, I used Charmander's move "Evolution Chance!". <br>La tirada de Evokoro fue exitosa, y la tirada de Charakoro fue {do}. <br>In this case, can I evolve Charmander into Charmeleon using "Evolution Chance!"? |
+| :-: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  A  | No, no puedes.                                                                                                                                                                                                                                                                                                |
+|  R  | [Evolution Chance!](/database/cards/wazacards/ES/02-001_charizard/ESW02-004.png)<br>[Sleep Powder](/database/cards/wazacards/ES/01-001_venusaur/ESW01-006.png)                                                                                                                                                                |
 
 #### 5
 

@@ -42,12 +42,14 @@ The attacks your Pokémon can use. It has the attack name, it's type, the name o
 
 ![Wazacard](/database/cards/wazacards/ST/04-001_pikachu/STW04-006.png)
 
-> In this example, **Volt Tackle** is an Electric attack and it can only be used by Pikachu. It needs 4 Electric Energies to deal 40 damage, has the effect of dealing 30 damage to Pikachu, and it can also deal 40 additional damage to your opponent's Pokémon if it lands *Standing*, *Back* or *Down*.
-
-
+> In this example, **Volt Tackle** is an Electric attack and it can only be used by Pikachu. It needs 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=16px>Electric Energies to deal 40 damage, has the effect of dealing 30 damage to Pikachu, and it can also deal 40 additional damage to your opponent's Pokémon if it lands <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=22px>*Standing*, <img src="../../extras/icons/direction/back.webp" alt="Back" width=22px>*Back* or <img src="../../extras/icons/direction/down.webp" alt="Down" width=22px>*Down*.
 
 > [!WARNING]
-> Not all effects are good for you. Specially, many Charakoro effects that apply when your Charakoro lands <img src="../../extras/icons/direction/handstand.webp" alt="Handstand" width=22px vertical-align="middle"> are bad for you!
+> Not all effects are good for you. Specially, many Charakoro effects that apply when your Charakoro lands <img src="../../extras/icons/direction/handstand.webp" alt="Handstand" width=22px>Handstand are bad for you!
+
+<img src="../../extras/icons/types/electric.webp" alt="Electric" width=22px><img src="../../extras/icons/types/electric.webp" alt="Electric" width=20px><img src="../../extras/icons/types/electric.webp" alt="Electric" width=18px><img src="../../extras/icons/types/electric.webp" alt="Electric" width=16px><img src="../../extras/icons/types/electric.webp" alt="Electric" width=14px><img src="../../extras/icons/types/electric.webp" alt="Electric" width=12px><img src="../../extras/icons/types/electric.webp" alt="Electric" width=10px><img src="../../extras/icons/types/electric.webp" alt="Electric" width=8px>
+
+<img src="../../extras/icons/types/electric.webp" alt="Electric" width=22px>22<img src="../../extras/icons/types/electric.webp" alt="Electric" width=20px>20<img src="../../extras/icons/types/electric.webp" alt="Electric" width=18px>18<img src="../../extras/icons/types/electric.webp" alt="Electric" width=16px>16<img src="../../extras/icons/types/electric.webp" alt="Electric" width=14px>14<img src="../../extras/icons/types/electric.webp" alt="Electric" width=12px>12<img src="../../extras/icons/types/electric.webp" alt="Electric" width=11px>11<img src="../../extras/icons/types/electric.webp" alt="Electric" width=10px>10<img src="../../extras/icons/types/electric.webp" alt="Electric" width=8px>8
 
 ## Products
 

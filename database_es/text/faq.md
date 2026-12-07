@@ -165,10 +165,10 @@
 
 #### 24
 
-|  Q  | I used Rayquaza's move "Dragon Burst". <br>The Enekoro roll was {R}{L}, {R}{L}, {R}{L}, and the Charakoro roll was {st}. <br>En este caso, ¿cuánto daño hago a mi rival?        |
-| :-: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | 70 damage. <br>In addition to the base 10 damage, due to the Charakoro effect of "Dragon Burst", you can add 20 damage for each {L} Energy produced, adding 20 x 3 = 60 damage. |
-|  R  | [Explosión Dragón](/database_es/cards/wazacards/EB02/02-005_rayquaza/EBW02-049.png)                                                                                                                             |
+|  Q  | I used Rayquaza's move "Dragon Burst". <br>The Enekoro roll was {R}{L}, {R}{L}, {R}{L}, and the Charakoro roll was {st}. <br>En este caso, ¿cuánto daño hago a mi rival?                |
+| :-: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  A  | 70 puntos de daño. <br>In addition to the base 10 damage, due to the Charakoro effect of "Dragon Burst", you can add 20 damage for each {L} Energy produced, adding 20 x 3 = 60 damage. |
+|  R  | [Explosión Dragón](/database_es/cards/wazacards/EB02/02-005_rayquaza/EBW02-049.png)                                                                                                                                     |
 
 #### 25
 
@@ -193,10 +193,10 @@
 
 #### 28
 
-|  Q  | Due to the Charakoro effect of Tinkatink's move "Hammer Strike", I have 2 Enekoro less to roll on my next turn. <br>On my opponent's next turn, due to the Charakoro effect of Lucario's move "Force Palm", I will have 1 Enekoro less to roll on my next turn. <br>In this case, how many Enekoro can I roll on my next turn? |
-| :-: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | 0 Enekoro. <br>Even on a turn where you have 0 Enekoro to roll, select the move you wish to use for that turn and roll only the Charakoro. <br>After the outcome is known, the turn will end.                                                                                                                  |
-|  R  | [Golpe Martillo](/database_es/cards/wazacards/EB02/02-002_tinkatink/EBW02-013.png)<br>[Palmeo](/database_es/cards/wazacards/ST/09-001_lucario/STW09-002.png)                                                                                                                                                                                                   |
+|  Q  | Due to the Charakoro effect of Tinkatink's move "Hammer Strike", I have 2 Enekoro less to roll on my next turn. <br>On my opponent's next turn, due to the Charakoro effect of Lucario's move "Force Palm", I will have 1 Enekoro less to roll on my next turn. En este caso, ¿Cuántos Enekoro puedo tirar en mi próximo turno? |
+| :-: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  A  | 0 Enekoro. <br>Even on a turn where you have 0 Enekoro to roll, select the move you wish to use for that turn and roll only the Charakoro. <br>After the outcome is known, the turn will end.                                                                                                                   |
+|  R  | [Golpe Martillo](/database_es/cards/wazacards/EB02/02-002_tinkatink/EBW02-013.png)<br>[Palmeo](/database_es/cards/wazacards/ST/09-001_lucario/STW09-002.png)                                                                                                                                                                                                    |
 
 #### 29
 
@@ -298,10 +298,10 @@
 
 #### 43
 
-|  Q  | Due to the Charakoro effect of Charmander's move "Heat Up", I have 2 more Enekoro to roll on my next turn. <br>However, due to the Charakoro effect of Articuno's move "Cold Breath", I also have 2 Enekoro less to roll on my next turn. <br>In this case, how many Enekoro can I roll on my next turn? |
-| :-: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | 3 Enekoro.                                                                                                                                                                                                                                                                                                               |
-|  R  | [Aliento Frío](/database_es/cards/wazacards/EB01/01-003_articuno/EBW01-028.png)<br>[Calentar](/database_es/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                                                           |
+|  Q  | Due to the Charakoro effect of Charmander's move "Heat Up", I have 2 more Enekoro to roll on my next turn. <br>However, due to the Charakoro effect of Articuno's move "Cold Breath", I also have 2 Enekoro less to roll on my next turn. En este caso, ¿Cuántos Enekoro puedo tirar en mi próximo turno? |
+| :-: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  A  | 3 Enekoro.                                                                                                                                                                                                                                                                                                                |
+|  R  | [Aliento Frío](/database_es/cards/wazacards/EB01/01-003_articuno/EBW01-028.png)<br>[Calentar](/database_es/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                                                            |
 
 #### 44
 
@@ -363,7 +363,7 @@
 
 |  Q  | I successfully passed the Enekoro and Charakoro rolls for Charmander's move "Flare Storm". <br>I got 5 Fire {R} Energy symbols. <br>En este caso, ¿cuánto daño hago a mi rival? |
 | :-: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | 70 damage.                                                                                                                                                                                      |
+|  A  | 70 puntos de daño.                                                                                                                                                                              |
 |  R  | [Tormenta de Llamas](/database_es/cards/wazacards/ST/02-001_charmander/STW02-005.png)                                                                                                                           |
 
 #### 53

@@ -74,10 +74,10 @@
 
 #### 11
 
-|   Q   | Mientras que el efecto de Charakoro del ataque de Altaria "Vuelo" ({st}{s1}{s2}) estaba activo, mi rival ha lanzado con éxito las tiradas de Enekoro y Charakoro para el ataque de Squirtle "Rayo Burbuja". <br>En este caso, ¿cuánto daño recibo? <br>Además, ¿cuántos Enekoro puedo lanzar en mi siguiente turno? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   A   | 0 puntos de daño. <br>Debido al efecto de Charakoro de "Vuelo", no recibes daño de ese ataque. <br>Pero, como los otros efectos del ataque aún suceden, tirarás 1 Enekoro menos el próximo turno.                                                                                                                   |
-|   R   | [Vuelo](/database_es/cards/wazacards/ST/10-001_altaria/STW10-005.png)<br>[Rayo Burbuja](/database_es/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                                                              |
+|   Q   | Mientras que el efecto de Charakoro del ataque de Altaria "Vuelo" ({st}{s1}{s2}) estaba activo, mi rival ha lanzado con éxito las tiradas de Enekoro y Charakoro para el ataque de Squirtle "Rayo Burbuja". <br>En este caso, ¿cuánto daño recibo? <br>Además, ¿cuántos Enekoro puedo lanzar en mi próximo turno? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | 0 puntos de daño. <br>Debido al efecto de Charakoro de "Vuelo", no recibes daño de ese ataque. <br>Pero, como los otros efectos del ataque aún suceden, tirarás 1 Enekoro menos el próximo turno.                                                                                                                 |
+|   R   | [Vuelo](/database_es/cards/wazacards/ST/10-001_altaria/STW10-005.png)<br>[Rayo Burbuja](/database_es/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                                                            |
 
 #### 12
 
@@ -193,10 +193,10 @@
 
 #### 28
 
-|   Q   | Due to the Charakoro effect of Tinkatink's move "Hammer Strike", I have 2 Enekoro less to roll on my next turn. <br>On my opponent's next turn, due to the Charakoro effect of Lucario's move "Force Palm", I will have 1 Enekoro less to roll on my next turn. En este caso, ¿Cuántos Enekoro puedo tirar en mi próximo turno? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   A   | 0 Enekoro. <br>Even on a turn where you have 0 Enekoro to roll, select the move you wish to use for that turn and roll only the Charakoro. <br>After the outcome is known, the turn will end.                                                                                                                                   |
-|   R   | [Golpe Martillo](/database_es/cards/wazacards/EB02/02-002_tinkatink/EBW02-013.png)<br>[Palmeo](/database_es/cards/wazacards/ST/09-001_lucario/STW09-002.png)                                                                                                                                                                    |
+|   Q   | Due to the Charakoro effect of Tinkatink's move "Hammer Strike", I have 2 Enekoro less to roll on my next turn. <br>On my opponent's next turn, due to the Charakoro effect of Lucario's move "Force Palm", I will have 1 Enekoro less to roll on my next turn. <br>En este caso, ¿cuántos Enekoro puedo tirar en mi próximo turno? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | 0 Enekoro. <br>Even on a turn where you have 0 Enekoro to roll, select the move you wish to use for that turn and roll only the Charakoro. <br>After the outcome is known, the turn will end.                                                                                                                                       |
+|   R   | [Golpe Martillo](/database_es/cards/wazacards/EB02/02-002_tinkatink/EBW02-013.png)<br>[Palmeo](/database_es/cards/wazacards/ST/09-001_lucario/STW09-002.png)                                                                                                                                                                        |
 
 #### 29
 
@@ -298,10 +298,10 @@
 
 #### 43
 
-|   Q   | Due to the Charakoro effect of Charmander's move "Heat Up", I have 2 more Enekoro to roll on my next turn. <br>However, due to the Charakoro effect of Articuno's move "Cold Breath", I also have 2 Enekoro less to roll on my next turn. En este caso, ¿Cuántos Enekoro puedo tirar en mi próximo turno? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | 3 Enekoro.                                                                                                                                                                                                                                                                                                |
-|   R   | [Aliento Frío](/database_es/cards/wazacards/EB01/01-003_articuno/EBW01-028.png)<br>[Calentar](/database_es/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                            |
+|   Q   | Due to the Charakoro effect of Charmander's move "Heat Up", I have 2 more Enekoro to roll on my next turn. <br>However, due to the Charakoro effect of Articuno's move "Cold Breath", I also have 2 Enekoro less to roll on my next turn. <br>En este caso, ¿cuántos Enekoro puedo tirar en mi próximo turno? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   A   | 3 Enekoro.                                                                                                                                                                                                                                                                                                    |
+|   R   | [Aliento Frío](/database_es/cards/wazacards/EB01/01-003_articuno/EBW01-028.png)<br>[Calentar](/database_es/cards/wazacards/ST/02-001_charmander/STW02-002.png)                                                                                                                                                |
 
 #### 44
 
@@ -326,10 +326,10 @@
 
 #### 47
 
-|   Q   | While the Charakoro effect of Moltres' move "Fly" ({st}{s1}{s2}) was active, my opponent successfully passed the Enekoro and Charakoro rolls for Squirtle's move "Bubble Beam". <br>En este caso, ¿cuánto daño recibo? <br>Además, ¿cuántos Enekoro puedo lanzar en mi siguiente turno? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | 0 puntos de daño. <br>Debido al efecto de Charakoro de "Vuelo", no recibes daño de ese ataque. <br>Pero, como los otros efectos del ataque aún suceden, tirarás 1 Enekoro menos el próximo turno.                                                                                       |
-|   R   | [Vuelo](/database_es/cards/wazacards/EB01/01-002_moltres/EBW01-020.png)<br>[Rayo Burbuja](/database_es/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                                |
+|   Q   | While the Charakoro effect of Moltres' move "Fly" ({st}{s1}{s2}) was active, my opponent successfully passed the Enekoro and Charakoro rolls for Squirtle's move "Bubble Beam". <br>En este caso, ¿cuánto daño recibo? <br>Además, ¿cuántos Enekoro puedo lanzar en mi próximo turno? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   A   | 0 puntos de daño. <br>Debido al efecto de Charakoro de "Vuelo", no recibes daño de ese ataque. <br>Pero, como los otros efectos del ataque aún suceden, tirarás 1 Enekoro menos el próximo turno.                                                                                     |
+|   R   | [Vuelo](/database_es/cards/wazacards/EB01/01-002_moltres/EBW01-020.png)<br>[Rayo Burbuja](/database_es/cards/wazacards/ST/03-001_squirtle/STW03-005.png)                                                                                                                              |
 
 #### 48
 

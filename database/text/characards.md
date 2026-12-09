@@ -1,4 +1,4 @@
-# CharaCards
+# Characards
 
 ## Template
 
@@ -11,7 +11,7 @@
 
 ## Starter Set
 
-### [Bulbasaur](../cards/characards/STC01-001_bulbasaur.png)
+### [Bulbasaur](../cards/characards/ST/STC01-001_bulbasaur.png)
 
 | Name     | Bulbasaur |
 | -------- | --------- |
@@ -22,7 +22,7 @@
 
 [Bulbasaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st01/01/img_characard.webp)
 
-### [Charmander](../cards/characards/STC02-001_charmander.png)
+### [Charmander](../cards/characards/ST/STC02-001_charmander.png)
 
 | Name     | Charmander |
 | -------- | ---------- |
@@ -33,7 +33,7 @@
 
 [Charmander](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st02/01/img_characard.webp)
 
-### [Squirtle](../cards/characards/STC03-001_squirtle.png)
+### [Squirtle](../cards/characards/ST/STC03-001_squirtle.png)
 
 | Name     | Squirtle  |
 | -------- | --------- |
@@ -44,7 +44,7 @@
 
 [Squirtle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st03/01/img_characard.webp)
 
-### [Pikachu](../cards/characards/STC04-001_pikachu.png)
+### [Pikachu](../cards/characards/ST/STC04-001_pikachu.png)
 
 | Name     | Pikachu   |
 | -------- | --------- |
@@ -55,7 +55,7 @@
 
 [Pikachu](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st04/01/img_characard.webp)
 
-### [Eevee](../cards/characards/STC05-001_eevee.png)
+### [Eevee](../cards/characards/ST/STC05-001_eevee.png)
 
 | Name     | Eevee     |
 | -------- | --------- |
@@ -66,7 +66,7 @@
 
 [Eevee](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st05/01/img_characard.webp)
 
-### [Mew](../cards/characards/STC06-001_mew.png)
+### [Mew](../cards/characards/ST/STC06-001_mew.png)
 
 | Name     | Mew       |
 | -------- | --------- |
@@ -77,7 +77,7 @@
 
 [Mew](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st06/01/img_characard.webp)
 
-### [Gengar](../cards/characards/STC07-001_gengar.png)
+### [Gengar](../cards/characards/ST/STC07-001_gengar.png)
 
 | Name     | Gengar    |
 | -------- | --------- |
@@ -88,7 +88,7 @@
 
 [Gengar](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st07/01/img_characard.webp)
 
-### [Metagross](../cards/characards/STC08-001_metagross.png)
+### [Metagross](../cards/characards/ST/STC08-001_metagross.png)
 
 | Name     | Metagross |
 | -------- | --------- |
@@ -99,7 +99,7 @@
 
 [Metagross](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st08/01/img_characard.webp)
 
-### [Lucario](../cards/characards/STC09-001_lucario.png)
+### [Lucario](../cards/characards/ST/STC09-001_lucario.png)
 
 | Name     | Lucario   |
 | -------- | --------- |
@@ -110,7 +110,7 @@
 
 [Lucario](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st09/01/img_characard.webp)
 
-### [Altaria](../cards/characards/STC10-001_altaria.png)
+### [Altaria](../cards/characards/ST/STC10-001_altaria.png)
 
 | Name     | Altaria   |
 | -------- | --------- |
@@ -121,7 +121,7 @@
 
 [Altaria](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st10/01/img_characard.webp)
 
-### [Dragonite](../cards/characards/STC11-001_dragonite.png)
+### [Dragonite](../cards/characards/ST/STC11-001_dragonite.png)
 
 | Name     | Dragonite |
 | -------- | --------- |
@@ -132,9 +132,89 @@
 
 [Dragonite](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_characard.webp)
 
+## Evolution Set
+
+### [Ivysaur](../cards/characards/ES/ESC01-002_ivysaur.png)
+
+| Name      | Ivysaur   |
+| --------- | --------- |
+| Type      | Grass     |
+| Code      | ESC01-002 |
+| Weakness  | Fire      |
+| HP        | 150       |
+| Evolution | Yes       |
+| Enekoro   | 4         |
+
+[Ivysaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/02/img_characard.webp)
+
+### [Venusaur](../cards/characards/ES/ESC01-003_venusaur.png)
+
+| Name      | Venusaur  |
+| --------- | --------- |
+| Type      | Grass     |
+| Code      | ESC01-003 |
+| Weakness  | Fire      |
+| HP        | 180       |
+| Evolution | Yes       |
+| Enekoro   | 5         |
+
+[Venusaur](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es01/03/img_characard.webp)
+
+### [Charmeleon](../cards/characards/ES/ESC02-002_charmeleon.png)
+
+| Name      | Charmeleon |
+| --------- | ---------- |
+| Type      | Fire       |
+| Code      | ESC02-002  |
+| Weakness  | Water      |
+| HP        | 150        |
+| Evolution | Yes        |
+| Enekoro   | 4          |
+
+[Charmeleon](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/02/img_characard.webp)
+
+### [Charizard](../cards/characards/ES/ESC02-003_charizard.png)
+
+| Name      | Charizard |
+| --------- | --------- |
+| Type      | Fire      |
+| Code      | ESC02-003 |
+| Weakness  | Water     |
+| HP        | 180       |
+| Evolution | Yes       |
+| Enekoro   | 5         |
+
+[Charizard](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_characard.webp)
+
+### [Wartortle](../cards/characards/ES/ESC03-002_wartortle.png)
+
+| Name      | Wartortle |
+| --------- | --------- |
+| Type      | Water     |
+| Code      | ESC03-002 |
+| Weakness  | Electric  |
+| HP        | 150       |
+| Evolution | Yes       |
+| Enekoro   | 4         |
+
+[Wartortle](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/02/img_characard.webp)
+
+### [Blastoise](../cards/characards/ES/ESC03-003_blastoise.png)
+
+| Name      | Blastoise |
+| --------- | --------- |
+| Type      | Water     |
+| Code      | ESC03-003 |
+| Weakness  | Electric  |
+| HP        | 180       |
+| Evolution | Yes       |
+| Enekoro   | 5         |
+
+[Blastoise](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es03/03/img_characard.webp)
+
 ## Exploration Box 1
 
-### [Pinsir](../cards/characards/EBC01-001_pinsir.png)
+### [Pinsir](../cards/characards/EB01/EBC01-001_pinsir.png)
 
 | Name     | Pinsir    |
 | -------- | --------- |
@@ -145,7 +225,7 @@
 
 [Pinsir](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/03/img_characard.webp)
 
-### [Moltres](../cards/characards/EBC01-002_moltres.png)
+### [Moltres](../cards/characards/EB01/EBC01-002_moltres.png)
 
 | Name     | Moltres   |
 | -------- | --------- |
@@ -156,7 +236,7 @@
 
 [Moltres](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/06/img_characard.webp)
 
-### [Articuno](../cards/characards/EBC01-003_articuno.png)
+### [Articuno](../cards/characards/EB01/EBC01-003_articuno.png)
 
 | Name     | Articuno  |
 | -------- | --------- |
@@ -167,7 +247,7 @@
 
 [Articuno](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/04/img_characard.webp)
 
-### [Zapdos](../cards/characards/EBC01-004_zapdos.png)
+### [Zapdos](../cards/characards/EB01/EBC01-004_zapdos.png)
 
 | Name     | Zapdos    |
 | -------- | --------- |
@@ -178,7 +258,7 @@
 
 [Zapdos](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/05/img_characard.webp)
 
-### [Onix](../cards/characards/EBC01-005_onix.png)
+### [Onix](../cards/characards/EB01/EBC01-005_onix.png)
 
 | Name     | Onix      |
 | -------- | --------- |
@@ -189,7 +269,7 @@
 
 [Onix](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb01/02/img_characard.webp)
 
-### [Grimer](../cards/characards/EBC01-006_grimer.png)
+### [Grimer](../cards/characards/EB01/EBC01-006_grimer.png)
 
 | Name     | Grimer    |
 | -------- | --------- |
@@ -202,7 +282,7 @@
 
 ## Exploration Box 2
 
-### Greninja
+### [Greninja](../cards/characards/EB02/EBC02-001_greninja.png)
 
 | Name     | Greninja  |
 | -------- | --------- |
@@ -213,7 +293,7 @@
 
 [Greninja](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/01/img_characard.webp)
 
-### Tinkatink
+### [Tinkatink](../cards/characards/EB02/EBC02-002_tinkatink.png)
 
 | Name     | Tinkatink |
 | -------- | --------- |
@@ -224,7 +304,7 @@
 
 [Tinkatink](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/02/img_characard.webp)
 
-### Sableye
+### [Sableye](../cards/characards/EB02/EBC02-003_sableye.png)
 
 | Name     | Sableye   |
 | -------- | --------- |
@@ -235,7 +315,7 @@
 
 [Sableye](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/03/img_characard.webp)
 
-### Aggron
+### [Aggron](../cards/characards/EB02/EBC02-004_aggron.png)
 
 | Name     | Aggron    |
 | -------- | --------- |
@@ -246,7 +326,7 @@
 
 [Aggron](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/04/img_characard.webp)
 
-### Rayquaza
+### [Rayquaza](../cards/characards/EB02/EBC02-005_rayquaza.png)
 
 | Name     | Rayquaza  |
 | -------- | --------- |
@@ -257,7 +337,7 @@
 
 [Rayquaza](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/05/img_characard.webp)
 
-### Chansey
+### [Chansey](../cards/characards/EB02/EBC02-006_chansey.png)
 
 | Name     | Chansey   |
 | -------- | --------- |

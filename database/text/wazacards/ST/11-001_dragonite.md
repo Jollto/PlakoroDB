@@ -63,7 +63,7 @@
 
 | Name      | Dragon Blast                     |
 | --------- | -------------------------------- |
-| Japanese  | まわしげり                       |
+| Japanese  | ドラゴンブラスト                 |
 | Type      | Dragon                           |
 | Code      | STW11-004                        |
 | Pokémon   | Dragonite                        |
@@ -99,20 +99,20 @@
 
 #### Hurricane Tail
 
-| Name      | Hurricane Tail                                                                           |
-| --------- | ---------------------------------------------------------------------------------------- |
-| Japanese  | ハリケーンテール                                                                         |
-| Type      | Electric                                                                                 |
-| Code      | STW11-006                                                                                |
-| Pokémon   | Dragonite                                                                                |
-| Energy    | {L}{L}{C}{C}                                                                             |
-| Damage    | 20                                                                                       |
-| Effect    | Roll your Charakoro 3 times.                                                             |
-| Standing  | Each time the Charakoro roll succeeds with this attack, this attack does 20 more damage. |
-| Handstand |                                                                                          |
-| Back      |                                                                                          |
-| Down      |                                                                                          |
-| Sideways  | Each time the Charakoro roll succeeds with this attack, this attack does 20 more damage. |
+| Name      | Hurricane Tail                                                          |
+| --------- | ----------------------------------------------------------------------- |
+| Japanese  | ハリケーンテール                                                        |
+| Type      | Electric                                                                |
+| Code      | STW11-006                                                               |
+| Pokémon   | Dragonite                                                               |
+| Energy    | {L}{L}{C}{C}                                                            |
+| Damage    | 20                                                                      |
+| Effect    | Roll your Charakoro 3 times.                                            |
+| Standing  | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
+| Handstand |                                                                         |
+| Back      |                                                                         |
+| Down      |                                                                         |
+| Sideways  | Each time the Charakoro roll succeeds, this attack does 20 more damage. |
 
 [Hurricane Tail](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 
@@ -134,3 +134,24 @@
 | Sideways  |                                  |
 
 [Extreme Speed](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard07.webp)
+
+### Promo
+
+#### Storm Call ?
+
+| Name      | Storm Call ?                                                     |
+| --------- | ---------------------------------------------------------------- |
+| Japanese  | ストームコール                                                   |
+| Type      | Dragon                                                           |
+| Code      | PRW03-3-08                                                       |
+| Pokémon   | Dragonite                                                        |
+| Energy    | {W}{W}{L}{L}                                                     |
+| Damage    | 30                                                               |
+| Effect    |                                                                  |
+| Standing  | On your next turn, increase the number of Enekoro you roll by 2. |
+| Handstand |                                                                  |
+| Back      |                                                                  |
+| Down      |                                                                  |
+| Sideways  |                                                                  |
+
+[Storm Call](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20261130/img03.webp)

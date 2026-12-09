@@ -63,7 +63,7 @@
 
 | Nome            | Explosão do Dragão                          |
 | --------------- | ------------------------------------------- |
-| Japonês         | まわしげり                                  |
+| Japonês         | ドラゴンブラスト                            |
 | Tipo            | Dragão                                      |
 | Código          | STW11-004                                   |
 | Pokémon         | Dragonite                                   |
@@ -99,20 +99,20 @@
 
 #### Cauda Furacão ?
 
-| Nome            | Cauda Furacão ?                                                                                          |
-| --------------- | -------------------------------------------------------------------------------------------------------- |
-| Japonês         | ハリケーンテール                                                                                         |
-| Tipo            | Elétrico                                                                                                 |
-| Código          | STW11-006                                                                                                |
-| Pokémon         | Dragonite                                                                                                |
-| Energia         | {L}{L}{C}{C}                                                                                             |
-| Dano            | 20                                                                                                       |
-| Efeito          | Role o seu Charakoro 3 vezes.                                                                            |
-| Em pé           | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
-| De ponta-cabeça |                                                                                                          |
-| De costas       |                                                                                                          |
-| De bruços       |                                                                                                          |
-| De lado         | Para cada rolagem de Charakoro bem-sucedida com este ataque, este ataque causa 20 pontos de dano a mais. |
+| Nome            | Cauda Furacão ?                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Japonês         | ハリケーンテール                                                                         |
+| Tipo            | Elétrico                                                                                 |
+| Código          | STW11-006                                                                                |
+| Pokémon         | Dragonite                                                                                |
+| Energia         | {L}{L}{C}{C}                                                                             |
+| Dano            | 20                                                                                       |
+| Efeito          | Role o seu Charakoro 3 vezes.                                                            |
+| Em pé           | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
+| De ponta-cabeça |                                                                                          |
+| De costas       |                                                                                          |
+| De bruços       |                                                                                          |
+| De lado         | Para cada rolagem de Charakoro bem-sucedida, este ataque causa 20 pontos de dano a mais. |
 
 [Cauda Furacão](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard06.webp)
 
@@ -134,3 +134,24 @@
 | De lado         |                                             |
 
 [Velocidade Extrema](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st11/01/img_wazacard07.webp)
+
+### Promo
+
+#### Chamado da Tempestade ?
+
+| Nome            | Chamado da Tempestade ?                           |
+| --------------- | ------------------------------------------------- |
+| Japonês         | ストームコール                                    |
+| Tipo            | Dragão                                            |
+| Código          | PRW03-3-08                                        |
+| Pokémon         | Dragonite                                         |
+| Energia         | {W}{W}{L}{L}                                      |
+| Dano            | 30                                                |
+| Efeito          |                                                   |
+| Em pé           | No seu próximo turno, você rola 2 Enekoro a mais. |
+| De ponta-cabeça |                                                   |
+| De costas       |                                                   |
+| De bruços       |                                                   |
+| De lado         |                                                   |
+
+[Chamado da Tempestade](https://bandai-hobby.net/site/pokemon/plakoro/images/event/20261130/img03.webp)

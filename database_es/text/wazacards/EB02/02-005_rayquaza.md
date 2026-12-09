@@ -95,7 +95,7 @@
 | Boca abajo  | Este Pokémon se hace 30 puntos de daño. |
 | De lado     | Este ataque hace 30 puntos de daño más. |
 
-[Llama Dragón ?](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/05/img_wazacard05.webp)
+[Llama Dragón](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/05/img_wazacard05.webp)
 
 #### Ciclón
 
@@ -165,9 +165,9 @@
 | Energía     | {R}{C}{C}{C}                                                       |
 | Daño        | 10                                                                 |
 | Efecto      |                                                                    |
-| De pie      | Este ataque hace 20 puntos de daño por cada energía {L} producida. |
+| De pie      | Este ataque hace 20 puntos de daño por cada Energía {L} producida. |
 | De cabeza   |                                                                    |
-| Boca arriba | Este ataque hace 20 puntos de daño por cada energía {L} producida. |
+| Boca arriba | Este ataque hace 20 puntos de daño por cada Energía {L} producida. |
 | Boca abajo  |                                                                    |
 | De lado     |                                                                    |
 

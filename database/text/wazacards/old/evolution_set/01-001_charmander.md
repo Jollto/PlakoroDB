@@ -102,7 +102,7 @@ https://w.atwiki.jp/purakoro/pages/96.html
 | Energy    | {R}{R}{R}{R}{R}                                                                    |
 | Damage    | 40                                                                                 |
 | Effect    | Roll 6 Chibi Charakoros. This attack does 20 damage for each {st} Chibi Charakoro. |
-| Standing  | Roll 12 Chibi Charakoros instead of 12.                                            |
+| Standing  | Roll 12 Chibi Charakoros instead of 6.                                             |
 | Handstand | On your next turn, reduce the number of Enekoro you roll by 1.                     |
 | Back      |                                                                                    |
 | Down      |                                                                                    |

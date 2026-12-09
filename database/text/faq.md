@@ -4,10 +4,10 @@
 
 #### 1
 
-|   Q   | While the Charakoro effect of Charmeleon's "Cinder Cloud" was active, my opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | No, you can't.                                                                                                                                                                                                                                                                 |
-|   R   | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Cinder Cloud](/database/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                 |
+|   Q   | While the Charakoro effect of the opponent's Charmeleon's "Cinder Cloud" was active, I used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | No, you can't.                                                                                                                                                                                                                                                                      |
+|   R   | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Cinder Cloud](/database/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                      |
 
 #### 2
 

@@ -25,17 +25,17 @@
 
 #### 4
 
-|  Q  | While the Charakoro effect of the opponent's Ivysaur's "Sleep Powder" was active, I used Charmander's move "Evolution Chance!". <br>La tirada de Evokoro fue exitosa, y la tirada de Charakoro fue {do}. <br>In this case, can I evolve Charmander into Charmeleon using "Evolution Chance!"? |
-| :-: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | No, no puedes.                                                                                                                                                                                                                                                                                                |
-|  R  | [Evolution Chance!](/database/cards/wazacards/ES/02-001_charizard/ESW02-004.png)<br>[Sleep Powder](/database/cards/wazacards/ES/01-001_venusaur/ESW01-006.png)                                                                                                                                                                |
+|  Q  | Mientras que el efecto de Charakoro del ataque del Ivysaur rival "Somnífero" estaba activo, usé el ataque de Charmander "¡Evolución!". <br>La tirada de Evokoro fue exitosa, y la tirada de Charakoro fue {do}. <br>En este caso, ¿puedo evolucionar a Charmander a Charmeleon usando "¡Evolución!"? |
+| :-: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  A  | No, no puedes.                                                                                                                                                                                                                                                                                                       |
+|  R  | [¡Evolución!](/database_es/cards/wazacards/ES/02-001_charizard/ESW02-004.png)<br>[Somnífero](/database_es/cards/wazacards/ES/01-001_venusaur/ESW01-006.png)                                                                                                                                                                          |
 
 #### 5
 
 |  Q  | I successfully passed the Enekoro and Charakoro rolls for Charizard's move "Flame Acceleration". <br>How is the effect "On your next turn, increase the number of Enekoro you roll by 2." applied? <br>Also, who chooses which Enekoro to add?                                                                                                                                                           |
 | :-: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |  A  | First, roll 5 Enekoro. <br>Next, choose 2 of the rolled Enekoro and roll them again. <br>If you have 6 or more Enekoro, you may add any Enekoro of your choice and roll them all at the same time. <br>All the Energy revealed during this process counts as the Energy produced this turn. <br>The player rolling the Enekoro chooses which one to add. |
-|  R  | [Flame Acceleration](/database/cards/wazacards/ES/02-001_charizard/ESW02-009.png)                                                                                                                                                                                                                                                                                                                                                        |
+|  R  | [Aceleración Ígnea](/database_es/cards/wazacards/ES/02-001_charizard/ESW02-009.png)                                                                                                                                                                                                                                                                                                                                                      |
 
 #### 6
 
@@ -259,7 +259,7 @@
 |  Q  | My opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll failed, and the Charakoro roll failed. <br>On my next turn, if I succeed at the Enekoro and Charakoro rolls for Grimer's move "Harassment Venom", can I deal additional damage? |
 | :-: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |  A  | No, no puedes.                                                                                                                                                                                                                                                              |
-|  R  | [Harassment Venom](/database/cards/wazacards/EB01/01-006_grimer/EBW01-060.png)<br>[Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)                                                                                                                           |
+|  R  | [Veneno Hostil](/database_es/cards/wazacards/EB01/01-006_grimer/EBW01-060.png)<br>[¡Evolución!](/database_es/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)                                                                                                                              |
 
 #### 38
 
@@ -272,7 +272,7 @@
 
 |  Q  | I successfully passed the Enekoro and Charakoro rolls for Onix's move "Rock Wall". <br>On my opponent's next turn, they successfully rolled the Charakoro for Zapdos' move "Volt Rush" twice. <br>En este caso, ¿cuánto daño recibo? |
 | :-: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | 40 damage. <br>You can reduce the damage taken by 30 from the total damage dealt by "Volt Rush".                                                                                                                                     |
+|  A  | 40 puntos de daño. <br>You can reduce the damage taken by 30 from the total damage dealt by "Volt Rush".                                                                                                                             |
 |  R  | [Muro de Rocas](/database_es/cards/wazacards/EB01/01-005_onix/EBW01-043.png)<br>[Electrofuria](/database_es/cards/wazacards/EB01/01-004_zapdos/EBW01-033.png)                                                                                                        |
 
 #### 40

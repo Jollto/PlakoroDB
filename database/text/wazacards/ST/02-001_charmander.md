@@ -80,20 +80,20 @@
 
 #### Flare Storm
 
-| Name      | Flare Storm                                              |
-| --------- | -------------------------------------------------------- |
-| Japanese  | フレアストーム                                           |
-| Type      | Fire                                                     |
-| Code      | STW02-005                                                |
-| Pokémon   | Charmander                                               |
-| Energy    | {C}{C}{C}{C}{C}                                          |
-| Damage    | 20                                                       |
-| Effect    |                                                          |
-| Standing  | This attack does 10 damage for each {R} Energy produced. |
-| Handstand |                                                          |
-| Back      |                                                          |
-| Down      |                                                          |
-| Sideways  | This attack does 10 damage for each {R} Energy produced. |
+| Name      | Flare Storm                                                   |
+| --------- | ------------------------------------------------------------- |
+| Japanese  | フレアストーム                                                |
+| Type      | Fire                                                          |
+| Code      | STW02-005                                                     |
+| Pokémon   | Charmander                                                    |
+| Energy    | {C}{C}{C}{C}{C}                                               |
+| Damage    | 20                                                            |
+| Effect    |                                                               |
+| Standing  | This attack does 10 more damage for each {R} Energy produced. |
+| Handstand |                                                               |
+| Back      |                                                               |
+| Down      |                                                               |
+| Sideways  | This attack does 10 more damage for each {R} Energy produced. |
 
 [Flare Storm](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st02/01/img_wazacard05.webp)
 

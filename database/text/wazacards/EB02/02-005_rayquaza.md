@@ -156,20 +156,20 @@
 
 #### Dragon Burst
 
-| Name      | Dragon Burst                                             |
-| --------- | -------------------------------------------------------- |
-| Japanese  | ドラゴンバースト                                         |
-| Type      | Dragon                                                   |
-| Code      | EBW02-049                                                |
-| Pokémon   | Rayquaza                                                 |
-| Energy    | {R}{C}{C}{C}                                             |
-| Damage    | 10                                                       |
-| Effect    |                                                          |
-| Standing  | This attack does 20 damage for each {L} Energy produced. |
-| Handstand |                                                          |
-| Back      | This attack does 20 damage for each {L} Energy produced. |
-| Down      |                                                          |
-| Sideways  |                                                          |
+| Name      | Dragon Burst                                                  |
+| --------- | ------------------------------------------------------------- |
+| Japanese  | ドラゴンバースト                                              |
+| Type      | Dragon                                                        |
+| Code      | EBW02-049                                                     |
+| Pokémon   | Rayquaza                                                      |
+| Energy    | {R}{C}{C}{C}                                                  |
+| Damage    | 10                                                            |
+| Effect    |                                                               |
+| Standing  | This attack does 20 more damage for each {L} Energy produced. |
+| Handstand |                                                               |
+| Back      | This attack does 20 more damage for each {L} Energy produced. |
+| Down      |                                                               |
+| Sideways  |                                                               |
 
 [Dragon Burst](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/05/img_wazacard09.webp)
 

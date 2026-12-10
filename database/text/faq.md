@@ -752,3 +752,9 @@
 |   Q   | Do I need to show the opponent the Enekoro I wish to add with evolution during battle preparation?                                                                                                                                                                                                         |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | No, you don't need to show them during battle preparation. <br>When you add your Enekoro, please show your opponent the additional Enekoro you wish to add. <br>If you are adding Enekoro through evolution, you can't swap an Enekoro you were already using for another one once the battle has started. |
+
+#### 50
+
+|   Q   | If, before rolling the Enekoro, I decide that I want to use a different attack, can I change the Wazacard I was going to play this turn and play a different one instead?                                     |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   A   | Yes, you can. <br>If you still have not rolled your Enekoro, you can play a different Wazacard instead. <br>In this case, the Wazacard you wanted to use but chose not to will not count as having been used. |

@@ -18,10 +18,10 @@
 
 #### 3
 
-|  Q  | I successfully passed the Enekoro and Charakoro rolls for Venusaur's move "Poison Whip". <br>Is it possible to prevent my opponent's Charmander from using its move "Evolution Chance!"? |
-| :-: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|  A  | Sí, puedes.                                                                                                                                                                              |
-|  R  | [Látigo Venenoso](/database_es/cards/wazacards/ES/01-001_venusaur/ESW01-013.png)<br>[¡Evolución!](/database_es/cards/wazacards/ES/02-001_charizard/ESW02-004.png)                                        |
+|  Q  | He lanzado con éxito las tiradas de Enekoro y Charakoro para el ataque de Venusaur "Látigo Venenoso". <br>¿Es posible hacer que el Charmander de mi rival no pueda usar el ataque "¡Evolución!"? |
+| :-: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  A  | Sí, puedes.                                                                                                                                                                                      |
+|  R  | [Látigo Venenoso](/database_es/cards/wazacards/ES/01-001_venusaur/ESW01-013.png)<br>[¡Evolución!](/database_es/cards/wazacards/ES/02-001_charizard/ESW02-004.png)                                                |
 
 #### 4
 

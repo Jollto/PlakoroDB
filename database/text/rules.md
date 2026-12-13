@@ -2,7 +2,10 @@
 
 ### **Roll and Battle!**
 
-Plakoro is a dice game where you fight your opponent with your own Pokémon. 
+Plakoro is a dice game where you fight your opponent with your own Pokémon.
+
+> [!Note]
+> There's no official rulebook for Plakoro, but this file is based on the information we have, including [the official playguide](https://bandai-hobby.net/site/pokemon/plakoro/playguide/), [the official FAQ](https://bandai-hobby.net/site/pokemon/plakoro/faq/) ([translated here](/database/text/faq.md)), as well as official videos from Bandai.
 
 ## Basic Components
 
@@ -182,7 +185,15 @@ Charakoro Effects can make you roll more Enekoro or less Enekoro. If multiple ef
 
 #### Rolling more Enekoro
 
-If due to the Charakoro Effect you 
+If due to the Charakoro Effect you have to roll more Enekoro, first roll your starting Enekoro. Then, select a number of Enekoro equal to the number of Enekoro you have to reroll, and roll them again. All the Energy revealed during this process counts as the Energy produced this turn.
+
+If you have extra Enekoro, you may add any Enekoro of your choice and roll them all at the same time. Any extra Enekoro added doesn't need to be revealed at the start of the battle, but you need to show them to your opponent before rolling them.
+
+> [!WARNING]
+> If you roll extra Enekoro, you can't swap them for the ones you revealed at the start of the battle. On the following turns where you don't roll extra Enekoro, keep using your starting Enekoro.
+
+> [!TIP]
+> If you roll extra Enekoro on multiple turns, you don't have to keep using the same ones. If you want to add different Enekoros to have a higher chance to roll another type of Energy, you can do so. Just remember to show what Enekoro are you rolling to your opponent.
 
 #### Rolling less Enekoro
 

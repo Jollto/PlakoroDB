@@ -21,9 +21,9 @@
 
 [Beccata](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st10/01/img_wazacard01.webp)
 
-#### Volo soffice ?
+#### Volo Soffice ?
 
-| Nome           | Volo soffice ?                                                                                                                                                                                        |
+| Nome           | Volo Soffice ?                                                                                                                                                                                        |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Giapponese     | ふわふわひこう                                                                                                                                                                                        |
 | Tipo           | Volante                                                                                                                                                                                               |
@@ -38,7 +38,7 @@
 | Prono          |                                                                                                                                                                                                       |
 | Sui fianchi    | Nel prossimo turno dell'avversario, se il PokéDice mostra {s1}{s2}, previeni tutti i danni degli attacchi inflitti a questo Pokémon. (Tutti gli altri effetti degli attacchi vanno invece applicati.) |
 
-[Volo soffice](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st10/01/img_wazacard02.webp)
+[Volo Soffice](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st10/01/img_wazacard02.webp)
 
 #### Trespolo
 

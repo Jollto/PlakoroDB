@@ -6,7 +6,7 @@
 
 | Nome           | Brucia     |
 | -------------- | ---------- |
-| Giapponese     | もやす        |
+| Giapponese     | もやす     |
 | Tipo           | Fuoco      |
 | Codice         | ESW02-001  |
 | Pokémon        | Charmander |
@@ -23,20 +23,20 @@
 
 #### Fuocartigli
 
-| Nome           | Fuocartigli |
-| -------------- | ----------- |
-| Giapponese     | ほのおのツメ      |
-| Tipo           | Fuoco       |
-| Codice         | ESW02-002   |
-| Pokémon        | Charmander  |
-| Energia        | {R}{R}      |
-| Danni          | 20          |
-| Effetto        |             |
-| In Piedi       | +20 danni.  |
-| A testa in giù |             |
-| Supino         | +20 danni.  |
-| Prono          | +20 danni.  |
-| Sui fianchi    |             |
+| Nome           | Fuocartigli  |
+| -------------- | ------------ |
+| Giapponese     | ほのおのツメ |
+| Tipo           | Fuoco        |
+| Codice         | ESW02-002    |
+| Pokémon        | Charmander   |
+| Energia        | {R}{R}       |
+| Danni          | 20           |
+| Effetto        |              |
+| In Piedi       | +20 danni.   |
+| A testa in giù |              |
+| Supino         | +20 danni.   |
+| Prono          | +20 danni.   |
+| Sui fianchi    |              |
 
 [Fuocartigli](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/01/img_wazacard02.webp)
 
@@ -44,7 +44,7 @@
 
 | Nome           | Calorazione                            |
 | -------------- | -------------------------------------- |
-| Giapponese     | ヒートタックル                                |
+| Giapponese     | ヒートタックル                         |
 | Tipo           | Fuoco                                  |
 | Codice         | ESW02-003                              |
 | Pokémon        | Charmander                             |
@@ -63,7 +63,7 @@
 
 | Nome           | Carta Evoluzione!                                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス!                                                                                                                       |
+| Giapponese     | 進化チャンス!                                                                                                                 |
 | Tipo           | Evoluzione                                                                                                                    |
 | Codice         | ESW02-004                                                                                                                     |
 | Pokémon        | Charmander→Charmeleon                                                                                                         |
@@ -84,7 +84,7 @@
 
 | Nome           | Soffiofuoco Mirato |
 | -------------- | ------------------ |
-| Giapponese     | ひをはく               |
+| Giapponese     | ひをはく           |
 | Tipo           | Fuoco              |
 | Codice         | ESW02-005          |
 | Pokémon        | Charmeleon         |
@@ -103,7 +103,7 @@
 
 | Nome           | Nubecenere?                                                                                                |
 | -------------- | ---------------------------------------------------------------------------------------------------------- |
-| Giapponese     | あついえんまく                                                                                                    |
+| Giapponese     | あついえんまく                                                                                             |
 | Tipo           | Fuoco                                                                                                      |
 | Codice         | ESW02-006                                                                                                  |
 | Pokémon        | Charmeleon                                                                                                 |
@@ -122,7 +122,7 @@
 
 | Nome           | Coda-fiammata          |
 | -------------- | ---------------------- |
-| Giapponese     | フレアテール                 |
+| Giapponese     | フレアテール           |
 | Tipo           | Fuoco                  |
 | Codice         | ESW02-007              |
 | Pokémon        | Charmeleon             |
@@ -141,7 +141,7 @@
 
 | Nome           | Carta Evoluzione!                                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Giapponese     | 進化チャンス!                                                                                                                       |
+| Giapponese     | 進化チャンス!                                                                                                                 |
 | Tipo           | Evoluzione                                                                                                                    |
 | Codice         | ESW02-008                                                                                                                     |
 | Pokémon        | Charmeleon→Charizard                                                                                                          |
@@ -162,7 +162,7 @@
 
 | Nome           | Nitroaccelerazione                                    |
 | -------------- | ----------------------------------------------------- |
-| Giapponese     | フレイムアクセル                                              |
+| Giapponese     | フレイムアクセル                                      |
 | Tipo           | Fuoco                                                 |
 | Codice         | ESW02-009                                             |
 | Pokémon        | Charizard                                             |
@@ -181,7 +181,7 @@
 
 | Nome           | Ali di Fuoco                           |
 | -------------- | -------------------------------------- |
-| Giapponese     | ほのおのつばさ                                |
+| Giapponese     | ほのおのつばさ                         |
 | Tipo           | Fuoco                                  |
 | Codice         | ESW02-010                              |
 | Pokémon        | Charizard                              |
@@ -200,7 +200,7 @@
 
 | Nome           | Tempesta di Fiamme                                            |
 | -------------- | ------------------------------------------------------------- |
-| Giapponese     | フレアストーム                                                       |
+| Giapponese     | フレアストーム                                                |
 | Tipo           | Fuoco                                                         |
 | Codice         | ESW02-011                                                     |
 | Pokémon        | Charizard                                                     |
@@ -219,7 +219,7 @@
 
 | Nome           | Incendio                 |
 | -------------- | ------------------------ |
-| Giapponese     | ブラストバーン                |
+| Giapponese     | ブラストバーン           |
 | Tipo           | Fuoco                    |
 | Codice         | ESW02-012                |
 | Pokémon        | Charizard                |
@@ -238,7 +238,7 @@
 
 | Nome           | Tuonopugno         |
 | -------------- | ------------------ |
-| Giapponese     | かみなりパンチ            |
+| Giapponese     | かみなりパンチ     |
 | Tipo           | Elettro            |
 | Codice         | ESW02-013          |
 | Pokémon        | Charizard          |

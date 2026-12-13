@@ -136,10 +136,56 @@ The Starting Sets also come with a Play Board, where you will find an explanatio
 
 ![Translated Playboard](/extras/playseat/1P%20Playseat.png)
 
-# Playing the Game
-
 ## Preparing for Battle
 
+Official Plakoro Battles are 1vs1, where two players use one Plakoro to face the other, and you win by defeating your opponent's Plakoro once. There are custom formats that might have some different ways to play, and if you play any of those, the rules might change a bit, but follow this steps for normal play:
+
+0. Choose your Charakoro and your 3 Enekoro to start playing. _If you're playing on a tournament, it might have to be the same one during all the tournament._
+1. Reveal your Charakoro and 3 Enekoro to your opponent at the same time.
+2. Place your Characard on the Playboard on the _Characard Zone_.
+3. Choose your 4 Wazacards and place them **face down** on the Playboard on the _Wazacard Zone_.
+4. Set your Life Counter at 120 HP and place it on the Playboard on the _Life Counter Zone_.
+5. Once both players are ready, turn all four Wazacards face up!
+6. The winner of rock-paper-scissors or a similar game goes first, and the battle begins!
+
 ## Battle Steps
+
+Each turn is divided in 3 steps:
+
+1. [Choose the Wazacard you want to use and place it down.](#choose-the-wazacard)
+2. [Roll the Charakoro and Enekoro.](#roll-the-charakoro-and-enekoro)
+3. [Check if the attack was successful or not.](#check-if-the-attack-was-successful-or-not)
+
+### Choose the Wazacard
+
+Choose one of your Wazacards from the _Wazacard Zone_, and place it on the _Current Wazacard Zone_. If there's a attack from a previous turn, swap it and place the old attack on the _Wazacard Zone_.
+
+> [!IMPORTANT]
+> You can't use the same attack that you have used the previous turn.
+>
+> [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png) cards share the name, and count as being the same attack. You can't use it on consecutive turns.
+
+### Roll the Charakoro and Enekoro
+
+Roll 1 Charakoro and 3 Enekoro at the same time.
+
+> [!IMPORTANT]
+> If you go first, on the first turn of the battle, you only roll 2 Enekoro.
+
+> [!TIP]
+> If you can't hold all the Charakoro and Enekoro in your hand, you can roll them separately.
+
+> [!NOTE]
+> If the Charakoro or an Enekoro lands diagonally, or it lands off the table in a place you or your opponent can't see it, reroll it.
+
+Charakoro Effects can make you roll more Enekoro or less Enekoro. If multiple effects happen at the same time, add and subtract all the effects to the base 3 Enekoro to see the final number of Enekoro you have to roll.
+
+#### Rolling more Enekoro
+
+If due to the Charakoro Effect you 
+
+#### Rolling less Enekoro
+
+### Check if the attack was successful or not
 
 # Products

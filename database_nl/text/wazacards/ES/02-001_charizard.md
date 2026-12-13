@@ -6,7 +6,7 @@
 
 | Name      | Burn                             |
 | --------- | -------------------------------- |
-| Japanese  | もやす                           |
+| Japanese  | もやす                              |
 | Type      | Fire                             |
 | Code      | ESW02-001                        |
 | Pokémon   | Charmander                       |
@@ -25,7 +25,7 @@
 
 | Name      | Fire Claws                       |
 | --------- | -------------------------------- |
-| Japanese  | ほのおのツメ                     |
+| Japanese  | ほのおのツメ                           |
 | Type      | Fire                             |
 | Code      | ESW02-002                        |
 | Pokémon   | Charmander                       |
@@ -44,7 +44,7 @@
 
 | Name      | Heat Tackle                            |
 | --------- | -------------------------------------- |
-| Japanese  | ヒートタックル                         |
+| Japanese  | ヒートタックル                                |
 | Type      | Fire                                   |
 | Code      | ESW02-003                              |
 | Pokémon   | Charmander                             |
@@ -63,7 +63,7 @@
 
 | Name      | Evolution Chance!                                                                                                |
 | --------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japanese  | 進化チャンス！                                                                                                   |
+| Japanese  | 進化チャンス！                                                                                                          |
 | Type      | Evolution                                                                                                        |
 | Code      | ESW02-004                                                                                                        |
 | Pokémon   | Charmander→Charmeleon                                                                                            |
@@ -84,7 +84,7 @@
 
 | Name      | Steady Firebreathing             |
 | --------- | -------------------------------- |
-| Japanese  | ひをはく                         |
+| Japanese  | ひをはく                             |
 | Type      | Fire                             |
 | Code      | ESW02-005                        |
 | Pokémon   | Charmeleon                       |
@@ -103,7 +103,7 @@
 
 | Name      | Cinder Cloud ?                                                                   |
 | --------- | -------------------------------------------------------------------------------- |
-| Japanese  | あついえんまく                                                                   |
+| Japanese  | あついえんまく                                                                          |
 | Type      | Fire                                                                             |
 | Code      | ESW02-006                                                                        |
 | Pokémon   | Charmeleon                                                                       |
@@ -122,7 +122,7 @@
 
 | Name      | Flare Tail                       |
 | --------- | -------------------------------- |
-| Japanese  | フレアテール                     |
+| Japanese  | フレアテール                           |
 | Type      | Fire                             |
 | Code      | ESW02-007                        |
 | Pokémon   | Charmeleon                       |
@@ -141,7 +141,7 @@
 
 | Name      | Evolution Chance!                                                                                                |
 | --------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japanese  | 進化チャンス！                                                                                                   |
+| Japanese  | 進化チャンス！                                                                                                          |
 | Type      | Evolution                                                                                                        |
 | Code      | ESW02-008                                                                                                        |
 | Pokémon   | Charmeleon→Charizard                                                                                             |
@@ -162,7 +162,7 @@
 
 | Name      | Flame Acceleration                                               |
 | --------- | ---------------------------------------------------------------- |
-| Japanese  | フレイムアクセル                                                 |
+| Japanese  | フレイムアクセル                                                         |
 | Type      | Fire                                                             |
 | Code      | ESW02-009                                                        |
 | Pokémon   | Charizard                                                        |
@@ -181,7 +181,7 @@
 
 | Name      | Fire Wing                              |
 | --------- | -------------------------------------- |
-| Japanese  | ほのおのつばさ                         |
+| Japanese  | ほのおのつばさ                                |
 | Type      | Fire                                   |
 | Code      | ESW02-010                              |
 | Pokémon   | Charizard                              |
@@ -200,7 +200,7 @@
 
 | Name      | Flare Storm                                              |
 | --------- | -------------------------------------------------------- |
-| Japanese  | フレアストーム                                           |
+| Japanese  | フレアストーム                                                  |
 | Type      | Fire                                                     |
 | Code      | ESW02-011                                                |
 | Pokémon   | Charizard                                                |
@@ -219,7 +219,7 @@
 
 | Name      | Blast Burn                        |
 | --------- | --------------------------------- |
-| Japanese  | ブラストバーン                    |
+| Japanese  | ブラストバーン                           |
 | Type      | Fire                              |
 | Code      | ESW02-012                         |
 | Pokémon   | Charizard                         |
@@ -238,7 +238,7 @@
 
 | Name      | Thunder Punch                    |
 | --------- | -------------------------------- |
-| Japanese  | かみなりパンチ                   |
+| Japanese  | かみなりパンチ                          |
 | Type      | Electric                         |
 | Code      | ESW02-013                        |
 | Pokémon   | Charizard                        |

@@ -40,7 +40,7 @@ The Pokémon Plakoro Types is a mix beween Pokémon videogames and the Pokémon 
 Used to track your Plakoro's HP. The Starter Set ones have a maximum of 120 HP, and the Evolution Life Counters have a maximum of 180 HP. You will start a battle by setting your Life Counter to the number indicated on your Characard.
 
 > [!WARNING]
-> Your Plakoro can't have more HP than what's shown in your Characard. If your Plakoro heals in battle, you can't increase its HP above that limit. 
+> Your Plakoro can't have more HP than what's shown in your Characard. If your Plakoro heals in battle, you can't increase its HP above that limit.
 
 > [!TIP]
 > Outside tracking your Plakoro's HP in battle, it can also help you to separate the plastic pieces from their molds, and help you [change your Enekoros](#changing-your-enekoro).
@@ -76,7 +76,7 @@ The attacks your Pokémon can use. It has the attack name, it's type, the name o
 
 ![Wazacard](/database/cards/wazacards/ST/04-001_pikachu/STW04-006.png)
 
-> In this example, **Volt Tackle** is an Electric attack and it can only be used by Pikachu. It needs 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Electric Energies to deal 40 damage, has the effect of dealing 30 damage to Pikachu, and it can also deal 40 additional damage to your opponent's Pokémon if it lands <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=13px>*Standing*, <img src="../../extras/icons/direction/back.webp" alt="Back" width=13px>*Back* or <img src="../../extras/icons/direction/down.webp" alt="Down" width=13px>*Down*.
+> In this example, **Volt Tackle** is an Electric attack and it can only be used by Pikachu. It needs 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Electric Energies to deal 40 damage, has the effect of dealing 30 damage to Pikachu, and it can also deal 40 additional damage to your opponent's Pokémon if it lands <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=13px>_Standing_, <img src="../../extras/icons/direction/back.webp" alt="Back" width=13px>_Back_ or <img src="../../extras/icons/direction/down.webp" alt="Down" width=13px>_Down_.
 
 > [!WARNING]
 > Not all effects are good for you. Specially, many Charakoro effects that apply when your Charakoro lands <img src="../../extras/icons/direction/handstand.webp" alt="Handstand" width=13px>Handstand are bad for you!
@@ -133,11 +133,11 @@ To change a Custom Chip, use the pointy side of your Life Counter to separate th
 
 If you want to fully dismantle your Enekoro, after removing all your custom chips, you can use two Life Counters back to back in one of the edges and with the Life Counters as a lever, separate the Side A from the Side B.
 
-### Play Board
+### Playseat
 
-The Starting Sets also come with a Play Board, where you will find an explanation on how to build your Enekoros and how to play a game. It also has a helpful diagram to help you identify the direction of your Charakoro after rolling it.
+The Starting Sets also come with a Playseat, where you will find an explanation on how to build your Enekoros and how to play a game. It also has a helpful diagram to help you identify the direction of your Charakoro after rolling it.
 
-![Translated Playboard](/extras/playseat/1P%20Playseat.png)
+![Translated Playseat](/extras/playseat/1P%20Playseat.png)
 
 ## Preparing for Battle
 
@@ -145,9 +145,9 @@ Official Plakoro Battles are 1vs1, where two players use one Plakoro to face the
 
 0. Choose your Charakoro and your 3 Enekoro to start playing. _If you're playing on a tournament, it might have to be the same one during all the tournament._
 1. Reveal your Charakoro and 3 Enekoro to your opponent at the same time.
-2. Place your Characard on the Playboard on the _Characard Zone_.
-3. Choose your 4 Wazacards and place them **face down** on the Playboard on the _Wazacard Zone_.
-4. Set your Life Counter at 120 HP and place it on the Playboard on the _Life Counter Zone_.
+2. Place your Characard on the Playseat on the _Characard Zone_.
+3. Choose your 4 Wazacards and place them **face down** on the Playseat on the _Wazacard Zone_.
+4. Set your Life Counter at 120 HP and place it on the Playseat on the _Life Counter Zone_.
 5. Once both players are ready, turn all four Wazacards face up!
 6. The winner of rock-paper-scissors or a similar game goes first, and the battle begins!
 
@@ -186,6 +186,9 @@ Charakoro Effects can make you roll more Enekoro or less Enekoro. If multiple ef
 #### Rolling more Enekoro
 
 If due to the Charakoro Effect you have to roll more Enekoro, first roll your starting Enekoro. Then, select a number of Enekoro equal to the number of Enekoro you have to reroll, and roll them again. All the Energy revealed during this process counts as the Energy produced this turn.
+
+> [!NOTE]
+> The player that has to roll more Enekoro is the one who chooses which Enekoro to reroll.
 
 If you have extra Enekoro, you may add any Enekoro of your choice and roll them all at the same time. Any extra Enekoro added doesn't need to be revealed at the start of the battle, but you need to show them to your opponent before rolling them.
 

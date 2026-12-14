@@ -4,10 +4,10 @@
 
 #### 1
 
-|   Q   | While the Charakoro effect of Charmeleon's "Cinder Cloud" was active, my opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | No, you can't.                                                                                                                                                                                                                                                                 |
-|   R   | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Cinder Cloud](/database/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                 |
+|   Q   | While the Charakoro effect of the opponent's Charmeleon's "Cinder Cloud" was active, I used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | No, you can't.                                                                                                                                                                                                                                                                      |
+|   R   | [Carta Evoluzione!](/database_it/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Nubecenere](/database_it/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                  |
 
 #### 2
 
@@ -42,21 +42,21 @@
 |   Q   | Ho usato "Calciorullo" di Dragonite. <br>L'energie mostrano {W}{L}, {W}{L}, {W}{L}, e il PokéDice mostra {hs}. <br>In questo caso, quanti danni infliggo al mio avversario? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 60 danni.                                                                                                                                                                   |
-|   R   | [Calciorullo](/database/cards/wazacards/ST/11-001_dragonite/STW11-004.png)                                                                                                  |
+|   R   | [Calciorullo](/database_it/cards/wazacards/ST/11-001_dragonite/STW11-004.png)                                                                                               |
 
 #### 7
 
 |   Q   | Sto usando "Pressa" di Dragonite. <br>L'energie mostrano {W}{L}, {L}{L}, {W}, e il PokéDice mostra {hs}. <br>In questo caso, quanti danni infliggo al mio avversario? |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | 30 danni.                                                                                                                                                             |
-|   R   | [Pressa](/database/cards/wazacards/ST/11-001_dragonite/STW11-005.png)                                                                                                 |
+|   R   | [Pressa di Squame](/database_it/cards/wazacards/ST/11-001_dragonite/STW11-005.png)                                                                                    |
 
 #### 8
 
 |   Q   | Mentre l'effetto PokéDice "Volo soffice" di Altaria dell'avversario era attivo, ho usato la mossa di Dragonite "Lacerartiglio". <br>Il lancio delle energie è andato a buon fine, e il PokéDice mostra {s1}. <br>In questo caso, quanti danni infliggo al mio avversario? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |   A   | 0 danni. <br>A causa dell'effetto PokéDice "Volo soffice", dal momento che hai lanciato {s1} o {s2}, il tuo avversario non subisce danni da quella mossa.                                                                                                                 |
-|   R   | [Volo soffice](/database/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Lacerartiglio](/database/cards/wazacards/ST/11-001_dragonite/STW11-002.png)                                                                                                                 |
+|   R   | [Volo Soffice](/database_it/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Lacerartiglio](/database_it/cards/wazacards/ST/11-001_dragonite/STW11-002.png)                                                                                                           |
 
 #### 9
 

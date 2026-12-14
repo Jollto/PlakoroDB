@@ -4,38 +4,38 @@
 
 #### 1
 
-|   P   | While the Charakoro effect of Charmeleon's "Cinder Cloud" was active, my opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não pode.                                                                                                                                                                                                                                                                 |
-| Ref.  | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Cinder Cloud](/database/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                 |
+|   P   | Enquanto o efeito de Charakoro do golpe "Cortina de Fumaça Quente" do Charmeleon do oponente estava ativo, usei o golpe "Chance de Evolução!" do Bulbasaur. <br>A rolagem de Evokoro foi bem-sucedida, e a rolagem de Charakoro deu {do}. <br>Nesse caso, posso evoluir o Bulbasaur para Ivysaur com "Chance de Evolução!"? |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode.                                                                                                                                                                                                                                                                                                              |
+| Ref.  | [Chance de Evolução!](/database_pt/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Cortina de Fumaça Quente](/database_pt/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                                          |
 
 #### 2
 
-|   P   | While the Charakoro effect of the opponent's Squirtle's move "Shell Attack" was active, I used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll failed, but the Charakoro roll succeeded, so thanks to the Charakoro effect, I was able to take another turn. <br>In this case, can I deal damage using Bulbasaur's move "Hook"? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Sim, pode.                                                                                                                                                                                                                                                                                                                                 |
-| Ref.  | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Shell Attack](/database/cards/wazacards/ST/03-001_squirtle/STW03-004.png)<br>[Hook](/database/cards/wazacards/ES/01-001_venusaur/ESW01-001.png)                                                                                                        |
+|   P   | Enquanto o efeito de Charakoro do golpe "Ataque Carapaça" do Squirtle do oponente estava ativo, usei o golpe "Chance de Evolução!" do Bulbasaur. <br>A rolagem de Evokoro falhou, mas a rolagem de Charakoro foi bem-sucedida, então, graças ao efeito de Charakoro, pude jogar mais um turno. <br>Nesse caso, posso causar dano com o golpe "Gancho" do Bulbasaur? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   R   | Sim, pode.                                                                                                                                                                                                                                                                                                                                                          |
+| Ref.  | [Chance de Evolução!](/database_pt/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Ataque Carapaça](/database_pt/cards/wazacards/ST/03-001_squirtle/STW03-004.png)<br>[Gancho](/database_pt/cards/wazacards/ES/01-001_venusaur/ESW01-001.png)                                                                                                                 |
 
 #### 3
 
-|   P   | I successfully passed the Enekoro and Charakoro rolls for Venusaur's move "Poison Whip". <br>Is it possible to prevent my opponent's Charmander from using its move "Evolution Chance!"? |
+|   P   | Fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Chicote Venenoso" do Venusaur. <br>É possível impedir que o Charmander do meu oponente use o golpe "Chance de Evolução!"? |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   R   | Sim, pode.                                                                                                                                                                               |
-| Ref.  | [Poison Whip](/database/cards/wazacards/ES/01-001_venusaur/ESW01-013.png)<br>[Evolution Chance!](/database/cards/wazacards/ES/02-001_charizard/ESW02-004.png)                            |
+| Ref.  | [Chicote Venenoso](/database_pt/cards/wazacards/ES/01-001_venusaur/ESW01-013.png)<br>[Chance de Evolução!](/database_pt/cards/wazacards/ES/02-001_charizard/ESW02-004.png)               |
 
 #### 4
 
-|   P   | While the Charakoro effect of the opponent's Ivysaur's "Sleep Powder" was active, I used Charmander's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Charmander into Charmeleon using "Evolution Chance!"? |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | Não, não pode.                                                                                                                                                                                                                                                                        |
-| Ref.  | [Evolution Chance!](/database/cards/wazacards/ES/02-001_charizard/ESW02-004.png)<br>[Sleep Powder](/database/cards/wazacards/ES/01-001_venusaur/ESW01-006.png)                                                                                                                        |
+|   P   | Enquanto o efeito de Charakoro do golpe "Pó do Sono" do Ivysaur do oponente estava ativo, usei o golpe "Chance de Evolução!" do Charmander. <br>A rolagem de Evokoro foi bem-sucedida, e a rolagem de Charakoro deu {do}. <br>Nesse caso, posso evoluir o Charmander para Charmeleon com "Chance de Evolução!"? |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode.                                                                                                                                                                                                                                                                                                  |
+| Ref.  | [Chance de Evolução!](/database_pt/cards/wazacards/ES/02-001_charizard/ESW02-004.png)<br>[Pó do Sono](/database_pt/cards/wazacards/ES/01-001_venusaur/ESW01-006.png)                                                                                                                                            |
 
 #### 5
 
-|   P   | I successfully passed the Enekoro and Charakoro rolls for Charizard's move "Flame Acceleration". <br>Como funciona o efeito "No seu próximo turno, você rola 2 Enekoro a mais."? <br>Além disso, quem escolhe quais Enekoro serão adicionados?                                                                                                                                    |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | First, roll 5 Enekoro. <br>Em seguida, escolha dois dos Enekoro rolados e role-os novamente. <br>If you have 6 or more Enekoro, you may add any Enekoro of your choice and roll them all at the same time. <br>Todas as Energias reveladas durante esse processo contam como Energia produzida neste turno. <br>O jogador que rola os Enekoro escolhe qual deles será adicionado. |
-| Ref.  | [Flame Acceleration](/database/cards/wazacards/ES/02-001_charizard/ESW02-009.png)                                                                                                                                                                                                                                                                                                 |
+|   P   | Fui bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Aceleração Flamejante" do Charizard. <br>Como funciona o efeito "No seu próximo turno, você rola 2 Enekoro a mais."? <br>Além disso, quem escolhe quais Enekoro serão adicionados?                                                                                                                              |
+| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Primeiro, role 5 Enekoro. <br>Em seguida, escolha dois dos Enekoro rolados e role-os novamente. <br>Se você tiver 6 ou mais Enekoro, pode adicionar os Enekoro que quiser e rolar todos ao mesmo tempo. <br>Todas as Energias reveladas durante esse processo contam como Energia produzida neste turno. <br>O jogador que rola os Enekoro escolhe qual deles será adicionado. |
+| Ref.  | [Aceleração Flamejante](/database_pt/cards/wazacards/ES/02-001_charizard/ESW02-009.png)                                                                                                                                                                                                                                                                                        |
 
 #### 6
 
@@ -67,10 +67,10 @@
 
 #### 10
 
-|   P   | Enquanto o efeito de Charakoro do golpe "Voo Fofinho" da Altaria do oponente estava ativo, usei o golpe "Pancada" da Chansey. <br>A rolagem de Enekoro foi bem-sucedida, e a rolagem de Charakoro deu {s1}. <br>After that, if I reroll the Charakoro due to the "Chance Tackle" Charakoro effect, the move Chansey used on the previous turn, and I roll {ba}, can I deal damage? |
-| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Sim, pode. <br>Com o efeito de Charakoro de "Investida Oportuna", você pode desconsiderar o resultado da 1ª rolagem de Charakoro e rolar de novo, calculando o dano pela orientação da nova rolagem.                                                                                                                                                                               |
-| Ref.  | [Voo Fofinho](/database_pt/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Pancada](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-051.png)<br>[Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                                   |
+|   P   | Enquanto o efeito de Charakoro do golpe "Voo Fofinho" da Altaria do oponente estava ativo, usei o golpe "Pancada" da Chansey. <br>A rolagem de Enekoro foi bem-sucedida, e a rolagem de Charakoro deu {s1}. <br>Depois disso, se eu rolar o Charakoro de novo pelo efeito de Charakoro de "Investida Oportuna", o golpe que a Chansey usou no turno anterior, e sair {ba}, posso causar dano? |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Sim, pode. <br>Com o efeito de Charakoro de "Investida Oportuna", você pode desconsiderar o resultado da 1ª rolagem de Charakoro e rolar de novo, calculando o dano pela orientação da nova rolagem.                                                                                                                                                                                          |
+| Ref.  | [Voo Fofinho](/database_pt/cards/wazacards/ST/10-001_altaria/STW10-002.png)<br>[Pancada](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-051.png)<br>[Investida Oportuna](/database_pt/cards/wazacards/EB02/02-006_chansey/EBW02-052.png)                                                                                                                                              |
 
 #### 11
 
@@ -256,10 +256,10 @@
 
 #### 37
 
-|   P   | My opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll failed, and the Charakoro roll failed. <br>No meu próximo turno, se eu for bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Veneno Importuno" do Grimer, posso causar dano adicional? |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não pode.                                                                                                                                                                                                                                                              |
-| Ref.  | [Harassment Venom](/database/cards/wazacards/EB01/01-006_grimer/EBW01-060.png)<br>[Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)                                                                                                           |
+|   P   | Meu oponente usou o golpe "Chance de Evolução!" do Bulbasaur. <br>A rolagem de Evokoro falhou, e a rolagem de Charakoro falhou. <br>No meu próximo turno, se eu for bem-sucedido nas rolagens de Enekoro e Charakoro do golpe "Veneno Importuno" do Grimer, posso causar dano adicional? |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode.                                                                                                                                                                                                                                                                           |
+| Ref.  | [Veneno Importuno](/database_pt/cards/wazacards/EB01/01-006_grimer/EBW01-060.png)<br>[Chance de Evolução!](/database_pt/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)                                                                                                                |
 
 #### 38
 
@@ -312,10 +312,10 @@
 
 #### 45
 
-|   P   | While the Charakoro effect of the opponent's Sableye's move "Trip Over" was active, I used Zapdos' move "Thunder Chain". <br>How is the effect "{st}{ba}{do}: This attack does 30 more damage. Role o seu Charakoro novamente. (Pode ser repetido até falhar.)"? |
-| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | As the orientation of all the Charakoro rolled on your turn will be {do}, you can keep rerolling your Charakoro until you deal enough damage to knock out the opponent's Pokémon.                                                                                |
-| Ref.  | [Corrente de Trovão](/database_pt/cards/wazacards/EB01/01-004_zapdos/EBW01-039.png)                                                                                                                                                                              |
+|   P   | Enquanto o efeito de Charakoro do golpe "Tropeção" do Sableye do oponente estava ativo, usei o golpe "Corrente de Trovão" do Zapdos. <br>Como funciona o efeito "{st}{ba}{do}: Este ataque causa 30 pontos de dano a mais. Role o seu Charakoro novamente. (Pode ser repetido até falhar.)"? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Como a orientação de todos os Charakoro rolados no seu turno será {do}, você pode continuar rolando o Charakoro de novo até causar dano suficiente para nocautear o Pokémon do oponente.                                                                                                     |
+| Ref.  | [Corrente de Trovão](/database_pt/cards/wazacards/EB01/01-004_zapdos/EBW01-039.png)                                                                                                                                                                                                          |
 
 #### 46
 
@@ -647,9 +647,9 @@
 
 #### 32
 
-|   P   | Quantos tipos de Pokémon aparecem nas Characards?                                                                        |
-| :---: | :----------------------------------------------------------------------------------------------------------------------- |
-|   R   | Existem 11 tipos. <br>These are Grass, Fire, Water, Electric, Psychic, Fighting, Dark, Steel, Flying, Dragon and Normal. |
+|   P   | Quantos tipos de Pokémon aparecem nas Characards?                                                                       |
+| :---: | :---------------------------------------------------------------------------------------------------------------------- |
+|   R   | Existem 11 tipos. <br>São eles: Planta, Fogo, Água, Elétrico, Psíquico, Lutador, Sombrio, Aço, Voador, Dragão e Normal. |
 
 #### 33
 
@@ -715,40 +715,40 @@
 
 |   P   | Por causa de um efeito de Charakoro, quero trocar minhas peças personalizadas durante a batalha. <br>Nesse caso, é possível trocar alguma face que não seja das peças personalizadas? |
 | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   R   | Não, não pode. <br>![Swapping custom chips during battle](/extras/icons/faq/img_customchips.webp)                                                                                     |
+|   R   | Não, não pode. <br>![Trocando peças personalizadas durante a batalha](/extras/icons/faq/img_customchips.webp)                                                                         |
 
 #### 44
 
-|   P   | Can I mix and match the Wazacards for Bulbasaur from the Evolution Set with those from the Starter Set?                                                                    |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Sim, pode. <br>As long as the Pokémon's name on the top-left corner of the Wazacard matches the one on the Characard, you can mix and match Wazacards from different sets. |
+|   P   | Posso misturar as Wazacards do Bulbasaur do Evolution Set com as do Starter Set?                                                                                  |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Sim, pode. <br>Desde que o nome do Pokémon no canto superior esquerdo da Wazacard seja o mesmo da Characard, você pode misturar Wazacards de coleções diferentes. |
 
 #### 45
 
-|   P   | Can I use the move "Evolution Chance!" on the first turn? |
-| :---: | :-------------------------------------------------------- |
-|   R   | Sim, pode.                                                |
+|   P   | Posso usar o golpe "Chance de Evolução!" no primeiro turno? |
+| :---: | :---------------------------------------------------------- |
+|   R   | Sim, pode.                                                  |
 
 #### 46
 
-|   P   | After successfully passing the Evokoro roll for Bulbasaur's move "Evolution Chance!", can I use Ivysaur's move "Evolution Chance!" on the next turn? |
-| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não pode. <br>You can't use moves with the same name consecutively.                                                                             |
+|   P   | Depois de ser bem-sucedido na rolagem de Evokoro do golpe "Chance de Evolução!" do Bulbasaur, posso usar o golpe "Chance de Evolução!" do Ivysaur no turno seguinte? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não pode. <br>Não é possível usar golpes com o mesmo nome em turnos seguidos.                                                                                   |
 
 #### 47
 
-|   P   | When a Charakoro effect that reduces the number of Enekoro is active, do I need to reduce the number of Evokoro? |
-| :---: | :--------------------------------------------------------------------------------------------------------------- |
-|   R   | No, you don't need to reduce the number of Evokoro.                                                              |
+|   P   | Quando um efeito de Charakoro que reduz o número de Enekoro está ativo, preciso reduzir o número de Evokoro? |
+| :---: | :----------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não precisa reduzir o número de Evokoro.                                                                |
 
 #### 48
 
-|   P   | Can I start a battle with Ivysaur?                                                                |
-| :---: | :------------------------------------------------------------------------------------------------ |
-|   R   | Não, não pode. <br>You can't start a battle with a Pokémon that has "Evolution" on the Characard. |
+|   P   | Posso começar uma batalha com o Ivysaur?                                                                |
+| :---: | :------------------------------------------------------------------------------------------------------ |
+|   R   | Não, não pode. <br>Não é possível começar uma batalha com um Pokémon que tenha "Evoluído" na Characard. |
 
 #### 49
 
-|   P   | Do I need to show the opponent the Enekoro I wish to add with evolution during battle preparation?                                                                                                                                                                                                          |
-| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   R   | Não, não precisa mostrá-lo durante a preparação da batalha. <br>When you add your Enekoro, please show your opponent the additional Enekoro you wish to add. <br>If you are adding Enekoro through evolution, you can't swap an Enekoro you were already using for another one once the battle has started. |
+|   P   | Preciso mostrar ao oponente, durante a preparação da batalha, os Enekoro que quero adicionar com a evolução?                                                                                                                                                                                              |
+| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Não, não precisa mostrá-lo durante a preparação da batalha. <br>Quando adicionar seus Enekoro, mostre ao oponente os Enekoro adicionais que quer adicionar. <br>Se você estiver adicionando Enekoro por evolução, não pode trocar um Enekoro que já estava usando por outro depois que a batalha começar. |

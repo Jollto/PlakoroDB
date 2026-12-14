@@ -168,9 +168,12 @@ Choose one of your Wazacards from the _Wazacard Zone_, and place it on the _Curr
 >
 > [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png) cards share the name, and count as being the same attack. You can't use it on consecutive turns.
 
+> [!NOTE]
+> Once you roll the dice, you can't change the Wazacard you're using. Be sure to select the one you want, or change it before rolling anything.
+
 ### Roll the Charakoro and Enekoro
 
-Roll 1 Charakoro and 3 Enekoro at the same time.
+Roll 1 Charakoro and 3 Enekoro at the same time. All the Energy revealed counts as the Energy produced this turn. If you roll an Enekoro and get a Double Energy Chip, you generate both Energy shown.
 
 > [!IMPORTANT]
 > If you go first, on the first turn of the battle, you only roll 2 Enekoro.
@@ -185,10 +188,10 @@ Charakoro Effects can make you roll more Enekoro or less Enekoro. If multiple ef
 
 #### Rolling more Enekoro
 
-If due to the Charakoro Effect you have to roll more Enekoro, first roll your starting Enekoro. Then, select a number of Enekoro equal to the number of Enekoro you have to reroll, and roll them again. All the Energy revealed during this process counts as the Energy produced this turn.
+If due to the Charakoro Effect of a previous attack you have to roll more Enekoro, first roll your starting Enekoro. Then, select a number of Enekoro equal to the number of Enekoro you have to reroll, and roll them again. All the Energy revealed during this process counts as the Energy produced this turn.
 
 > [!NOTE]
-> The player that has to roll more Enekoro is the one who chooses which Enekoro to reroll.
+> The player that has to roll the Enekoro is the one who chooses which Enekoro to reroll.
 
 If you have extra Enekoro, you may add any Enekoro of your choice and roll them all at the same time. Any extra Enekoro added doesn't need to be revealed at the start of the battle, but you need to show them to your opponent before rolling them.
 
@@ -200,6 +203,33 @@ If you have extra Enekoro, you may add any Enekoro of your choice and roll them 
 
 #### Rolling less Enekoro
 
+If due to the Charakoro Effect of a previous attack you have to roll less Enekoro, choose from your starting Enekoro the number of Enekoro you can roll and roll them.
+
+> [!NOTE]
+> The player that has to roll the Enekoro is the one who chooses which Enekoro to roll.
+>
+> This also applies to the first turn of the game, when the first player only rolls 2 Enekoro.
+
+> [!CAUTION]
+> You might end having to roll 0 Enekoro due to different Charakoro effects that apply on the same turn. In this case, you still have to follow the steps, choosing a Wazacard, rolling the Charakoro and checking if the attack was successful.
+
 ### Check if the attack was successful or not
+
+#### Checking Energy
+
+After rolling the required Enekoro, you need to compare the Energy generated to the Energy requirement shown in the Characard. If you have generated enough Energy to match the Energy cost or more, the attack is successful.
+
+If not enough Energy was generated with the Enekoro roll, or the incorrect Energy type, the attack fails, and the turn ends.
+
+> [!TIP]
+> Remember, if a Wazacard has a cost of <img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>Normal Energy, any Energy will count.
+
+#### Checking Charakoro Effects
+
+After checking you have meet the Energy requirements, you check your Charakoro direction to see if you have triggered any extra effect.
+
+If your Charakoro's direction matches one of the symbols printed in the Charakoro Effect of the Wazacard you're using, that effect will apply.
+
+#### Calculating Final Damage
 
 # Products

@@ -80,6 +80,8 @@ This is my personal (u/Jollto) use. I can't control the contributions nor detect
 
 All translations are done by hand, trying to base the text effects on the TCG and translating it as often as possible by copying the TCG. Move names are copied from orignal Pokémon moves, either from the videogame or the TCG, and if there is no translation, then I'll try to find a new move name that sounds as good as possible.
 
+AI has also been used to edit the back of the cards. If you can use editing software and want to edit the images so we can use images without AI, that would be appreciated.
+
 ### Suggested steps to translate moves
 
 To have an easier time in this process, I do the following steps:
@@ -129,10 +131,16 @@ This license does **not** apply to either Pokémon's and Plakoro's original artw
     - [korocards](/database/text/korocards/): files for the moves to import to Plakoro Card Maker
       - [characards](/database/text/korocards/characards/) : files for the Characards
       - [wazacards](/database/text/korocards/wazacards/) : files for the wazacards, same structure as card images.
-    - [faq.md](/database/text/faq.md): Frequently Asked Questions, updated 01/09/2026
+    - [faq.md](/database/text/faq.md): Frequently Asked Questions, updated 15/12/2026
+    - [rules.md](/database/text/rules.md): compilation of rules and how to play, to help teach the game and learn all the cards.
 - database_XX : database in that language, same structure as above. Files in English unless translated with [Crowdin](#translating)
 - [extras](/extras/) : extra files, helpful for the project
   - [icons](/extras/icons/) : images from the official webpage, for Charakoro directions and Enekoro Energy.
   - [playseat](/extras/playseat/) : images of translation for the playseat. Contribution made based on Thai Playseat uploaded on the official webpage.
   - [faq_jp.md](/extras/faq_jp.md) : extracted FAQ from original webpage, to use as reference when it gets updated.
   - [orignal_names.md](/extras/original_names.md) : file with names that could not be copied from an official source, and had to get original names. Used to keep control of translations and helpful to mark "checked and approved" translations after talking with the community (still a long work in progress).
+  - [back](/extras/back/) : images and kits from the backs of the cards, for those who want to print the cards double-faced.
+    - [kits.md](/extras//back/kits.md) : explanation of the kits ofered and tips on how to use them to print the back of the cards.
+    - [card_back_og](/extras/back/card_back_og.png) : scanned version of the back of the card
+    - [card_back](/extras/back/card_back.png) : edited version to remove the bottom line. Edited with software that uses AI, if you can edit the image without AI use, please re-do it and update it.
+    - [card_back_eng](/extras/back/card_back_eng.png) : edited version with AI to change the logo to the English one. If you can edit the image without AI use, please re-do it and update it.

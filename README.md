@@ -110,37 +110,49 @@ This license does **not** apply to either Pokémon's and Plakoro's original artw
 
 ## Structure
 
-- [database](/database/) : where you should find what you're searching
-  - [cards](/database/cards/) : where to find the cards to print
-    - [characards](/database/cards/characards/) : character cards
-    - [wazacards](/database/cards/wazacards/) : attack cards
-      - [ST](/database/cards/wazacards/ST/): starter set Pokémon
-        - one folder for each Pokémon
-      - [EB01](/database/cards/wazacards/EB01/) : expansion box 01 Pokémon
-        - one folder for each Pokémon
+- [database](/database/) : where you should find what you're searching.
+  - [cards](/database/cards/) : where to find the cards to print.
+    - [characards](/database/cards/characards/) : character cards.
+    - [wazacards](/database/cards/wazacards/) : attack cards.
+      - [ST](/database/cards/wazacards/ST/): Starter Set Pokémon.
+        - one folder for each Pokémon.
+      - [EB01](/database/cards/wazacards/EB01/) : Exploration Box 01 Pokémon.
+        - one folder for each Pokémon.
+      - [EB02](/database/cards/wazacards/EB02/) : Exploration Box 02 Pokémon.
+        - one folder for each Pokémon.
+      - [ES](/database/cards/wazacards/ES/) : Evolution Set Pokémon.
+        - one folder for each evolution line.
     - [kits](/database/cards/kits/) : prints for each Pokémon with all its cards, plus the .tex files to make them. PDF size is A4, with cards 6cm \* 3 cm.
-  - [text](/database/text/) : text translations
-    - [symbols.md](/database/text/symbols.md): symbols used by the game, reference here for keys
-    - [characards.md](/database/text/characards.md) : characards translation
-    - [wazacards.md](/database/text/wazacards.md) : link to files for all Pokémon, for easier access
-    - [wazacards](/database/text/wazacards/) : folder for the translated moves
-      - [ST](/database/text/wazacards/ST/): starter set Pokémon
-        - one file for each Pokémon, with all the moves it has avaiable
-      - [EB01](/database/text/wazacards/EB01) : expansion box 01 Pokémon
-        - one file for each Pokémon, with all the moves it has avaiable
-    - [korocards](/database/text/korocards/): files for the moves to import to Plakoro Card Maker
-      - [characards](/database/text/korocards/characards/) : files for the Characards
+      - [ES](/database/cards/kits/ES/) : kits for Evolution Set. There's two types:
+        - POKEMON.pdf : new cards in Evolution Set, for those with the Starter Set printed.
+        - POKEMON_full.pdf : all cards usable with the Evolution Set including the Starter Set, for those who are starting with the Evolution Sets.
+      - [kits.zip](/database/cards/kits/en_kits.zip) : zip file with all the main kits to print all, to upload for releases.
+  - [text](/database/text/) : text translations.
+    - [symbols.md](/database/text/symbols.md): symbols used by the game, reference here for keys.
+    - [characards.md](/database/text/characards.md) : characards translation.
+    - [wazacards.md](/database/text/wazacards.md) : link to files for all Pokémon, for easier access.
+    - [wazacards](/database/text/wazacards/) : folder for the translated moves.
+      - [ST](/database/text/wazacards/ST/): Starter Set Pokémon.
+        - one file for each Pokémon, with all the moves it has avaiable.
+      - [EB01](/database/text/wazacards/EB01) : Exploration Box 01 Pokémon.
+        - one file for each Pokémon, with all the moves it has avaiable.
+      - [EB02](/database/text/wazacards/EB02) : Exploration Box 02 Pokémon.
+        - one file for each Pokémon, with all the moves it has avaiable.
+      - [ES](/database/text/wazacards/ES) : Evolution Set Pokémon.
+        - one file for each evolution line, with all the moves it comes with.
+    - [korocards](/database/text/korocards/): files for the moves to import to Plakoro Card Maker.
+      - [characards](/database/text/korocards/characards/) : files for the Characards.
       - [wazacards](/database/text/korocards/wazacards/) : files for the wazacards, same structure as card images.
-    - [faq.md](/database/text/faq.md): Frequently Asked Questions, updated 15/12/2026
+    - [faq.md](/database/text/faq.md): Frequently Asked Questions, updated 15/12/2026.
     - [rules.md](/database/text/rules.md): compilation of rules and how to play, to help teach the game and learn all the cards.
-- database_XX : database in that language, same structure as above. Files in English unless translated with [Crowdin](#translating)
-- [extras](/extras/) : extra files, helpful for the project
+- database_XX : database in that language, same structure as above. Files in English unless translated with [Crowdin](#translating).
+- [extras](/extras/) : extra files, helpful for the project.
   - [icons](/extras/icons/) : images from the official webpage, for Charakoro directions and Enekoro Energy.
   - [playseat](/extras/playseat/) : images of translation for the playseat. Contribution made based on Thai Playseat uploaded on the official webpage.
   - [faq_jp.md](/extras/faq_jp.md) : extracted FAQ from original webpage, to use as reference when it gets updated.
   - [orignal_names.md](/extras/original_names.md) : file with names that could not be copied from an official source, and had to get original names. Used to keep control of translations and helpful to mark "checked and approved" translations after talking with the community (still a long work in progress).
   - [back](/extras/back/) : images and kits from the backs of the cards, for those who want to print the cards double-faced.
-    - [kits.md](/extras//back/kits.md) : explanation of the kits ofered and tips on how to use them to print the back of the cards.
-    - [card_back_og](/extras/back/card_back_og.png) : scanned version of the back of the card
+    - [kits.md](/extras//back/kits.md) : explanation of the kits offered and tips on how to use them to print the back of the cards.
+    - [card_back_og](/extras/back/card_back_og.png) : scanned version of the back of the card.
     - [card_back](/extras/back/card_back.png) : edited version to remove the bottom line. Edited with software that uses AI, if you can edit the image without AI use, please re-do it and update it.
     - [card_back_eng](/extras/back/card_back_eng.png) : edited version with AI to change the logo to the English one. If you can edit the image without AI use, please re-do it and update it.

@@ -1,6 +1,12 @@
 # Back Kits
 
-There will be two versions of the Back Kits, one with the © line and one without, for printing preferences.
+The back images have been extracted from images from real cards and edited using software that uses AI. If you can use editing software and would like to help make the images AI-free, help is appreciated.
+
+[Original](./card_back_og.png)
+
+[Clear Original](./card_back.png)
+
+[Eng logo](./card_back_eng.png)
 
 ## Kits
 
@@ -9,6 +15,8 @@ Kits are divided by the number of card backs printed. Choose the one you need ba
 [Original Back Kits](./back_kits_og/)
 
 [Clear Back Kits](./back_kits/)
+
+[English Back Kits](./back_kits_eng/)
 
 ## How to print
 

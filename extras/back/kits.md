@@ -6,6 +6,10 @@ There will be two versions of the Back Kits, one with the © line and one withou
 
 Kits are divided by the number of card backs printed. Choose the one you need based on which kit you want to print.
 
+[Original Back Kits](./back_kits_og/)
+
+[Clear Back Kits](./back_kits/)
+
 ## How to print
 
 If you want to glue the backs using normal paper, it's easy, just print the number of copies you need.

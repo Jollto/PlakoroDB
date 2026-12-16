@@ -6,7 +6,7 @@
 
 | Nome            | Queimar                                     |
 | --------------- | ------------------------------------------- |
-| Japonês         | もやす                                      |
+| Japonês         | もやす                                         |
 | Tipo            | Fogo                                        |
 | Código          | ESW02-001                                   |
 | Pokémon         | Charmander                                  |
@@ -25,7 +25,7 @@
 
 | Nome            | Garras de Fogo                              |
 | --------------- | ------------------------------------------- |
-| Japonês         | ほのおのツメ                                |
+| Japonês         | ほのおのツメ                                      |
 | Tipo            | Fogo                                        |
 | Código          | ESW02-002                                   |
 | Pokémon         | Charmander                                  |
@@ -44,7 +44,7 @@
 
 | Nome            | Golpe de Colisão Aquecido                        |
 | --------------- | ------------------------------------------------ |
-| Japonês         | ヒートタックル                                   |
+| Japonês         | ヒートタックル                                          |
 | Tipo            | Fogo                                             |
 | Código          | ESW02-003                                        |
 | Pokémon         | Charmander                                       |
@@ -63,7 +63,7 @@
 
 | Nome            | Chance de Evolução!                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
-| Japonês         | 進化チャンス！                                                                                             |
+| Japonês         | 進化チャンス！                                                                                                    |
 | Tipo            | Evolução                                                                                                   |
 | Código          | ESW02-004                                                                                                  |
 | Pokémon         | Charmander→Charmeleon                                                                                      |
@@ -84,7 +84,7 @@
 
 | Nome            | Hálito de Fogo Constante                    |
 | --------------- | ------------------------------------------- |
-| Japonês         | ひをはく                                    |
+| Japonês         | ひをはく                                        |
 | Tipo            | Fogo                                        |
 | Código          | ESW02-005                                   |
 | Pokémon         | Charmeleon                                  |
@@ -103,7 +103,7 @@
 
 | Nome            | Cortina de Fumaça Quente ?                                                          |
 | --------------- | ----------------------------------------------------------------------------------- |
-| Japonês         | あついえんまく                                                                      |
+| Japonês         | あついえんまく                                                                             |
 | Tipo            | Fogo                                                                                |
 | Código          | ESW02-006                                                                           |
 | Pokémon         | Charmeleon                                                                          |
@@ -122,7 +122,7 @@
 
 | Nome            | Cauda Flamejante                            |
 | --------------- | ------------------------------------------- |
-| Japonês         | フレアテール                                |
+| Japonês         | フレアテール                                      |
 | Tipo            | Fogo                                        |
 | Código          | ESW02-007                                   |
 | Pokémon         | Charmeleon                                  |
@@ -141,7 +141,7 @@
 
 | Nome            | Chance de Evolução!                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
-| Japonês         | 進化チャンス！                                                                                             |
+| Japonês         | 進化チャンス！                                                                                                    |
 | Tipo            | Evolução                                                                                                   |
 | Código          | ESW02-008                                                                                                  |
 | Pokémon         | Charmeleon→Charizard                                                                                       |
@@ -162,7 +162,7 @@
 
 | Nome            | Aceleração Flamejante                             |
 | --------------- | ------------------------------------------------- |
-| Japonês         | フレイムアクセル                                  |
+| Japonês         | フレイムアクセル                                          |
 | Tipo            | Fogo                                              |
 | Código          | ESW02-009                                         |
 | Pokémon         | Charizard                                         |
@@ -181,7 +181,7 @@
 
 | Nome            | Asa de Fogo                                      |
 | --------------- | ------------------------------------------------ |
-| Japonês         | ほのおのつばさ                                   |
+| Japonês         | ほのおのつばさ                                          |
 | Tipo            | Fogo                                             |
 | Código          | ESW02-010                                        |
 | Pokémon         | Charizard                                        |
@@ -198,20 +198,20 @@
 
 #### Tempestade de Chamas ?
 
-| Nome            | Tempestade de Chamas ?                                               |
-| --------------- | -------------------------------------------------------------------- |
+| Nome            | Tempestade de Chamas ?                                        |
+| --------------- | ------------------------------------------------------------- |
 | Japonês         | フレアストーム                                                       |
-| Tipo            | Fogo                                                                 |
-| Código          | ESW02-011                                                            |
-| Pokémon         | Charizard                                                            |
-| Energia         | {C}{C}{C}{C}{C}{C}{C}                                                |
-| Dano            | 30                                                                   |
-| Efeito          |                                                                      |
-| Em pé           | Este ataque causa 10 pontos de dano para cada Energia {R} produzida. |
-| De ponta-cabeça |                                                                      |
-| De costas       |                                                                      |
-| De bruços       |                                                                      |
-| De lado         | Este ataque causa 10 pontos de dano para cada Energia {R} produzida. |
+| Tipo            | Fogo                                                          |
+| Código          | ESW02-011                                                     |
+| Pokémon         | Charizard                                                     |
+| Energia         | {C}{C}{C}{C}{C}{C}{C}                                         |
+| Dano            | 30                                                            |
+| Efeito          |                                                               |
+| Em pé           | This attack does 10 more damage for each {R} Energy produced. |
+| De ponta-cabeça |                                                               |
+| De costas       |                                                               |
+| De bruços       |                                                               |
+| De lado         | This attack does 10 more damage for each {R} Energy produced. |
 
 [Tempestade de Chamas](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 
@@ -219,7 +219,7 @@
 
 | Nome            | Queimadura Explosiva                         |
 | --------------- | -------------------------------------------- |
-| Japonês         | ブラストバーン                               |
+| Japonês         | ブラストバーン                                      |
 | Tipo            | Fogo                                         |
 | Código          | ESW02-012                                    |
 | Pokémon         | Charizard                                    |
@@ -238,7 +238,7 @@
 
 | Nome            | Soco Trovoada                               |
 | --------------- | ------------------------------------------- |
-| Japonês         | かみなりパンチ                              |
+| Japonês         | かみなりパンチ                                     |
 | Tipo            | Elétrico                                    |
 | Código          | ESW02-013                                   |
 | Pokémon         | Charizard                                   |

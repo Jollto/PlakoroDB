@@ -4,10 +4,10 @@
 
 #### 1
 
-|   Q   | While the Charakoro effect of Charmeleon's "Cinder Cloud" was active, my opponent used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | No, you can't.                                                                                                                                                                                                                                                                 |
-|   R   | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Cinder Cloud](/database/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                 |
+|   Q   | While the Charakoro effect of the opponent's Charmeleon's "Cinder Cloud" was active, I used Bulbasaur's move "Evolution Chance!". <br>The Evokoro roll succeeded, and the Charakoro roll was {do}. <br>In this case, can I evolve Bulbasaur into Ivysaur using "Evolution Chance!"? |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | No, you can't.                                                                                                                                                                                                                                                                      |
+|   R   | [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png)<br>[Cinder Cloud](/database/cards/wazacards/ES/02-001_charizard/ESW02-006.png)                                                                                                                      |
 
 #### 2
 
@@ -752,3 +752,9 @@
 |   Q   | Do I need to show the opponent the Enekoro I wish to add with evolution during battle preparation?                                                                                                                                                                                                         |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | No, you don't need to show them during battle preparation. <br>When you add your Enekoro, please show your opponent the additional Enekoro you wish to add. <br>If you are adding Enekoro through evolution, you can't swap an Enekoro you were already using for another one once the battle has started. |
+
+#### 50
+
+|   Q   | If, before rolling the Enekoro, I decide that I want to use a different attack, can I change the Wazacard I was going to play this turn and play a different one instead?                                     |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   A   | Yes, you can. <br>If you still have not rolled your Enekoro, you can play a different Wazacard instead. <br>In this case, the Wazacard you wanted to use but chose not to will not count as having been used. |

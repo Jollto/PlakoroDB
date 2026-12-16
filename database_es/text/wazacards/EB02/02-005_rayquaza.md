@@ -6,7 +6,7 @@
 
 | Nombre      | Hacer Trizas                            |
 | ----------- | --------------------------------------- |
-| Japonés     | ひきさく                                |
+| Japonés     | ひきさく                                    |
 | Tipo        | Dragón                                  |
 | Código      | EBW02-041                               |
 | Pokémon     | Rayquaza                                |
@@ -25,7 +25,7 @@
 
 | Nombre      | Pulso Dragón                                                     |
 | ----------- | ---------------------------------------------------------------- |
-| Japonés     | りゅうのはどう                                                   |
+| Japonés     | りゅうのはどう                                                          |
 | Tipo        | Dragón                                                           |
 | Código      | EBW02-042                                                        |
 | Pokémon     | Rayquaza                                                         |
@@ -44,7 +44,7 @@
 
 | Nombre      | Vasto Impacto                                                               |
 | ----------- | --------------------------------------------------------------------------- |
-| Japonés     | ワイドブレイカー                                                            |
+| Japonés     | ワイドブレイカー                                                                    |
 | Tipo        | Dragón                                                                      |
 | Código      | EBW02-043                                                                   |
 | Pokémon     | Rayquaza                                                                    |
@@ -63,7 +63,7 @@
 
 | Nombre      | Estampida Salvaje ?                     |
 | ----------- | --------------------------------------- |
-| Japonés     | げきりんランページ                      |
+| Japonés     | げきりんランページ                               |
 | Tipo        | Dragón                                  |
 | Código      | EBW02-044                               |
 | Pokémon     | Rayquaza                                |
@@ -82,7 +82,7 @@
 
 | Nombre      | Llama Dragón ?                          |
 | ----------- | --------------------------------------- |
-| Japonés     | ドラゴンフレイム                        |
+| Japonés     | ドラゴンフレイム                                |
 | Tipo        | Fuego                                   |
 | Código      | EBW02-045                               |
 | Pokémon     | Rayquaza                                |
@@ -101,7 +101,7 @@
 
 | Nombre      | Ciclón                                  |
 | ----------- | --------------------------------------- |
-| Japonés     | たつまき                                |
+| Japonés     | たつまき                                    |
 | Tipo        | Dragón                                  |
 | Código      | EBW02-046                               |
 | Pokémon     | Rayquaza                                |
@@ -120,7 +120,7 @@
 
 | Nombre      | Garra Dragón                            |
 | ----------- | --------------------------------------- |
-| Japonés     | ドラゴンクロー                          |
+| Japonés     | ドラゴンクロー                                 |
 | Tipo        | Dragón                                  |
 | Código      | EBW02-047                               |
 | Pokémon     | Rayquaza                                |
@@ -139,7 +139,7 @@
 
 | Nombre      | Cola Dragón                             |
 | ----------- | --------------------------------------- |
-| Japonés     | ドラゴンテール                          |
+| Japonés     | ドラゴンテール                                 |
 | Tipo        | Dragón                                  |
 | Código      | EBW02-048                               |
 | Pokémon     | Rayquaza                                |
@@ -156,20 +156,20 @@
 
 #### Explosión Dragón
 
-| Nombre      | Explosión Dragón                                                   |
-| ----------- | ------------------------------------------------------------------ |
-| Japonés     | ドラゴンバースト                                                   |
-| Tipo        | Dragón                                                             |
-| Código      | EBW02-049                                                          |
-| Pokémon     | Rayquaza                                                           |
-| Energía     | {R}{C}{C}{C}                                                       |
-| Daño        | 10                                                                 |
-| Efecto      |                                                                    |
-| De pie      | Este ataque hace 20 puntos de daño por cada Energía {L} producida. |
-| De cabeza   |                                                                    |
-| Boca arriba | Este ataque hace 20 puntos de daño por cada Energía {L} producida. |
-| Boca abajo  |                                                                    |
-| De lado     |                                                                    |
+| Nombre      | Explosión Dragón                                              |
+| ----------- | ------------------------------------------------------------- |
+| Japonés     | ドラゴンバースト                                                      |
+| Tipo        | Dragón                                                        |
+| Código      | EBW02-049                                                     |
+| Pokémon     | Rayquaza                                                      |
+| Energía     | {R}{C}{C}{C}                                                  |
+| Daño        | 10                                                            |
+| Efecto      |                                                               |
+| De pie      | This attack does 20 more damage for each {L} Energy produced. |
+| De cabeza   |                                                               |
+| Boca arriba | This attack does 20 more damage for each {L} Energy produced. |
+| Boca abajo  |                                                               |
+| De lado     |                                                               |
 
 [Explosión Dragón](https://bandai-hobby.net/site/pokemon/plakoro/images/products/eb02/05/img_wazacard09.webp)
 
@@ -177,7 +177,7 @@
 
 | Nombre      | Trueno                                  |
 | ----------- | --------------------------------------- |
-| Japonés     | かみなり                                |
+| Japonés     | かみなり                                    |
 | Tipo        | Eléctrico                               |
 | Código      | EBW02-050                               |
 | Pokémon     | Rayquaza                                |

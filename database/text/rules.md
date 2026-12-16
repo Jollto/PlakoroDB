@@ -230,6 +230,24 @@ After checking you have meet the Energy requirements, you check your Charakoro d
 
 If your Charakoro's direction matches one of the symbols printed in the Charakoro Effect of the Wazacard you're using, that effect will apply.
 
-#### Calculating Final Damage
+#### Calculating Final Result
+
+In this final step is where the damage and effects of the moves will be calculated. It's important to know what Charakoro Effects are applied this turn, including the ones from your own attack and other effects, both from your opponent or yourself from previous turns. To learn more about each possible Effect, read below on the [Effect Dictionary](#effect-dictionary).
+
+Most commonly, you will deal a certain ammount of damage to your opponent. In that case, the following steps are needed:
+
+- First, check the base damage of your attack, the red number under the Energy Cost. If there's no number, the base damage is 0, and unless it's specified with a Charakoro Effect like with [Flop](/database/cards/wazacards/ST/05-001_eevee/STW05-004.png), that attack will deal no damage.
+- Add extra damage due to Charakoro Effects. If the Charakoro effect tells you that the attack deals XX more damage, add that to the base damage.
+- Apply Weakness. If the Wazacard type matches the Weakness found on the opponent's Characard, and your attack deals damage, add 20 damage on top.
+
+> [!IMPORTANT]
+> Some Effects might be applied before, during or after calculating the damages, including adding Weakness. To be sure, check the specific Effects below.
+
+> [!CAUTION]
+> Many attacks also have the Charakoro Effect to deal damage to your own Plakoro. In that case, you would also lose HP, and if your HP reaches 0, even if your opponent also has 0 HP, you **lose** the battle.
+
+Once damage is calculated, your opponent will mark it by reducing those HP from the Life Counter, and if their HP reaches 0, you **have won** the battle! Otherwise, your turn ends, and it's your opponent's turn to choose and attack you.
+
+## Effect Dictionary
 
 # Products

@@ -250,7 +250,21 @@ Once damage is calculated, your opponent will mark it by reducing those HP from 
 
 ### Evolution
 
-/TODO
+If you have an Evolution Set, you will have access to a special Wazacard called [Evolution Chance!](../cards/wazacards/ES/01-001_venusaur/ESW01-004.png). This attack has two Pokémon names separated by an arrow→, indicating _Pokémon that uses the attack → Pokémon it evolves to_.
+
+To use this attack, you first need to have it selected as one of your 4 Wazacards. You then use it as any other attack, but instead of rolling your Enekoro, you roll the Evokoro, the special die for evolution, and the Charakoro as usual. Then, you do two checks:
+
+- If your Evokoro roll shows <img src="../../extras/icons/types/evolution.webp" alt="Evolution" width=13px>Evolution, the evolution is successful! Change your Charakoro, Characard and 4 Wazacards for the ones from your evolution. You also increase your max HP by 30 as shown on the Characard, healing 30 points. You also add one extra Enekoro to your base number of Enekoros, and remember to show it to your opponent. If, on the other hand, you don't get the <img src="../../extras/icons/types/evolution.webp" alt="Evolution" width=13px>Evolution symbol, nothing happens.
+- If your Charakoro is on the Standing position, you get an extra turn after this one. The evolution does not have to be successful to get the extra turn. In this extra turn, the effects that you had on your previous turn, like extra Enekoro, no longer apply.
+
+> [!TIP]
+> You can get a big advantage by trying to evolve your first turn. You will not have the penalization of rolling one Enekoro less that applies on the first turn as you will not roll Enekoros, and if you get the extra turn, as it is a new turn, that effect will also not apply.
+
+> [!WARNING]
+> Remember, you can't use the same move two turns in a row. This also applies to _Evolution Chance!_ Wazacards, even if you succeed in evolving and the card changes.
+
+> [!NOTE]
+> What happens if you can't roll the Charakoro is not officially known. You could still use the card without having a chance for an extra turn, or maybe you can't use the attack.
 
 ## Effect Dictionary
 

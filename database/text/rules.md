@@ -248,6 +248,60 @@ Most commonly, you will deal a certain ammount of damage to your opponent. In th
 
 Once damage is calculated, your opponent will mark it by reducing those HP from the Life Counter, and if their HP reaches 0, you **have won** the battle! Otherwise, your turn ends, and it's your opponent's turn to choose and attack you.
 
+### Evolution
+
+/TODO
+
 ## Effect Dictionary
 
+/TODO
+
 # Products
+
+These are the current products you can buy to play. There is extra products, like storage boxes, but those are not used to play and are not needed.
+
+## Starter Set
+
+The basic product to play. Each release is for a different Pokémon and it comes with:
+
+    - 1 Charakoro
+    - 3 Enekoros to build + extra Chips
+    - 1 Characard
+    - 7 Wazacards
+    - 1 Life Counter
+    - 1 Playboard
+
+Buying one Starter Set gives you enough material to start playing the game.
+
+## Exploration Box
+
+Cheap way to increase your collection and have more Plakoros. You do need other products to play, as Exploration Boxes don't come with Enekoro.
+
+Each release has a rooster of 6 Pokémon, with 3 Charakoro rarities (common - solid, rare - transparent, super-rare - glitter), and each Pokémon has 2 possible poses. Each box comes with:
+
+    - 1 Charakoro
+    - 2 Single and 2 Double Chips
+    - 1 Characard
+    - 5 Wazacards
+
+> [!NOTE]
+> Each Charakoro pose comes with 5 different moves.
+
+You can also buy a full box of 12 boxes, and doing so you will get the 6 Pokémon, and the 12 possible poses, plus 6 common, 4 rare and 2 super-rare Charakoros. You will also get the full set of moves.
+
+## Evolution Set
+
+Another way to start playing the game. This sets incorporate the Evolution rules. Each release is for an evolution line and includes:
+
+    - 3 Charakoro
+    - 5 Enekoro to build + extra chips
+    - 3 Characards
+    - 13 Wazacards
+    - 1 Life Counter
+    - 1 Playboard
+
+Buying one Evolution Set gives you enough material to play. Buying the corresponding Starter Set gives you more Wazacards to use.
+
+## DX Set
+
+Comes with Pikachu, Eevee and Mew starter sets, plus a Board to roll the dice. The only difference with buying the 3 Starter Sets being the extra Board, and that the Charakoros are clear instead of solid, but it's also a good way to start your collection.

@@ -1,4 +1,10 @@
 \usetikzlibrary{matrix,calc}
+
+\newlength{\cardwidth}
+\newlength{\cardheight}
+\setlength{\cardwidth}{60mm}
+\setlength{\cardheight}{30mm}
+
 \let\originalincludegraphics\includegraphics
 
 \renewcommand{\includegraphics}[2][]{%
@@ -9,6 +15,7 @@
 
 \newcommand{\cardpage}[1]{%
     \thispagestyle{empty}%
+    \setkeys{Gin}{width=\cardwidth,height=\cardheight}%
     \begin{tikzpicture}[remember picture,overlay]
         \matrix [
             matrix of nodes,
@@ -17,8 +24,8 @@
             nodes={
                     draw,
                     anchor=center,
-                    minimum width=60mm,
-                    minimum height=30mm,
+                    minimum width=\cardwidth,
+                    minimum height=\cardheight,
                     inner sep=0pt
                 },
             row sep=0pt,

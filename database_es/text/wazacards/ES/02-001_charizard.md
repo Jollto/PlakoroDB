@@ -6,7 +6,7 @@
 
 | Nombre      | Quemar                                  |
 | ----------- | --------------------------------------- |
-| Japonés     | もやす                                  |
+| Japonés     | もやす                                     |
 | Tipo        | Fuego                                   |
 | Código      | ESW02-001                               |
 | Pokémon     | Charmander                              |
@@ -25,7 +25,7 @@
 
 | Nombre      | Garras de Fuego                         |
 | ----------- | --------------------------------------- |
-| Japonés     | ほのおのツメ                            |
+| Japonés     | ほのおのツメ                                  |
 | Tipo        | Fuego                                   |
 | Código      | ESW02-002                               |
 | Pokémon     | Charmander                              |
@@ -44,7 +44,7 @@
 
 | Nombre      | Placaje Ardiente                        |
 | ----------- | --------------------------------------- |
-| Japonés     | ヒートタックル                          |
+| Japonés     | ヒートタックル                                 |
 | Tipo        | Fuego                                   |
 | Código      | ESW02-003                               |
 | Pokémon     | Charmander                              |
@@ -63,7 +63,7 @@
 
 | Nombre      | ¡Evolución!                                                                                        |
 | ----------- | -------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                     |
+| Japonés     | 進化チャンス！                                                                                            |
 | Tipo        | Evolución                                                                                          |
 | Código      | ESW02-004                                                                                          |
 | Pokémon     | Charmander→Charmeleon                                                                              |
@@ -84,7 +84,7 @@
 
 | Nombre      | Lanzallamas Continuo                    |
 | ----------- | --------------------------------------- |
-| Japonés     | ひをはく                                |
+| Japonés     | ひをはく                                    |
 | Tipo        | Fuego                                   |
 | Código      | ESW02-005                               |
 | Pokémon     | Charmeleon                              |
@@ -103,7 +103,7 @@
 
 | Nombre      | Nube Ceniza ?                                                                       |
 | ----------- | ----------------------------------------------------------------------------------- |
-| Japonés     | あついえんまく                                                                      |
+| Japonés     | あついえんまく                                                                             |
 | Tipo        | Fuego                                                                               |
 | Código      | ESW02-006                                                                           |
 | Pokémon     | Charmeleon                                                                          |
@@ -122,7 +122,7 @@
 
 | Nombre      | Cola Destellante                        |
 | ----------- | --------------------------------------- |
-| Japonés     | フレアテール                            |
+| Japonés     | フレアテール                                  |
 | Tipo        | Fuego                                   |
 | Código      | ESW02-007                               |
 | Pokémon     | Charmeleon                              |
@@ -141,7 +141,7 @@
 
 | Nombre      | ¡Evolución!                                                                                        |
 | ----------- | -------------------------------------------------------------------------------------------------- |
-| Japonés     | 進化チャンス！                                                                                     |
+| Japonés     | 進化チャンス！                                                                                            |
 | Tipo        | Evolución                                                                                          |
 | Código      | ESW02-008                                                                                          |
 | Pokémon     | Charmeleon→Charizard                                                                               |
@@ -162,7 +162,7 @@
 
 | Nombre      | Aceleración Ígnea ?                                                  |
 | ----------- | -------------------------------------------------------------------- |
-| Japonés     | フレイムアクセル                                                     |
+| Japonés     | フレイムアクセル                                                             |
 | Tipo        | Fuego                                                                |
 | Código      | ESW02-009                                                            |
 | Pokémon     | Charizard                                                            |
@@ -181,7 +181,7 @@
 
 | Nombre      | Ala Ígnea                               |
 | ----------- | --------------------------------------- |
-| Japonés     | ほのおのつばさ                          |
+| Japonés     | ほのおのつばさ                                 |
 | Tipo        | Fuego                                   |
 | Código      | ESW02-010                               |
 | Pokémon     | Charizard                               |
@@ -198,20 +198,20 @@
 
 #### Tormenta de Llamas
 
-| Nombre      | Tormenta de Llamas                                                 |
-| ----------- | ------------------------------------------------------------------ |
-| Japonés     | フレアストーム                                                     |
-| Tipo        | Fuego                                                              |
-| Código      | ESW02-011                                                          |
-| Pokémon     | Charizard                                                          |
-| Energía     | {C}{C}{C}{C}{C}{C}{C}                                              |
-| Daño        | 30                                                                 |
-| Efecto      |                                                                    |
-| De pie      | Este ataque hace 10 puntos de daño por cada Energía {R} producida. |
-| De cabeza   |                                                                    |
-| Boca arriba |                                                                    |
-| Boca abajo  |                                                                    |
-| De lado     | Este ataque hace 10 puntos de daño por cada Energía {R} producida. |
+| Nombre      | Tormenta de Llamas                                                     |
+| ----------- | ---------------------------------------------------------------------- |
+| Japonés     | フレアストーム                                                                |
+| Tipo        | Fuego                                                                  |
+| Código      | ESW02-011                                                              |
+| Pokémon     | Charizard                                                              |
+| Energía     | {C}{C}{C}{C}{C}{C}{C}                                                  |
+| Daño        | 30                                                                     |
+| Efecto      |                                                                        |
+| De pie      | Este ataque hace 10 puntos de daño más por cada Energía {R} producida. |
+| De cabeza   |                                                                        |
+| Boca arriba |                                                                        |
+| Boca abajo  |                                                                        |
+| De lado     | Este ataque hace 10 puntos de daño más por cada Energía {R} producida. |
 
 [Tormenta de Llamas](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 
@@ -219,7 +219,7 @@
 
 | Nombre      | Anillo Ígneo                             |
 | ----------- | ---------------------------------------- |
-| Japonés     | ブラストバーン                           |
+| Japonés     | ブラストバーン                                  |
 | Tipo        | Fuego                                    |
 | Código      | ESW02-012                                |
 | Pokémon     | Charizard                                |
@@ -238,7 +238,7 @@
 
 | Nombre      | Puño Trueno                             |
 | ----------- | --------------------------------------- |
-| Japonés     | かみなりパンチ                          |
+| Japonés     | かみなりパンチ                                 |
 | Tipo        | Eléctrico                               |
 | Código      | ESW02-013                               |
 | Pokémon     | Charizard                               |

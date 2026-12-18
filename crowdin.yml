@@ -1,3 +1,5 @@
 files:
   - source: /database/text/**/*.md
+    ignore:
+      - rules.md
     translation: /database_%two_letters_code%/text/**/%original_file_name%

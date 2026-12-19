@@ -56,12 +56,12 @@ Your Pokémon die. It has 6 faces, and it's irregular, so choosing which die you
 
 It's important to know the different positions on how it lands, and being able to recognize them once you roll your Charakoro lands will help you play faster, play more and have more fun!
 
-| Orientación |                                                   Símbolo                                                    |
+| Orientación |                                                    Símbolo                                                   |
 | :---------: | :----------------------------------------------------------------------------------------------------------: |
-|   De pie    |                              ![Standing](/extras/icons/direction/standing.webp)                              |
+|    De pie   |                              ![Standing](/extras/icons/direction/standing.webp)                              |
 |  De cabeza  |                             ![Handstand](/extras/icons/direction/handstand.webp)                             |
 | Boca arriba |                                  ![Back](/extras/icons/direction/back.webp)                                  |
-| Boca abajo  |                                  ![Down](/extras/icons/direction/down.webp)                                  |
+|  Boca abajo |                                  ![Down](/extras/icons/direction/down.webp)                                  |
 |   De lado   | ![Sideways01](/extras/icons/direction/sideways01.webp)![Sideways02](/extras/icons/direction/sideways02.webp) |
 
 > [!NOTE]  
@@ -91,7 +91,7 @@ Your Energy dice, and the way to use your attacks. You need 3 to play, and it's 
 
 The only fixed part of your Enekoro. There's two kinds of faces, side A and side B, with a fixed Energy depending on which side it is. The "body" part of the piece has different color based on the set it is from, but you can mix and match them, you just need to join one side A and one side B.
 
-|                        Side A<br>Energies                         |                        Side B<br>Energies                         |
+|                         Side A<br>Energies                        |                         Side B<br>Energies                        |
 | :---------------------------------------------------------------: | :---------------------------------------------------------------: |
 |    <img src="../../extras/icons/types/grass.webp" alt="Grass">    |  <img src="../../extras/icons/types/psychic.webp" alt="Psychic">  |
 |     <img src="../../extras/icons/types/fire.webp" alt="Fire">     | <img src="../../extras/icons/types/fighting.webp" alt="Fighting"> |

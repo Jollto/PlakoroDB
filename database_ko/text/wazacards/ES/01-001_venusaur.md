@@ -6,7 +6,7 @@
 
 | Name      | Hook                             |
 | --------- | -------------------------------- |
-| Japanese  | ひっかける                            |
+| Japanese  | ひっかける                       |
 | Type      |                                  |
 | Code      | ESW01-001                        |
 | Pokémon   | Bulbasaur                        |
@@ -25,7 +25,7 @@
 
 | Name      | Mini Drain                        |
 | --------- | --------------------------------- |
-| Japanese  | プチドレイン                            |
+| Japanese  | プチドレイン                      |
 | Type      | Grass                             |
 | Code      | ESW01-002                         |
 | Pokémon   | Bulbasaur                         |
@@ -44,7 +44,7 @@
 
 | Name      | Seed Bomb                        |
 | --------- | -------------------------------- |
-| Japanese  | タネばくだん                           |
+| Japanese  | タネばくだん                     |
 | Type      | Grass                            |
 | Code      | ESW01-003                        |
 | Pokémon   | Bulbasaur                        |
@@ -63,7 +63,7 @@
 
 | Name      | Evolution Chance!                                                                                                |
 | --------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japanese  | 進化チャンス！                                                                                                          |
+| Japanese  | 進化チャンス！                                                                                                   |
 | Type      | Evolution                                                                                                        |
 | Code      | ESW01-004                                                                                                        |
 | Pokémon   | Bulbasaur→Ivysaur                                                                                                |
@@ -84,7 +84,7 @@
 
 | Name      | Leaf Tackle ?                    |
 | --------- | -------------------------------- |
-| Japanese  | リーフタックル                          |
+| Japanese  | リーフタックル                   |
 | Type      | Grass                            |
 | Code      | ESW01-005                        |
 | Pokémon   | Ivysaur                          |
@@ -103,7 +103,7 @@
 
 | Name      | Sleep Powder                                                                         |
 | --------- | ------------------------------------------------------------------------------------ |
-| Japanese  | ねむりごな                                                                                |
+| Japanese  | ねむりごな                                                                           |
 | Type      | Grass                                                                                |
 | Code      | ESW01-006                                                                            |
 | Pokémon   | Ivysaur                                                                              |
@@ -122,7 +122,7 @@
 
 | Name      | Mega Drain                        |
 | --------- | --------------------------------- |
-| Japanese  | メガドレイン                            |
+| Japanese  | メガドレイン                      |
 | Type      | Grass                             |
 | Code      | ESW01-007                         |
 | Pokémon   | Ivysaur                           |
@@ -141,7 +141,7 @@
 
 | Name      | Evolution Chance!                                                                                                |
 | --------- | ---------------------------------------------------------------------------------------------------------------- |
-| Japanese  | 進化チャンス！                                                                                                          |
+| Japanese  | 進化チャンス！                                                                                                   |
 | Type      | Evolution                                                                                                        |
 | Code      | ESW01-008                                                                                                        |
 | Pokémon   | Ivysaur→Venusaur                                                                                                 |
@@ -162,7 +162,7 @@
 
 | Name      | Vitality Drain                                                            |
 | --------- | ------------------------------------------------------------------------- |
-| Japanese  | パワードレイン                                                                   |
+| Japanese  | パワードレイン                                                            |
 | Type      | Grass                                                                     |
 | Code      | ESW01-009                                                                 |
 | Pokémon   | Venusaur                                                                  |
@@ -181,7 +181,7 @@
 
 | Name      | Synthesis                              |
 | --------- | -------------------------------------- |
-| Japanese  | こうごうせい                                 |
+| Japanese  | こうごうせい                           |
 | Type      | Grass                                  |
 | Code      | ESW01-010                              |
 | Pokémon   | Venusaur                               |
@@ -200,7 +200,7 @@
 
 | Name      | Leaf Storm                       |
 | --------- | -------------------------------- |
-| Japanese  | リーフストーム                          |
+| Japanese  | リーフストーム                   |
 | Type      | Grass                            |
 | Code      | ESW01-011                        |
 | Pokémon   | Venusaur                         |
@@ -219,7 +219,7 @@
 
 | Name      | Blossom Tornado ?                                              |
 | --------- | -------------------------------------------------------------- |
-| Japanese  | ブロッサムトルネード                                                     |
+| Japanese  | ブロッサムトルネード                                           |
 | Type      | Grass                                                          |
 | Code      | ESW01-012                                                      |
 | Pokémon   | Venusaur                                                       |
@@ -238,7 +238,7 @@
 
 | Name      | Poison Whip ?                                                                            |
 | --------- | ---------------------------------------------------------------------------------------- |
-| Japanese  | ポイズンウィップ                                                                                 |
+| Japanese  | ポイズンウィップ                                                                         |
 | Type      | Dark                                                                                     |
 | Code      | ESW01-013                                                                                |
 | Pokémon   | Venusaur                                                                                 |

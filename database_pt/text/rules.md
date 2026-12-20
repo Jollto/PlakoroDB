@@ -56,7 +56,7 @@ Your Pokémon die. It has 6 faces, and it's irregular, so choosing which die you
 
 It's important to know the different positions on how it lands, and being able to recognize them once you roll your Charakoro lands will help you play faster, play more and have more fun!
 
-|    Orientação   |                                                    Símbolo                                                   |
+|   Orientação    |                                                   Símbolo                                                    |
 | :-------------: | :----------------------------------------------------------------------------------------------------------: |
 |      Em pé      |                              ![Standing](/extras/icons/direction/standing.webp)                              |
 | De ponta-cabeça |                             ![Handstand](/extras/icons/direction/handstand.webp)                             |
@@ -91,7 +91,7 @@ Your Energy dice, and the way to use your attacks. You need 3 to play, and it's 
 
 The only fixed part of your Enekoro. There's two kinds of faces, side A and side B, with a fixed Energy depending on which side it is. The "body" part of the piece has different color based on the set it is from, but you can mix and match them, you just need to join one side A and one side B.
 
-|                         Side A<br>Energies                        |                         Side B<br>Energies                        |
+|                        Side A<br>Energies                         |                        Side B<br>Energies                         |
 | :---------------------------------------------------------------: | :---------------------------------------------------------------: |
 |    <img src="../../extras/icons/types/grass.webp" alt="Grass">    |  <img src="../../extras/icons/types/psychic.webp" alt="Psychic">  |
 |     <img src="../../extras/icons/types/fire.webp" alt="Fire">     | <img src="../../extras/icons/types/fighting.webp" alt="Fighting"> |

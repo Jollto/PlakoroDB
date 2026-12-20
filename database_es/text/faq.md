@@ -172,7 +172,7 @@
 
 #### 25
 
-|  Q  | If the Charakoro effect of Greninja's move "Shifting Slash" is successful, how should I prepare the custom chips for the swap?                                |
+|  Q  | Si el efecto de Charakoro del ataque de Greninja "Tajo Cambiante" tiene éxito, ¿cómo debo preparar los chips personalizables para el cambio?                  |
 | :-: | :------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 |  A  | Please prepare them when you're getting ready for a match. (You don't need to show them to your opponent.) |
 |  R  | [Tajo Cambiante](/database_es/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                                             |

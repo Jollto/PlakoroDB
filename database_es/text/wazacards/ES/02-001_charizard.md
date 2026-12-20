@@ -198,20 +198,20 @@
 
 #### Tormenta de Llamas
 
-| Nombre      | Tormenta de Llamas                                                 |
-| ----------- | ------------------------------------------------------------------ |
-| Japonés     | フレアストーム                                                     |
-| Tipo        | Fuego                                                              |
-| Código      | ESW02-011                                                          |
-| Pokémon     | Charizard                                                          |
-| Energía     | {C}{C}{C}{C}{C}{C}{C}                                              |
-| Daño        | 30                                                                 |
-| Efecto      |                                                                    |
-| De pie      | Este ataque hace 10 puntos de daño por cada Energía {R} producida. |
-| De cabeza   |                                                                    |
-| Boca arriba |                                                                    |
-| Boca abajo  |                                                                    |
-| De lado     | Este ataque hace 10 puntos de daño por cada Energía {R} producida. |
+| Nombre      | Tormenta de Llamas                                                     |
+| ----------- | ---------------------------------------------------------------------- |
+| Japonés     | フレアストーム                                                         |
+| Tipo        | Fuego                                                                  |
+| Código      | ESW02-011                                                              |
+| Pokémon     | Charizard                                                              |
+| Energía     | {C}{C}{C}{C}{C}{C}{C}                                                  |
+| Daño        | 30                                                                     |
+| Efecto      |                                                                        |
+| De pie      | Este ataque hace 10 puntos de daño más por cada Energía {R} producida. |
+| De cabeza   |                                                                        |
+| Boca arriba |                                                                        |
+| Boca abajo  |                                                                        |
+| De lado     | Este ataque hace 10 puntos de daño más por cada Energía {R} producida. |
 
 [Tormenta de Llamas](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 

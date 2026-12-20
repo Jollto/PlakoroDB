@@ -752,3 +752,9 @@
 |   P   | Preciso mostrar ao oponente, durante a preparação da batalha, os Enekoro que quero adicionar com a evolução?                                                                                                                                                                                              |
 | :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   R   | Não, não precisa mostrá-lo durante a preparação da batalha. <br>Quando adicionar seus Enekoro, mostre ao oponente os Enekoro adicionais que quer adicionar. <br>Se você estiver adicionando Enekoro por evolução, não pode trocar um Enekoro que já estava usando por outro depois que a batalha começar. |
+
+#### 50
+
+|   P   | If, before rolling the Enekoro, I decide that I want to use a different attack, can I change the Wazacard I was going to play this turn and play a different one instead?                                  |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   R   | Sim, pode. <br>If you still have not rolled your Enekoro, you can play a different Wazacard instead. <br>In this case, the Wazacard you wanted to use but chose not to will not count as having been used. |

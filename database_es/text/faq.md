@@ -165,17 +165,17 @@
 
 #### 24
 
-|   Q   | Usé el ataque de Rayquaza "Explosión Dragón". <br>La tirada de Enekoro fue {R}{L}, {R}{L}, {R}{L}, y la tirada de Charakoro fue {st}. <br>En este caso, ¿cuánto daño hago a mi rival?   |
-| :---: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   A   | 70 puntos de daño. <br>In addition to the base 10 damage, due to the Charakoro effect of "Dragon Burst", you can add 20 damage for each {L} Energy produced, adding 20 x 3 = 60 damage. |
-|   R   | [Explosión Dragón](/database_es/cards/wazacards/EB02/02-005_rayquaza/EBW02-049.png)                                                                                                     |
+|   Q   | Usé el ataque de Rayquaza "Explosión Dragón". <br>La tirada de Enekoro fue {R}{L}, {R}{L}, {R}{L}, y la tirada de Charakoro fue {st}. <br>En este caso, ¿cuánto daño hago a mi rival?                                |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | 70 puntos de daño. <br>Además de los 10 puntos de daño base, debido al efecto de Charakoro de "Explosión Dragón", puedes sumar 20 puntos de daño por cada Energía {L} producida, sumando 20 x 3 = 60 puntos de daño. |
+|   R   | [Explosión Dragón](/database_es/cards/wazacards/EB02/02-005_rayquaza/EBW02-049.png)                                                                                                                                  |
 
 #### 25
 
-|   Q   | If the Charakoro effect of Greninja's move "Shifting Slash" is successful, how should I prepare the custom chips for the swap? |
-| :---: | :----------------------------------------------------------------------------------------------------------------------------- |
-|   A   | Please prepare them when you're getting ready for a match. (You don't need to show them to your opponent.)                     |
-|   R   | [Tajo Cambiante](/database_es/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                              |
+|   Q   | Si el efecto de Charakoro del ataque de Greninja "Tajo Cambiante" tiene éxito, ¿cómo debo preparar los chips personalizables para el cambio? |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | Por favor, prepáralos cuando te estés preparando para el combate. (No necesitas mostrarlos a tu rival.)                                      |
+|   R   | [Tajo Cambiante](/database_es/cards/wazacards/EB02/02-001_greninja/EBW02-002.png)                                                            |
 
 #### 26
 
@@ -752,3 +752,9 @@
 |   Q   | Do I need to show the opponent the Enekoro I wish to add with evolution during battle preparation?                                                                                                                                                                                                         |
 | :---: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   A   | No, you don't need to show them during battle preparation. <br>When you add your Enekoro, please show your opponent the additional Enekoro you wish to add. <br>If you are adding Enekoro through evolution, you can't swap an Enekoro you were already using for another one once the battle has started. |
+
+#### 50
+
+|   Q   | If, before rolling the Enekoro, I decide that I want to use a different attack, can I change the Wazacard I was going to play this turn and play a different one instead?                                   |
+| :---: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   A   | Sí, puedes. <br>If you still have not rolled your Enekoro, you can play a different Wazacard instead. <br>In this case, the Wazacard you wanted to use but chose not to will not count as having been used. |

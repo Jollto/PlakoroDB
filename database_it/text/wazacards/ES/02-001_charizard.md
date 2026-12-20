@@ -207,11 +207,11 @@
 | Energia        | {C}{C}{C}{C}{C}{C}{C}                                         |
 | Danni          | 30                                                            |
 | Effetto        |                                                               |
-| In Piedi       | This attack does 10 more damage for each {R} Energy produced. |
+| In Piedi       | Questa mossa infligge 10 danni per ogni Energia {R} ottenuta. |
 | A testa in giù |                                                               |
 | Supino         |                                                               |
 | Prono          |                                                               |
-| Sui fianchi    | This attack does 10 more damage for each {R} Energy produced. |
+| Sui fianchi    | Questa mossa infligge 10 danni per ogni Energia {R} ottenuta. |
 
 [Fuocobufera](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 

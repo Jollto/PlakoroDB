@@ -89,11 +89,11 @@
 | Energia        | {C}{C}{C}{C}{C}                                               |
 | Danni          | 20                                                            |
 | Effetto        |                                                               |
-| In Piedi       | This attack does 10 more damage for each {R} Energy produced. |
+| In Piedi       | Questa mossa infligge 10 danni per ogni Energia {R} ottenuta. |
 | A testa in giù |                                                               |
 | Supino         |                                                               |
 | Prono          |                                                               |
-| Sui fianchi    | This attack does 10 more damage for each {R} Energy produced. |
+| Sui fianchi    | Questa mossa infligge 10 danni per ogni Energia {R} ottenuta. |
 
 [Tempesta di Fiamme](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st02/01/img_wazacard05.webp)
 

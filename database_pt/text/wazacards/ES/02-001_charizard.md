@@ -198,20 +198,20 @@
 
 #### Tempestade de Chamas ?
 
-| Nome            | Tempestade de Chamas ?                                        |
-| --------------- | ------------------------------------------------------------- |
-| Japonês         | フレアストーム                                                |
-| Tipo            | Fogo                                                          |
-| Código          | ESW02-011                                                     |
-| Pokémon         | Charizard                                                     |
-| Energia         | {C}{C}{C}{C}{C}{C}{C}                                         |
-| Dano            | 30                                                            |
-| Efeito          |                                                               |
-| Em pé           | This attack does 10 more damage for each {R} Energy produced. |
-| De ponta-cabeça |                                                               |
-| De costas       |                                                               |
-| De bruços       |                                                               |
-| De lado         | This attack does 10 more damage for each {R} Energy produced. |
+| Nome            | Tempestade de Chamas ?                                               |
+| --------------- | -------------------------------------------------------------------- |
+| Japonês         | フレアストーム                                                       |
+| Tipo            | Fogo                                                                 |
+| Código          | ESW02-011                                                            |
+| Pokémon         | Charizard                                                            |
+| Energia         | {C}{C}{C}{C}{C}{C}{C}                                                |
+| Dano            | 30                                                                   |
+| Efeito          |                                                                      |
+| Em pé           | Este ataque causa 10 pontos de dano para cada Energia {R} produzida. |
+| De ponta-cabeça |                                                                      |
+| De costas       |                                                                      |
+| De bruços       |                                                                      |
+| De lado         | Este ataque causa 10 pontos de dano para cada Energia {R} produzida. |
 
 [Tempestade de Chamas](https://bandai-hobby.net/site/pokemon/plakoro/images/products/es02/03/img_wazacard03.webp)
 

@@ -165,9 +165,9 @@
 | Energia        | {R}{C}{C}{C}                                                  |
 | Danni          | 10                                                            |
 | Effetto        |                                                               |
-| In Piedi       | This attack does 20 more damage for each {L} Energy produced. |
+| In Piedi       | Questa mossa infligge 20 danni per ogni Energia {L} ottenuta. |
 | A testa in giù |                                                               |
-| Supino         | This attack does 20 more damage for each {L} Energy produced. |
+| Supino         | Questa mossa infligge 20 danni per ogni Energia {L} ottenuta. |
 | Prono          |                                                               |
 | Sui fianchi    |                                                               |
 

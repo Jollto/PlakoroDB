@@ -16,9 +16,9 @@ Questa è la tua carta Pokémon. Riporta le informazioni di base, il nome, è ti
 
 ![Characard](/database/cards/characards/ST/STC04-001_pikachu.png)
 
-#### Plakoro Types
+#### Tipi in Plakoro
 
-The Pokémon Plakoro Types is a mix beween Pokémon videogames and the Pokémon Trading Card Game. Your Characard will show one of these 11 types as the Plakoro type, and as it's weakness:
+I tipi dei Pokémon in Plakoro sono una via di mezzo tra quelli dei videogiochi e quelli del Gioco di Carte Collezionabili Pokémon. Sulla Characard trovi uno di questi 11 tipi sia come tipo del Plakoro sia come sua debolezza:
 
 | Nome    |                              Simbolo                              |
 | :------ | :---------------------------------------------------------------: |
@@ -52,13 +52,13 @@ Serve a tenere traccia degli HP del tuo Plakoro. Quelli dei Set Introduttivi arr
 
 È importante conoscere le diverse posizioni in cui può fermarsi il Charakoro. Se impari a riconoscerle subito dopo il tiro, giocherai più velocemente, farai più partite e ti divertirai di più!
 
-|  Orientamento  |                                                    Simbolo                                                   |
-| :------------: | :----------------------------------------------------------------------------------------------------------: |
-|    In Piedi    |                              ![In piedi](/extras/icons/direction/standing.webp)                              |
-| A testa in giù |                           ![A testa in giù](/extras/icons/direction/handstand.webp)                          |
-|     Supino     |                                 ![Supino](/extras/icons/direction/back.webp)                                 |
-|      Prono     |                                  ![Prono](/extras/icons/direction/down.webp)                                 |
-|   Sui fianchi  | ![Sul fianco](/extras/icons/direction/sideways01.webp)![Sul fianco](/extras/icons/direction/sideways02.webp) |
+|  Orientamento  |                                                       Simbolo                                                      |
+| :------------: | :----------------------------------------------------------------------------------------------------------------: |
+|    In Piedi    |                                 ![In piedi](/extras/icons/direction/standing.webp)                                 |
+| A testa in giù |                              ![A testa in giù](/extras/icons/direction/handstand.webp)                             |
+|     Supino     |                                    ![Supino](/extras/icons/direction/back.webp)                                    |
+|      Prono     |                                     ![Prono](/extras/icons/direction/down.webp)                                    |
+|   Sui fianchi  | ![Sui fianchi01](/extras/icons/direction/sideways01.webp)![Sui fianchi01](/extras/icons/direction/sideways02.webp) |
 
 > Le posizioni sul fianco sono due, ma non fa differenza se il Charakoro si ferma sul lato destro o su quello sinistro.
 
@@ -70,22 +70,21 @@ Sono le mosse che il tuo Pokémon può usare. Ogni carta riporta il nome della m
 
 ![Wazacard](/database/cards/wazacards/ST/04-001_pikachu/STW04-006.png)
 
-> In questo esempio, Locomovolt è una mossa di tipo Elettro che può essere usata solo da Pikachu. It needs 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Electric Energies to deal 40 damage, has the effect of dealing 30 damage to Pikachu, and it can also deal 40 additional damage to your opponent's Pokémon if it lands <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=13px>_Standing_, <img src="../../extras/icons/direction/back.webp" alt="Back" width=13px>_Back_ or <img src="../../extras/icons/direction/down.webp" alt="Down" width=13px>_Down_.
+> In questo esempio, Locomovolt è una mossa di tipo Elettro che può essere usata solo da Pikachu. Richiede 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Energie Elettro per infliggere 40 danni e come effetto infligge 30 danni a Pikachu stesso. Inoltre, infligge altri 40 danni al Pokémon avversario se il Charakoro si ferma <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=13px>In piedi, <img src="../../extras/icons/direction/back.webp" alt="Back" width=13px>Supino o <img src="../../extras/icons/direction/down.webp" alt="Down" width=13px>Prono.
 
-> [!WARNING]
-> Not all effects are good for you. Specially, many Charakoro effects that apply when your Charakoro lands <img src="../../extras/icons/direction/handstand.webp" alt="Handstand" width=13px>Handstand are bad for you!
+> Non tutti gli effetti sono a tuo favore. In particolare, molti effetti Charakoro che si attivano quando il Charakoro si ferma <img src="../../extras/icons/direction/handstand.webp" alt="Handstand" width=13px>A testa in giù ti danneggiano!
 
 ### Enekoro (エネコロ)
 
-Your Energy dice, and the way to use your attacks. You need 3 to play, and it's useful to have a couple more. Before playing, you will have to build and customize them, and you can adapt them to better suit your Charakoro and Wazacard choices.
+Sono i dadi Energia, quelli che ti permettono di usare le mosse. Per giocare te ne servono 3, ma è utile averne un paio in più. Prima di giocare devi montarli e personalizzarli, così puoi adattarli al Charakoro e alle Wazacard che hai scelto.
 
-#### Enekoro parts
+#### Componenti degli Enekoro
 
-- **Fixed Faces**
+- Facce fisse
 
-The only fixed part of your Enekoro. There's two kinds of faces, side A and side B, with a fixed Energy depending on which side it is. The "body" part of the piece has different color based on the set it is from, but you can mix and match them, you just need to join one side A and one side B.
+L'unica parte non modificabile dell'Enekoro. Ne esistono due tipi, lato A e lato B, ciascuno con un'Energia fissa che dipende dal lato. Il "corpo" del pezzo ha un colore diverso a seconda del set di provenienza, ma puoi combinarli come preferisci: basta unire un lato A e un lato B.
 
-|                         Side A<br>Energies                        |                         Side B<br>Energies                        |
+|                         Energie Lato A<br>                        |                         Energie Lato B<br>                        |
 | :---------------------------------------------------------------: | :---------------------------------------------------------------: |
 |    <img src="../../extras/icons/types/grass.webp" alt="Grass">    |  <img src="../../extras/icons/types/psychic.webp" alt="Psychic">  |
 |     <img src="../../extras/icons/types/fire.webp" alt="Fire">     | <img src="../../extras/icons/types/fighting.webp" alt="Fighting"> |
@@ -93,13 +92,13 @@ The only fixed part of your Enekoro. There's two kinds of faces, side A and side
 | <img src="../../extras/icons/types/electric.webp" alt="Electric"> |   <img src="../../extras/icons/types/flying.webp" alt="Flying">   |
 |    <img src="../../extras/icons/types/steel.webp" alt="Steel">    |                                                                   |
 
-- **Central Piece**
+- Pezzo centrale
 
-In the kits, you will also find a white piece that goes in the middle of the two Fixed Faces. This piece is used to hold the custom chips in place.
+Nei kit trovi anche un pezzo bianco da inserire tra le due facce fisse.  Serve a tenere in posizione i chip personalizzabili.
 
-- **Custom Chips**
+- Chip personalizzabili
 
-The most customizable part of your Enekoro. There's two kind of Custom Chips, Single and Double. You can also differenciate them by the back, as the Single Custom Chips have a ◯ circle in the back, and the Double Custom Chips have a ▢ square. On your Enekoro you have to place two Single Chips and two Double Chips, and you are limited by the Central Piece to put them in opposite faces.
+La parte più personalizzabile dell'Enekoro. Ne esistono due tipi, singoli e doppi. Puoi distinguerli anche dal retro: i chip singoli hanno un cerchio ◯, quelli doppi un quadrato ▢. Su ogni Enekoro vanno montati due chip singoli e due chip doppi, che per via del pezzo centrale possono stare solo su facce opposte.
 
 Al momento non esistono chip doppi per tutte le combinazioni di Energia. Ne arriveranno altri con i nuovi prodotti, ma non dovresti comunque avere problemi a costruire gli Enekoro per il tuo Plakoro.
 

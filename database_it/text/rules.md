@@ -1,19 +1,18 @@
-# PLAKORO Rules
+# Regole di PLAKORO
 
-### **Roll and Battle!**
+### Tira i dadi e lotta
 
-Plakoro is a dice game where you fight your opponent with your own Pokémon.
+Plakoro è un gioco di dadi in cui affronti il tuo avversario con i tuoi Pokémon.
 
-> [!Note]
-> There's no official rulebook for Plakoro, but this file is based on the information we have, including [the official playguide](https://bandai-hobby.net/site/pokemon/plakoro/playguide/), [the official FAQ](https://bandai-hobby.net/site/pokemon/plakoro/faq/) ([translated here](/database/text/faq.md)), as well as official videos from Bandai.
+> Non esiste un regolamento ufficiale di Plakoro, ma questo file si basa sulle informazioni che abbiamo, tra cui [la playguide ufficiale](https://bandai-hobby.net/site/pokemon/plakoro/playguide/), [la FAQ](https://bandai-hobby.net/site/pokemon/plakoro/faq/) ([tradotto qui](/database/text/faq.md)), così come video ufficiali da Bandai.
 
-## Basic Components
+## Componenti di base
 
-To play, you will need some basic material. The easiest way to play is buying a Starter Set. More information on [Products](#products) below.
+Per giocare, avrete bisogno di qualche materiale di base. Il modo più semplice per iniziare è acquistare un Set Introduttivo. Trovi maggiori informazioni più avanti, nella sezione Prodotti.
 
 ### Characard (キャラカード)
 
-This is your Pokémon card. It tells basic information, the name, it's type, how much HP he has, and it's weakness.
+Questa è la tua carta Pokémon. Riporta le informazioni di base, il nome, è tipo, quanti HP ha, e la debolezza.
 
 ![Characard](/database/cards/characards/ST/STC04-001_pikachu.png)
 
@@ -35,48 +34,43 @@ The Pokémon Plakoro Types is a mix beween Pokémon videogames and the Pokémon 
 | Drago   |   <img src="../../extras/icons/types/dragon.webp" alt="Dragon">   |
 | Normale |   <img src="../../extras/icons/types/normal.webp" alt="Normal">   |
 
-### Life Counter
+### Contatore HP
 
-Used to track your Plakoro's HP. The Starter Set ones have a maximum of 120 HP, and the Evolution Life Counters have a maximum of 180 HP. You will start a battle by setting your Life Counter to the number indicated on your Characard.
+Serve a tenere traccia degli HP del tuo Plakoro. Quelli dei Set Introduttivi arrivano a un massimo di 120 PS, mentre quelli dei Set Evoluzione arrivano a 180 PS. All'inizio della lotta, imposta il contatore HP sul numero indicato sulla tua Characard.
 
-> [!WARNING]
-> Your Plakoro can't have more HP than what's shown in your Characard. If your Plakoro heals in battle, you can't increase its HP above that limit.
+> Il tuo Plakoro non può avere più HP di quelli indicati sulla Characard. Se il tuo Plakoro guarisce in battaglia, non puoi aumentare i suoi HP al di sopra di quel limite.
 
-> [!TIP]
-> Outside tracking your Plakoro's HP in battle, it can also help you to separate the plastic pieces from their molds, and help you [change your Enekoros](#changing-your-enekoro).
+> Oltre a tenere traccia degli HP durante la lotta, il contatore può aiutarti a staccare i pezzi di plastica dai loro telai e a modificare i tuoi Enekoro.
 
 ### Charakoro (キャラコロ)
 
-Your Pokémon die. It has 6 faces, and it's irregular, so choosing which die you want to play might help you win more!
+È il dado del tuo Pokémon. Ha 6 facce e una forma irregolare: scegliere bene quale dado usare può aiutarti a vincere più spesso!
 
 ![Pikachu Charakoro](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st04/01/img_carakoro.webp)
 
-> [!IMPORTANT]  
-> Your Charakoro has to match the name on the Characard.
+> Il tuo Charakoro deve corrispondere al nome riportato sulla Characard.
 
-It's important to know the different positions on how it lands, and being able to recognize them once you roll your Charakoro lands will help you play faster, play more and have more fun!
+È importante conoscere le diverse posizioni in cui può fermarsi il Charakoro. Se impari a riconoscerle subito dopo il tiro, giocherai più velocemente, farai più partite e ti divertirai di più!
 
-|  Orientamento  |                                                   Simbolo                                                    |
+|  Orientamento  |                                                    Simbolo                                                   |
 | :------------: | :----------------------------------------------------------------------------------------------------------: |
-|    In Piedi    |                              ![Standing](/extras/icons/direction/standing.webp)                              |
-| A testa in giù |                             ![Handstand](/extras/icons/direction/handstand.webp)                             |
-|     Supino     |                                  ![Back](/extras/icons/direction/back.webp)                                  |
-|     Prono      |                                  ![Down](/extras/icons/direction/down.webp)                                  |
-|  Sui fianchi   | ![Sideways01](/extras/icons/direction/sideways01.webp)![Sideways02](/extras/icons/direction/sideways02.webp) |
+|    In Piedi    |                              ![In piedi](/extras/icons/direction/standing.webp)                              |
+| A testa in giù |                           ![A testa in giù](/extras/icons/direction/handstand.webp)                          |
+|     Supino     |                                 ![Supino](/extras/icons/direction/back.webp)                                 |
+|      Prono     |                                  ![Prono](/extras/icons/direction/down.webp)                                 |
+|   Sui fianchi  | ![Sul fianco](/extras/icons/direction/sideways01.webp)![Sul fianco](/extras/icons/direction/sideways02.webp) |
 
-> [!NOTE]  
-> There's two sideways positions, but it won't matter if it lands left or right.
+> Le posizioni sul fianco sono due, ma non fa differenza se il Charakoro si ferma sul lato destro o su quello sinistro.
 
-### Wazacards (ワザカード)
+### Wazacards (ワザカード)
 
-The attacks your Pokémon can use. It has the attack name, it's type, the name of the Pokémon it can use that attack, and the Energy cost. It also tends to have a number to indicate the damage it does, and if it has none it deals 0 damage. It can also have some base effect, and bonus effects based on how your Charakoro lands known as _Charakoro effects_.
+Sono le mosse che il tuo Pokémon può usare. Ogni carta riporta il nome della mossa, il tipo, il nome del Pokémon che può usarla e il costo in Energia. Di solito c'è anche un numero che indica i danni inflitti: se manca, la mossa infligge 0 danni. Può inoltre avere un effetto base e degli effetti bonus che dipendono da come si ferma il Charakoro, chiamati effetti Charakoro.
 
-> [!Note]
-> To play, you will need 4 Wazacards. You can use any Wazacard from any source, Starter Set, Exploration Box, Evolution Set, or even promo ones, it only matters that the Pokémon in your Wazacard matches the Pokémon in your Characard.
+> Per giocare ti servono 4 Wazacard. È possibile utilizzare qualsiasi Wazacard da qualsiasi origine, Set Introduttivi, Exploration Box, Set Evoluzione, o anche promozionali, L'importante è che il Pokémon della Wazacard corrisponda a quello della Characard.
 
 ![Wazacard](/database/cards/wazacards/ST/04-001_pikachu/STW04-006.png)
 
-> In this example, **Volt Tackle** is an Electric attack and it can only be used by Pikachu. It needs 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Electric Energies to deal 40 damage, has the effect of dealing 30 damage to Pikachu, and it can also deal 40 additional damage to your opponent's Pokémon if it lands <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=13px>_Standing_, <img src="../../extras/icons/direction/back.webp" alt="Back" width=13px>_Back_ or <img src="../../extras/icons/direction/down.webp" alt="Down" width=13px>_Down_.
+> In questo esempio, Locomovolt è una mossa di tipo Elettro che può essere usata solo da Pikachu. It needs 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Electric Energies to deal 40 damage, has the effect of dealing 30 damage to Pikachu, and it can also deal 40 additional damage to your opponent's Pokémon if it lands <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=13px>_Standing_, <img src="../../extras/icons/direction/back.webp" alt="Back" width=13px>_Back_ or <img src="../../extras/icons/direction/down.webp" alt="Down" width=13px>_Down_.
 
 > [!WARNING]
 > Not all effects are good for you. Specially, many Charakoro effects that apply when your Charakoro lands <img src="../../extras/icons/direction/handstand.webp" alt="Handstand" width=13px>Handstand are bad for you!
@@ -91,7 +85,7 @@ Your Energy dice, and the way to use your attacks. You need 3 to play, and it's 
 
 The only fixed part of your Enekoro. There's two kinds of faces, side A and side B, with a fixed Energy depending on which side it is. The "body" part of the piece has different color based on the set it is from, but you can mix and match them, you just need to join one side A and one side B.
 
-|                        Side A<br>Energies                         |                        Side B<br>Energies                         |
+|                         Side A<br>Energies                        |                         Side B<br>Energies                        |
 | :---------------------------------------------------------------: | :---------------------------------------------------------------: |
 |    <img src="../../extras/icons/types/grass.webp" alt="Grass">    |  <img src="../../extras/icons/types/psychic.webp" alt="Psychic">  |
 |     <img src="../../extras/icons/types/fire.webp" alt="Fire">     | <img src="../../extras/icons/types/fighting.webp" alt="Fighting"> |
@@ -107,7 +101,7 @@ In the kits, you will also find a white piece that goes in the middle of the two
 
 The most customizable part of your Enekoro. There's two kind of Custom Chips, Single and Double. You can also differenciate them by the back, as the Single Custom Chips have a ◯ circle in the back, and the Double Custom Chips have a ▢ square. On your Enekoro you have to place two Single Chips and two Double Chips, and you are limited by the Central Piece to put them in opposite faces.
 
-Currently, there's not all the combinations of Energy on the Double Chips, as new products get released we will get more Chips, but you should have no problem building Enekoro for your Plakoro.
+Al momento non esistono chip doppi per tutte le combinazioni di Energia. Ne arriveranno altri con i nuovi prodotti, ma non dovresti comunque avere problemi a costruire gli Enekoro per il tuo Plakoro.
 
 > [!TIP]
 > You cannot build perfect Enekoro. As Side A and Side B are fixed to specific types, at most you will have 5 faces of one type, so even on the cheapest attack, you can always miss.

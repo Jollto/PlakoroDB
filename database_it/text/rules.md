@@ -1,25 +1,25 @@
-# PLAKORO Rules
+# Regole di PLAKORO
 
-### **Roll and Battle!**
+### Tira i dadi e lotta
 
-Plakoro is a dice game where you fight your opponent with your own Pokémon.
+Plakoro è un gioco di dadi in cui affronti il tuo avversario con i tuoi Pokémon.
 
-> [!Note]
-> There's no official rulebook for Plakoro, but this file is based on the information we have, including [the official playguide](https://bandai-hobby.net/site/pokemon/plakoro/playguide/), [the official FAQ](https://bandai-hobby.net/site/pokemon/plakoro/faq/) ([translated here](/database/text/faq.md)), as well as official videos from Bandai.
+> [!NOTA]
+> Non esiste un regolamento ufficiale di Plakoro, ma questo file si basa sulle informazioni che abbiamo, tra cui [la playguide ufficiale](https://bandai-hobby.net/site/pokemon/plakoro/playguide/), [la FAQ](https://bandai-hobby.net/site/pokemon/plakoro/faq/) ([tradotto qui](/database/text/faq.md)), così come video ufficiali da Bandai.
 
-## Basic Components
+## Componenti di base
 
-To play, you will need some basic material. The easiest way to play is buying a Starter Set. More information on [Products](#products) below.
+Per giocare, avrete bisogno di qualche materiale di base. Il modo più semplice per iniziare è acquistare un Set Introduttivo. Ulteriori informazioni su [Products](#products) più avanti.
 
 ### Characard (キャラカード)
 
-This is your Pokémon card. It tells basic information, the name, it's type, how much HP he has, and it's weakness.
+Questa è la tua carta Pokémon. Riporta le informazioni di base, il nome, è tipo, quanti HP ha, e la debolezza.
 
 ![Characard](/database/cards/characards/ST/STC04-001_pikachu.png)
 
-#### Plakoro Types
+#### Tipi in Plakoro
 
-The Pokémon Plakoro Types is a mix beween Pokémon videogames and the Pokémon Trading Card Game. Your Characard will show one of these 11 types as the Plakoro type, and as it's weakness:
+I tipi dei Pokémon in Plakoro sono una via di mezzo tra quelli dei videogiochi e quelli del Gioco di Carte Collezionabili Pokémon. Sulla Characard trovi uno di questi 11 tipi sia come tipo del Plakoro sia come sua debolezza:
 
 | Nome    |                              Simbolo                              |
 | :------ | :---------------------------------------------------------------: |
@@ -35,63 +35,57 @@ The Pokémon Plakoro Types is a mix beween Pokémon videogames and the Pokémon 
 | Drago   |   <img src="../../extras/icons/types/dragon.webp" alt="Dragon">   |
 | Normale |   <img src="../../extras/icons/types/normal.webp" alt="Normal">   |
 
-### Life Counter
+### Contatore HP
 
-Used to track your Plakoro's HP. The Starter Set ones have a maximum of 120 HP, and the Evolution Life Counters have a maximum of 180 HP. You will start a battle by setting your Life Counter to the number indicated on your Characard.
+Serve a tenere traccia degli HP del tuo Plakoro. Quelli dei Set Introduttivi arrivano a un massimo di 120 PS, mentre quelli dei Set Evoluzione arrivano a 180 PS. All'inizio della lotta, imposta il contatore HP sul numero indicato sulla tua Characard.
 
-> [!WARNING]
-> Your Plakoro can't have more HP than what's shown in your Characard. If your Plakoro heals in battle, you can't increase its HP above that limit.
+> Il tuo Plakoro non può avere più HP di quelli indicati sulla Characard. Se il tuo Plakoro guarisce in battaglia, non puoi aumentare i suoi HP al di sopra di quel limite.
 
-> [!TIP]
-> Outside tracking your Plakoro's HP in battle, it can also help you to separate the plastic pieces from their molds, and help you [change your Enekoros](#changing-your-enekoro).
+> Oltre a tenere traccia degli HP durante la lotta, il contatore può aiutarti a staccare i pezzi di plastica dai loro telai e a modificare i tuoi Enekoro.
 
 ### Charakoro (キャラコロ)
 
-Your Pokémon die. It has 6 faces, and it's irregular, so choosing which die you want to play might help you win more!
+È il dado del tuo Pokémon. Ha 6 facce e una forma irregolare: scegliere bene quale dado usare può aiutarti a vincere più spesso!
 
 ![Pikachu Charakoro](https://bandai-hobby.net/site/pokemon/plakoro/images/products/st04/01/img_carakoro.webp)
 
-> [!IMPORTANT]  
-> Your Charakoro has to match the name on the Characard.
+> Il tuo Charakoro deve corrispondere al nome riportato sulla Characard.
 
-It's important to know the different positions on how it lands, and being able to recognize them once you roll your Charakoro lands will help you play faster, play more and have more fun!
+È importante conoscere le diverse posizioni in cui può fermarsi il Charakoro. Se impari a riconoscerle subito dopo il tiro, giocherai più velocemente, farai più partite e ti divertirai di più!
 
-|  Orientamento  |                                                   Simbolo                                                    |
-| :------------: | :----------------------------------------------------------------------------------------------------------: |
-|    In Piedi    |                              ![Standing](/extras/icons/direction/standing.webp)                              |
-| A testa in giù |                             ![Handstand](/extras/icons/direction/handstand.webp)                             |
-|     Supino     |                                  ![Back](/extras/icons/direction/back.webp)                                  |
-|     Prono      |                                  ![Down](/extras/icons/direction/down.webp)                                  |
-|  Sui fianchi   | ![Sideways01](/extras/icons/direction/sideways01.webp)![Sideways02](/extras/icons/direction/sideways02.webp) |
+|  Orientamento  |                                                       Simbolo                                                      |
+| :------------: | :----------------------------------------------------------------------------------------------------------------: |
+|    In Piedi    |                                 ![In piedi](/extras/icons/direction/standing.webp)                                 |
+| A testa in giù |                              ![A testa in giù](/extras/icons/direction/handstand.webp)                             |
+|     Supino     |                                    ![Supino](/extras/icons/direction/back.webp)                                    |
+|      Prono     |                                     ![Prono](/extras/icons/direction/down.webp)                                    |
+|   Sui fianchi  | ![Sui fianchi01](/extras/icons/direction/sideways01.webp)![Sui fianchi01](/extras/icons/direction/sideways02.webp) |
 
-> [!NOTE]  
-> There's two sideways positions, but it won't matter if it lands left or right.
+> Le posizioni sul fianco sono due, ma non fa differenza se il Charakoro si ferma sul lato destro o su quello sinistro.
 
-### Wazacards (ワザカード)
+### Wazacards (ワザカード)
 
-The attacks your Pokémon can use. It has the attack name, it's type, the name of the Pokémon it can use that attack, and the Energy cost. It also tends to have a number to indicate the damage it does, and if it has none it deals 0 damage. It can also have some base effect, and bonus effects based on how your Charakoro lands known as _Charakoro effects_.
+Sono le mosse che il tuo Pokémon può usare. Ogni carta riporta il nome della mossa, il tipo, il nome del Pokémon che può usarla e il costo in Energia. Di solito c'è anche un numero che indica i danni inflitti: se manca, la mossa infligge 0 danni. Può inoltre avere un effetto base e degli effetti bonus che dipendono da come si ferma il Charakoro, chiamati effetti Charakoro.
 
-> [!Note]
-> To play, you will need 4 Wazacards. You can use any Wazacard from any source, Starter Set, Exploration Box, Evolution Set, or even promo ones, it only matters that the Pokémon in your Wazacard matches the Pokémon in your Characard.
+> Per giocare ti servono 4 Wazacard. È possibile utilizzare qualsiasi Wazacard da qualsiasi origine, Set Introduttivi, Exploration Box, Set Evoluzione, o anche promozionali, L'importante è che il Pokémon della Wazacard corrisponda a quello della Characard.
 
 ![Wazacard](/database/cards/wazacards/ST/04-001_pikachu/STW04-006.png)
 
-> In this example, **Volt Tackle** is an Electric attack and it can only be used by Pikachu. It needs 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Electric Energies to deal 40 damage, has the effect of dealing 30 damage to Pikachu, and it can also deal 40 additional damage to your opponent's Pokémon if it lands <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=13px>_Standing_, <img src="../../extras/icons/direction/back.webp" alt="Back" width=13px>_Back_ or <img src="../../extras/icons/direction/down.webp" alt="Down" width=13px>_Down_.
+> In questo esempio, Locomovolt è una mossa di tipo Elettro che può essere usata solo da Pikachu. Richiede 4 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Energie Elettro per infliggere 40 danni e come effetto infligge 30 danni a Pikachu stesso. Inoltre, infligge altri 40 danni al Pokémon avversario se il Charakoro si ferma <img src="../../extras/icons/direction/standing.webp" alt="Standing" width=13px>In piedi, <img src="../../extras/icons/direction/back.webp" alt="Back" width=13px>Supino o <img src="../../extras/icons/direction/down.webp" alt="Down" width=13px>Prono.
 
-> [!WARNING]
-> Not all effects are good for you. Specially, many Charakoro effects that apply when your Charakoro lands <img src="../../extras/icons/direction/handstand.webp" alt="Handstand" width=13px>Handstand are bad for you!
+> Non tutti gli effetti sono a tuo favore. In particolare, molti effetti Charakoro che si attivano quando il Charakoro si ferma <img src="../../extras/icons/direction/handstand.webp" alt="Handstand" width=13px>A testa in giù ti danneggiano!
 
 ### Enekoro (エネコロ)
 
-Your Energy dice, and the way to use your attacks. You need 3 to play, and it's useful to have a couple more. Before playing, you will have to build and customize them, and you can adapt them to better suit your Charakoro and Wazacard choices.
+Sono i dadi Energia, quelli che ti permettono di usare le mosse. Per giocare te ne servono 3, ma è utile averne un paio in più. Prima di giocare devi montarli e personalizzarli, così puoi adattarli al Charakoro e alle Wazacard che hai scelto.
 
-#### Enekoro parts
+#### Componenti degli Enekoro
 
-- **Fixed Faces**
+- Facce fisse
 
-The only fixed part of your Enekoro. There's two kinds of faces, side A and side B, with a fixed Energy depending on which side it is. The "body" part of the piece has different color based on the set it is from, but you can mix and match them, you just need to join one side A and one side B.
+L'unica parte non modificabile dell'Enekoro. Ne esistono due tipi, lato A e lato B, ciascuno con un'Energia fissa che dipende dal lato. Il "corpo" del pezzo ha un colore diverso a seconda del set di provenienza, ma puoi combinarli come preferisci: basta unire un lato A e un lato B.
 
-|                        Side A<br>Energies                         |                        Side B<br>Energies                         |
+|                         Energie Lato A<br>                        |                         Energie Lato B<br>                        |
 | :---------------------------------------------------------------: | :---------------------------------------------------------------: |
 |    <img src="../../extras/icons/types/grass.webp" alt="Grass">    |  <img src="../../extras/icons/types/psychic.webp" alt="Psychic">  |
 |     <img src="../../extras/icons/types/fire.webp" alt="Fire">     | <img src="../../extras/icons/types/fighting.webp" alt="Fighting"> |
@@ -99,223 +93,221 @@ The only fixed part of your Enekoro. There's two kinds of faces, side A and side
 | <img src="../../extras/icons/types/electric.webp" alt="Electric"> |   <img src="../../extras/icons/types/flying.webp" alt="Flying">   |
 |    <img src="../../extras/icons/types/steel.webp" alt="Steel">    |                                                                   |
 
-- **Central Piece**
+- Pezzo centrale
 
-In the kits, you will also find a white piece that goes in the middle of the two Fixed Faces. This piece is used to hold the custom chips in place.
+Nei kit trovi anche un pezzo bianco da inserire tra le due facce fisse.  Serve a tenere in posizione i chip personalizzabili.
 
-- **Custom Chips**
+- Chip personalizzabili
 
-The most customizable part of your Enekoro. There's two kind of Custom Chips, Single and Double. You can also differenciate them by the back, as the Single Custom Chips have a ◯ circle in the back, and the Double Custom Chips have a ▢ square. On your Enekoro you have to place two Single Chips and two Double Chips, and you are limited by the Central Piece to put them in opposite faces.
+La parte più personalizzabile dell'Enekoro. Ne esistono due tipi, singoli e doppi. Puoi distinguerli anche dal retro: i chip singoli hanno un cerchio ◯, quelli doppi un quadrato ▢. Su ogni Enekoro vanno montati due chip singoli e due chip doppi, che per via del pezzo centrale possono stare solo su facce opposte.
 
-Currently, there's not all the combinations of Energy on the Double Chips, as new products get released we will get more Chips, but you should have no problem building Enekoro for your Plakoro.
+Al momento non esistono chip doppi per tutte le combinazioni di Energia. Ne arriveranno altri con i nuovi prodotti, ma non dovresti comunque avere problemi a costruire gli Enekoro per il tuo Plakoro.
 
-> [!TIP]
-> You cannot build perfect Enekoro. As Side A and Side B are fixed to specific types, at most you will have 5 faces of one type, so even on the cheapest attack, you can always miss.
+> Non puoi costruire un Enekoro perfetto. Poiché il lato A e il lato B sono legati a tipi specifici, puoi avere al massimo 5 facce dello stesso tipo, quindi anche sull'attacco più economico, si può sempre perdere.
 
-> [!NOTE]
-> As you might have seen, there's no way to generate <img src="../../extras/icons/types/dragon.webp" alt="Dragon" width=13px>Dragon or <img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>Normal Energy. There's Plakoros and Wazacards of those types, but <img src="../../extras/icons/types/dragon.webp" alt="Dragon" width=13px>Dragon attacks use other energies (like <img src="../../extras/icons/types/water.webp" alt="Water" width=13px>Water and <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Electric with Dragonite), and <img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>Normal types use <img src="../../extras/icons/types/flying.webp" alt="Flying" width=13px>Flying.
+> Come avrai notato, non c'è modo di generare Energia <img src="../../extras/icons/types/dragon.webp" alt="Dragon" width=13px>Drago o <img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>Normale. Esistono Plakoro e Wazacard di questi tipi, ma le mosse Drago<img src="../../extras/icons/types/dragon.webp" alt="Dragon" width=13px> usano altre Energie (per esempio <img src="../../extras/icons/types/water.webp" alt="Water" width=13px>Acqua ed <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Elettro nel caso di Dragonite), mentre i tipi <img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>Normale usano <img src="../../extras/icons/types/flying.webp" alt="Flying" width=13px>Volante.
 
-> [!IMPORTANT]
-> Wazacards **can** tell you that you need <img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>Normal Energy. In this case, any Energy you roll will be ok.
+> [!IMPORTANTE]
+> Una Wazacard può richiedere Energia Normale<img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>.  In questo caso va bene qualsiasi Energia ottenuta con il tiro.
 >
-> For example, an attack can ask you for <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px><img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px><img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>, you need to roll 1 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Electric Energy, and two other energies, for example 2 <img src="../../extras/icons/types/fire.webp" alt="Fire" width=13px>Fire Energies.
+> Per esempio, se una mossa richiede <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px><img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px><img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>, devi ottenere 1 <img src="../../extras/icons/types/electric.webp" alt="Electric" width=13px>Energia Elettro e altre due Energie qualsiasi, per esempio 2 <img src="../../extras/icons/types/fire.webp" alt="Fire" width=13px>Energie Fuoco.
 
-#### Changing your Enekoro
+#### Modificare gli Enekoro
 
-Once your Enekoro is build, you might want to swap pieces, or even dismantle your Enekoro. To do that, you can use your Life Counter.
+Una volta montato un Enekoro, potresti voler sostituire dei pezzi o addirittura smontarlo.  Per farlo puoi usare il contatore HP.
 
-To change a Custom Chip, use the pointy side of your Life Counter to separate them from your Enekoro.
+Per cambiare un chip personalizzabile, usa la parte appuntita del contatore HP per staccarlo dall'Enekoro.
 
-![Separating your Custom Chips from your Enekoro](https://bandai-hobby.net/site/pokemon/plakoro/images/playguide/modal/img_enekoro03.webp)
+![Separare i tuoi chip personalizzati dal tuo Enekoro](https://bandai-hobby.net/site/pokemon/plakoro/images/playguide/modal/img_enekoro03.webp)
 
-> [!CAUTION]
-> Remember, the Energy on your Fixed Faces can't be changed, if you try to pry them out, you will damage your Enekoro.
+> [!ATTENZIONE]
+> Ricorda che l'Energia delle facce fisse non può essere cambiata: se provi a staccarla facendo leva, danneggerai il tuo Enekoro.
 
-If you want to fully dismantle your Enekoro, after removing all your custom chips, you can use two Life Counters back to back in one of the edges and with the Life Counters as a lever, separate the Side A from the Side B.
+Se vuoi smontare completamente l'Enekoro, togli prima tutti i chip personalizzabili. Poi inserisci due contatori PS, dorso contro dorso, lungo uno dei bordi e usali come leva per separare il lato A dal lato B.
 
-### Playseat
+### plancia di gioco
 
-The Starting Sets also come with a Playseat, where you will find an explanation on how to build your Enekoros and how to play a game. It also has a helpful diagram to help you identify the direction of your Charakoro after rolling it.
+I Set Introduttivi includono anche una plancia di gioco, che spiega come montare gli Enekoro e come si svolge una partita.  Contiene inoltre uno schema utile per riconoscere la posizione del Charakoro dopo avertlo tirato.
 
 ![Translated Playseat](/extras/playseat/1P%20Playseat.png)
 
-## Preparing for Battle
+## Preparativi per la lotta
 
-Official Plakoro Battles are 1vs1, where two players use one Plakoro to face the other, and you win by defeating your opponent's Plakoro once. There are custom formats that might have some different ways to play, and if you play any of those, the rules might change a bit, but follow this steps for normal play:
+Le lotte ufficiali di Plakoro sono 1 contro 1: due giocatori si affrontano con un Plakoro ciascuno e vince chi manda KO una volta il Plakoro avversario.  Esistono formati personalizzati con modalità di gioco diverse, in cui le regole possono cambiare leggermente. Per una partita normale, segui questi passaggi:
 
-0. Choose your Charakoro and your 3 Enekoro to start playing. _If you're playing on a tournament, it might have to be the same one during all the tournament._
-1. Reveal your Charakoro and 3 Enekoro to your opponent at the same time.
-2. Place your Characard on the Playseat on the _Characard Zone_.
-3. Choose your 4 Wazacards and place them **face down** on the Playseat on the _Wazacard Zone_.
-4. Set your Life Counter at 120 HP and place it on the Playseat on the _Life Counter Zone_.
-5. Once both players are ready, turn all four Wazacards face up!
-6. The winner of rock-paper-scissors or a similar game goes first, and the battle begins!
+0. Scegli il Charakoro e i 3 Enekoro con cui iniziare.  Se partecipi a un torneo, potresti dover usare sempre gli stessi per tutta la sua durata.
+1. Mostra il Charakoro e i 3 Enekoro all'avversario, nello stesso momento in cui lui mostra i suoi.
+2. Metti la Characard sulla plancia di gioco, nella zona Characard.
+3. Scegli 4 Wazacard e mettile coperte sulla plancia di gioco, nella zona Wazacard.
+4. Imposta il contatore HP a 120 e mettilo sulla plancia di gioco, nella zona contatore HP.
+5. Quando entrambi i giocatori sono pronti, girate tutte e quattro le Wazacard a faccia in su!
+6. Chi vince a sasso-carta-forbici, o a un gioco simile, inizia per primo. Che la lotta abbia inizio!
 
-## Battle Steps
+## Fasi della lotta
 
-Each turn is divided in 3 steps:
+Ogni turno è diviso in 3 fasi:
 
-1. [Choose the Wazacard you want to use and place it down.](#choose-the-wazacard)
-2. [Roll the Charakoro and Enekoro.](#roll-the-charakoro-and-enekoro)
-3. [Check if the attack was successful or not.](#check-if-the-attack-was-successful-or-not)
+1. Scegli la Wazacard che vuoi usare e mettila in gioco.
+2. Tira il Charakoro e gli Enekoro.
+3. Verifica se la mossa ha avuto successo o no.
 
-### Choose the Wazacard
+### Scegliere la Wazacard
 
-Choose one of your Wazacards from the _Wazacard Zone_, and place it on the _Current Wazacard Zone_. If there's a attack from a previous turn, swap it and place the old attack on the _Wazacard Zone_.
+Scegli una delle Wazacard dalla zona Wazacard e mettila nella zona Wazacard in uso.  Se lì c'è già la mossa di un turno precedente, scambiale e rimetti quella vecchia nella zona Wazacard.
 
-> [!IMPORTANT]
-> You can't use the same attack that you have used the previous turn.
+> [!IMPORTANTE]
+> Non puoi usare la stessa mossa che hai usato il turno precedente.
 >
-> [Evolution Chance!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png) cards share the name, and count as being the same attack. You can't use it on consecutive turns.
+> [Probabilità di Evoluzione!](/database/cards/wazacards/ES/01-001_venusaur/ESW01-004.png) le carte condividono il nome e contano come la stessa mossa. Non puoi usarle in turni consecutivi.
 
-> [!NOTE]
-> Once you roll the dice, you can't change the Wazacard you're using. Be sure to select the one you want, or change it before rolling anything.
+> [!NOTA]
+> Una volta lanciati i dadi, non puoi cambiare la Wazacard che stai usando. Assicurati di aver scelto quella che vuoi usare, oppure cambiala prima di tirare.
 
-### Roll the Charakoro and Enekoro
+### Tirare il Charakoro e gli Enekoro
 
-Roll 1 Charakoro and 3 Enekoro at the same time. All the Energy revealed counts as the Energy produced this turn. If you roll an Enekoro and get a Double Energy Chip, you generate both Energy shown.
+Tira insieme 1 Charakoro e 3 Enekoro. Tutte le Energie ottenute contano come Energia generata in questo turno. Se tirando un Enekoro esce un chip doppio, generi entrambe le Energie raffigurate.
 
-> [!IMPORTANT]
-> If you go first, on the first turn of the battle, you only roll 2 Enekoro.
+> [!IMPORTANTE]
+> Se inizi per primo, nel primo turno della lotta tiri solo 2 Enekoro.
 
-> [!TIP]
-> If you can't hold all the Charakoro and Enekoro in your hand, you can roll them separately.
+> [!SUGGERIMENTO]
+> Se non riesci a tenere in mano il Charakoro e tutti gli Enekoro, puoi tirarli separatamente.
 
-> [!NOTE]
-> If the Charakoro or an Enekoro lands diagonally, or it lands off the table in a place you or your opponent can't see it, reroll it.
+> [!NOTA]
+> Se il Charakoro o un Enekoro si ferma in diagonale, oppure cade dal tavolo in un punto che tu o il tuo avversario non potete vedere, tiralo di nuovo.
 
-Charakoro Effects can make you roll more Enekoro or less Enekoro. If multiple effects happen at the same time, add and subtract all the effects to the base 3 Enekoro to see the final number of Enekoro you have to roll.
+Gli effetti Charakoro possono farti tirare più o meno Enekoro. Se si verificano effetti multipli contemporaneamente, sommali e sottraili tutti ai 3 Enekoro di base per ottenere il numero finale di Enekoro da tirare.
 
-#### Rolling more Enekoro
+#### Tirare più Enekoro
 
-If due to the Charakoro Effect of a previous attack you have to roll more Enekoro, first roll your starting Enekoro. Then, select a number of Enekoro equal to the number of Enekoro you have to reroll, and roll them again. All the Energy revealed during this process counts as the Energy produced this turn.
+Se a causa dell'effetto Charakoro di una mossa precedente devi lanciare più Enekoro, tira prima i tuoi Enekoro iniziali. Poi scegli un numero di Enekoro uguale al numero di Enekoro aggiuntivi che devi tirare, e tirali di nuovo. Tutte le Energie ottenute durante questi tiri contano come Energia generata in questo turno.
 
-> [!NOTE]
-> The player that has to roll the Enekoro is the one who chooses which Enekoro to reroll.
+> [!NOTA]
+> È il giocatore che deve tirare gli Enekoro a scegliere quali tirare di nuovo.
 
-If you have extra Enekoro, you may add any Enekoro of your choice and roll them all at the same time. Any extra Enekoro added doesn't need to be revealed at the start of the battle, but you need to show them to your opponent before rolling them.
+Se hai degli Enekoro aggiuntivi, puoi invece aggiungere quelli che preferisci e tirarli tutti insieme. Non è necessario mostrare questi Enekoro aggiuntivi all'inizio della lotta, ma devi farli vedere all'avversario prima di tirarli.
 
-> [!WARNING]
-> If you roll extra Enekoro, you can't swap them for the ones you revealed at the start of the battle. On the following turns where you don't roll extra Enekoro, keep using your starting Enekoro.
+> [!ATTENZIONE]
+> Gli Enekoro aggiuntivi non possono sostituire quelli che hai mostrato all'inizio della lotta. Nei turni successivi in cui non tiri Enekoro aggiuntivi, continua a usare quelli iniziali.
 
-> [!TIP]
-> If you roll extra Enekoro on multiple turns, you don't have to keep using the same ones. If you want to add different Enekoros to have a higher chance to roll another type of Energy, you can do so. Just remember to show what Enekoro are you rolling to your opponent.
+> [!SUGGERIMENTO]
+> Se tiri Enekoro aggiuntivi in più turni, non sei obbligato a usare sempre gli stessi.  Puoi aggiungere diversi Enekoro per aumentare le probabilità di ottenere un altro tipo di Energia.  Ricordati solo di mostrare all'avversario quali Enekoro stai per tirare.
 
-#### Rolling less Enekoro
+#### Tirare meno Enekoro
 
-If due to the Charakoro Effect of a previous attack you have to roll less Enekoro, choose from your starting Enekoro the number of Enekoro you can roll and roll them.
+Se a causa dell'Effetto Charakoro di una mossa precedente devi tirare meno Enekoro, scegli dai tuoi Enekoro iniziali il numero di Enekoro che puoi tirare e poi tirali.
 
-> [!NOTE]
-> The player that has to roll the Enekoro is the one who chooses which Enekoro to roll.
+> [!NOTA]
+> È il giocatore che deve tirare gli Enekoro a scegliere quali tirare.
 >
-> This also applies to the first turn of the game, when the first player only rolls 2 Enekoro.
+> Questo vale anche per il primo turno della partita, quando il primo giocatore tira solo 2 Enekoro.
 
-> [!CAUTION]
-> You might end having to roll 0 Enekoro due to different Charakoro effects that apply on the same turn. In this case, you still have to follow the steps, choosing a Wazacard, rolling the Charakoro and checking if the attack was successful.
+> [!ATTENZIONE]
+> Se nello stesso turno si applicano più effetti Charakoro, potresti ritrovarti a dover tirare 0 Enekoro.  Anche in questo caso devi seguire tutte le fasi: scegliere una Wazacard, tirare il Charakoro e verificare se la mossa è riuscita.
 
-### Check if the attack was successful or not
+### Verifica se la mossa ha avuto successo o no
 
-#### Checking Energy
+#### Controllare l'Energia
 
-After rolling the required Enekoro, you need to compare the Energy generated to the Energy requirement shown in the Characard. If you have generated enough Energy to match the Energy cost or more, the attack is successful.
+Dopo aver tirato gli Enekoro richiesti, confronta l'Energia generata con il costo in Energia indicato sulla Wazacard. Se hai generato Energia sufficiente a coprire il costo, o anche di più, la mossa riesce.
 
-If not enough Energy was generated with the Enekoro roll, or the incorrect Energy type, the attack fails, and the turn ends.
+Se con il tiro degli Enekoro non hai generato abbastanza Energia, o se il tipo di Energia non è quello giusto, la mossa fallisce e il turno termina.
 
-> [!TIP]
-> Remember, if a Wazacard has a cost of <img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>Normal Energy, any Energy will count.
+> [!NOTA]
+> Ricorda: se una Wazacard ha un costo in <img src="../../extras/icons/types/normal.webp" alt="Normal" width=13px>Energia Normale, qualsiasi Energia è valida.
 
-#### Checking Charakoro Effects
+#### Controllare gli effetti Charakoro
 
-After checking you have meet the Energy requirements, you check your Charakoro direction to see if you have triggered any extra effect.
+Dopo aver verificato di avere l'Energia richiesta, controlla la posizione del Charakoro per vedere se hai attivato qualche effetto aggiuntivo.
 
-If your Charakoro's direction matches one of the symbols printed in the Charakoro Effect of the Wazacard you're using, that effect will apply.
+Se la posizione del Charakoro corrisponde a uno dei simboli stampati nell'effetto Charakoro della Wazacard in uso, quell'effetto si applica.
 
-#### Calculating Final Result
+#### Calcolare il risultato finale
 
-In this final step is where the damage and effects of the moves will be calculated. It's important to know what Charakoro Effects are applied this turn, including the ones from your own attack and other effects, both from your opponent or yourself from previous turns. To learn more about each possible Effect, read below on the [Effect Dictionary](#effect-dictionary).
+In quest'ultima fase si calcolano i danni e gli effetti delle mosse. È importante sapere quali effetti Charakoro si applicano in questo turno inclusi quelli della tua mossa e altri effetti, tuoi o dell'avversario, che derivano dai turni precedenti.  Per saperne di più su ogni possibile Effetto, leggi qui sotto il [Dizionario Effetto](#effect-dictionary).
 
-Most commonly, you will deal a certain ammount of damage to your opponent. In that case, the following steps are needed:
+Nella maggior parte dei casi infliggerai una certa quantità di danni all'avversario. In tal caso, sono necessarie le seguenti fasi:
 
-- First, check the base damage of your attack, the red number under the Energy Cost. If there's no number, the base damage is 0, and unless it's specified with a Charakoro Effect like with [Flop](/database/cards/wazacards/ST/05-001_eevee/STW05-004.png), that attack will deal no damage.
-- Add extra damage due to Charakoro Effects. If the Charakoro effect tells you that the attack deals XX more damage, add that to the base damage.
-- Apply Weakness. If the Wazacard type matches the Weakness found on the opponent's Characard, and your attack deals damage, add 20 damage on top.
+- Per prima cosa, controlla i danni base della mossa, cioè il numero rosso sotto il costo in Energia.  Se non ci sono numeri, il danno base è 0, e a meno che non sia specificato con un Effetto Charakoro come con [Flop](/database/cards/wazacards/ST/05-001_eevee/STW05-004.png), quell'attacco non comporterà alcun danno.
+- Aggiungi i danni extra dovuti agli effetti Charakoro. Se l'effetto Charakoro ti dice che l'attacco infligge più di XX danni, aggiungilo al danno base.
+- Applicare La Debolezza. Se il tipo della Wazacard corrisponde alla debolezza indicata sulla Characard dell'avversario e la mossa infligge danni, aggiungi altri 20 danni.
 
-> [!IMPORTANT]
-> Some Effects might be applied before, during or after calculating the damages, including adding Weakness. To be sure, check the specific Effects below.
+> [!IMPORTANTE]
+> Alcuni effetti potrebbero essere applicati prima, durante o dopo il calcolo dei danni, inclusa l'aggiunta di Debolezza. Per essere sicuri, controllare gli effetti specifici qui di seguito.
 
-> [!CAUTION]
-> Many attacks also have the Charakoro Effect to deal damage to your own Plakoro. In that case, you would also lose HP, and if your HP reaches 0, even if your opponent also has 0 HP, you **lose** the battle.
+> [!ATTENZIONE]
+> Molti attacchi hanno anche l'effetto Charakoro per infliggere danni alla tuo Plakoro. In quel caso perdi HP anche tu e, se i tuoi HP arrivano a 0, anche se pure l'avversario è a 0 HP, perdi la lotta
 
-Once damage is calculated, your opponent will mark it by reducing those HP from the Life Counter, and if their HP reaches 0, you **have won** the battle! Otherwise, your turn ends, and it's your opponent's turn to choose and attack you.
+Una volta calcolati i danni, l'avversario li segna sottraendo gli HP corrispondenti dal contatore HP, se i suoi HP arrivano a 0, hai vinto la lotta! Altrimenti il tuo turno termina e tocca all'avversario scegliere una mossa e attaccarti.
 
 ### Evoluzione
 
-If you have an Evolution Set, you will have access to a special Wazacard called [Evolution Chance!](../cards/wazacards/ES/01-001_venusaur/ESW01-004.png). This attack has two Pokémon names separated by an arrow→, indicating _Pokémon that uses the attack → Pokémon it evolves to_.
+Se hai un Set Evoluzione, hai a disposizione una Wazacard speciale chiamata [Probabilità di Evoluzione!](../cards/wazacards/ES/01-001_venusaur/ESW01-004.png). Questa mossa riporta i nomi di due Pokémon separati da una freccia →, indica che il "Pokémon che usa la questa mossa" → in quale Pokémon si evolve.
 
-To use this attack, you first need to have it selected as one of your 4 Wazacards. You then use it as any other attack, but instead of rolling your Enekoro, you roll the Evokoro, the special die for evolution, and the Charakoro as usual. Then, you do two checks:
+Per usare questa mossa, devi prima averla scelta tra le tue 4 Wazacard. Si usa come qualsiasi altra mossa, ma al posto degli Enekoro tiri l'Evokoro, il dado speciale per l'evoluzione, insieme al Charakoro come al solito.  Poi fai questi due controlli:
 
-- If your Evokoro roll shows <img src="../../extras/icons/types/evolution.webp" alt="Evolution" width=13px>Evolution, the evolution is successful! Change your Charakoro, Characard and 4 Wazacards for the ones from your evolution. You also increase your max HP by 30 as shown on the Characard, healing 30 points. You also add one extra Enekoro to your base number of Enekoros, and remember to show it to your opponent. If, on the other hand, you don't get the <img src="../../extras/icons/types/evolution.webp" alt="Evolution" width=13px>Evolution symbol, nothing happens.
-- If your Charakoro is on the Standing position, you get an extra turn after this one. The evolution does not have to be successful to get the extra turn. In this extra turn, the effects that you had on your previous turn, like extra Enekoro, no longer apply.
+- Se il tiro dell'Evokoro mostra Evoluzione <img src="../../extras/icons/types/evolution.webp" alt="Evolution" width=13px>, l'evoluzione è riuscita! Sostituisci il Charakoro, la Characard e le 4 Wazacard con quelli della tua evoluzione. I tuoi HP massimi aumentano di 30, come indicato sulla Characard, e recuperi 30 PS. Aggiungi inoltre un Enekoro  aggiuntivo al tuo numero base di Enekoro, ricordandoti di mostrarlo all'avversario. Se, invece, non si ottiene il simbolo di Evoluzione <img src="../../extras/icons/types/evolution.webp" alt="Evolution" width=13px>, non succede nulla.
+- Se il Charakoro si ferma In piedi, ottieni un turno aggiuntivo dopo questo L'evoluzione non deve avere un successo per ottenere il turno in più. Nel turno aggiuntivo non si applicano più gli effetti che avevi nel turno precedente, come Enekoro aggiuntivi.
 
-> [!TIP]
-> You can get a big advantage by trying to evolve your first turn. You will not have the penalization of rolling one Enekoro less that applies on the first turn as you will not roll Enekoros, and if you get the extra turn, as it is a new turn, that effect will also not apply.
+> [!NOTA]
+> Provare a evolvere nel primo turno può darti un grande vantaggio. Non subisci la penalità di tirare un Enekoro in meno prevista per il primo turno, perché non tiri Enekoro. E se ottieni il turno aggiuntivo, la penalità non si applica nemmeno lì, perché è un nuovo turno.
 
-> [!WARNING]
-> Remember, you can't use the same move two turns in a row. This also applies to _Evolution Chance!_ Wazacards, even if you succeed in evolving and the card changes.
+> [!ATTENZIONE]
+> Ricorda, non puoi usare la stessa mossa due giri di fila. Questo vale anche per le Wazacard Probabilità di Evoluzione!, anche se l'evoluzione riesce e la carta cambia.
 
-> [!NOTE]
-> What happens if you can't roll the Charakoro is not officially known. You could still use the card without having a chance for an extra turn, or maybe you can't use the attack.
+> [!NOTA]
+> Non si sa ufficialmente cosa succede se non puoi tirare il Charakoro. Forse puoi usare comunque la carta, ma senza la possibilità di ottenere un turno extra, oppure non puoi usare la mossa.
 
-## Effect Dictionary
+## Dizionario degli effetti
 
 /TODO
 
-# Products
+# Prodotti
 
-These are the current products you can buy to play. There is extra products, like storage boxes, but those are not used to play and are not needed.
+Questi sono i prodotti attuali che puoi acquistare per giocare. Esistono anche altri articoli, come le scatole portaoggetti, ma non servono per giocare e non sono necessari.
 
 ## Set Starter
 
-The basic product to play. Each release is for a different Pokémon and it comes with:
+È il prodotto base per giocare. Ogni uscita è dedicata a un Pokémon diverso e contiene:
 
     - 1 Charakoro
-    - 3 Enekoros to build + extra Chips
+    - 3 Enekoros da costruire + Chips Personalizzabili
     - 1 Characard
     - 7 Wazacards
-    - 1 Life Counter
-    - 1 Playboard
+    - 1 Contatore HP
+    - 1 Plancia di gioco
 
-Buying one Starter Set gives you enough material to start playing the game.
+Comprando un Set Introduttivo hai tutto il materiale necessario per iniziare a giocare
 
-## Exploration Box
+## Box Eslporazione
 
-Cheap way to increase your collection and have more Plakoros. You do need other products to play, as Exploration Boxes don't come with Enekoro.
+Modo economico per aumentare la vostra collezione e avere più Plakoro. Per giocare ti servono però altri prodotti, perché le Exploration Box non contengono Enekoro.
 
-Each release has a rooster of 6 Pokémon, with 3 Charakoro rarities (common - solid, rare - transparent, super-rare - glitter), and each Pokémon has 2 possible poses. Each box comes with:
+Ogni uscita comprende una selezione di 6 Pokémon, con 3 rarità di Charakoro (comune: tinta unita, rara: trasparente, super rara: glitterata) e 2 pose possibili per ogni Pokémon.  Ogni scatola contiene:
 
     - 1 Charakoro
-    - 2 Single and 2 Double Chips
+    - 2 chip singoli e 2 chip doppi
     - 1 Characard
     - 5 Wazacards
 
-> [!NOTE]
-> Each Charakoro pose comes with 5 different moves.
+> [!NOTA]
+> Ogni posa del Charakoro viene fornita con 5 diverse mosse.
 
-You can also buy a full box of 12 boxes, and doing so you will get the 6 Pokémon, and the 12 possible poses, plus 6 common, 4 rare and 2 super-rare Charakoros. You will also get the full set of moves.
+Puoi anche acquistare una confezione completa da 12 scatole: avrai tutti i 6 Pokémon e tutte le 12 pose possibili, con 6 Charakoro comuni, 4 rari e 2 super rari, oltre al set completo di mosse oltre al set completo di mosse.
 
 ## Set Evoluzione
 
-Another way to start playing the game. This sets incorporate the Evolution rules. Each release is for an evolution line and includes:
+Un altro modo per iniziare a giocare il gioco. Questo set incorpora le regole di Evolutione Ogni uscita è dedicata a una linea evolutiva e contiene:
 
     - 3 Charakoro
-    - 5 Enekoro to build + extra chips
+    - 5 Enekoro da costruire + chip aggiuntivi
     - 3 Characards
     - 13 Wazacards
-    - 1 Life Counter
-    - 1 Playboard
+    - 1 Contatore HP
+    - 1 Plancia di gioco
 
-Buying one Evolution Set gives you enough material to play. Buying the corresponding Starter Set gives you more Wazacards to use.
+Comprare un set Evoluzione ti fornisce abbastanza materiale per giocare. Comprare il corrispondente Set Introduttivo ti dà più Wazacards da usare.
 
-## DX Set
+## Set DX
 
-Comes with Pikachu, Eevee and Mew starter sets, plus a Board to roll the dice. The only difference with buying the 3 Starter Sets being the extra Board, and that the Charakoros are clear instead of solid, but it's also a good way to start your collection.
+Contiene i Set Introduttivi di Pikachu, Eevee e Mew, più un vassoio per tirare i dadi.  L'unica differenza rispetto all'aquisto dei 3 Set Introduttivi è il vassoio tira dadi in più e i Charakoro trasparenti anziché in tinta unita. È comunque un buon modo per iniziare la collezione.
